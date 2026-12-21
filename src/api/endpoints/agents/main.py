@@ -73,24 +73,40 @@ async def generate_draft_stream_endpoint(request: DescribeDraftRequest, session_
 
 @router.post("/compare-documents")
 async def compare_documents_endpoint(file_a: UploadFile, file_b: UploadFile, session_id: str = Depends(get_session_id)) -> Any:
-    """Compare two documents and return their differences."""
+    """Compare two documents clause-wise and return their differences."""
 
-    document_a = Document(io.BytesIO(await file_a.read()))
-    document_b = Document(io.BytesIO(await file_b.read()))
+    bytes_a = await file_a.read()
+    bytes_b = await file_b.read()
 
-    comparison_result = await compare_documents_service(session_id=session_id, document_a=document_a, document_b=document_b)
+    comparison_result = await compare_documents_service(
+        session_id=session_id,
+        file_a_bytes=bytes_a,
+        filename_a=file_a.filename or "document_a.docx",
+        file_b_bytes=bytes_b,
+        filename_b=file_b.filename or "document_b.docx",
+    )
     return comparison_result
 
 
 @router.post("/compare-documents/stream", response_class=StreamingResponse, status_code=status.HTTP_200_OK)
 async def compare_documents_stream_endpoint(file_a: UploadFile, file_b: UploadFile, session_id: str = Depends(get_session_id)) -> StreamingResponse:
-    """Compare two documents and stream the detected changes as they arrive."""
+    """Compare two documents clause-wise and stream the detected changes as they arrive."""
 
-    document_a = Document(io.BytesIO(await file_a.read()))
-    document_b = Document(io.BytesIO(await file_b.read()))
+    bytes_a = await file_a.read()
+    bytes_b = await file_b.read()
 
     headers = {"Access-Control-Allow-Origin": "*", "Cache-Control": "no-cache", "Connection": "keep-alive"}
-    return StreamingResponse(compare_documents_stream_service(session_id=session_id, document_a=document_a, document_b=document_b), media_type="text/event-stream", headers=headers)
+    return StreamingResponse(
+        compare_documents_stream_service(
+            session_id=session_id,
+            file_a_bytes=bytes_a,
+            filename_a=file_a.filename or "document_a.docx",
+            file_b_bytes=bytes_b,
+            filename_b=file_b.filename or "document_b.docx",
+        ),
+        media_type="text/event-stream",
+        headers=headers,
+    )
 
 
 # @router.post("/general-review", response_model=GeneralReviewResponse)

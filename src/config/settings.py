@@ -62,6 +62,20 @@ class Settings(BaseSettings):
     session_ttl_minutes: int = Field(default=120, description="Session TTL in minutes (default: 2 hours).")
     session_cleanup_interval_minutes: float = Field(default=10.0, description="How often to check for expired sessions, in minutes.")
 
+    # Clause Extraction API settings (external service; localhost locally, configurable URL in cloud)
+    clause_extractor_url: str = Field(
+        default="http://127.0.0.1:8080",
+        description="Base URL of the Clause Extraction API service (e.g., http://127.0.0.1:8080 or internal service URL).",
+    )
+    clause_extractor_api_key: Union[str, None] = Field(
+        default=None,
+        description="Optional X-API-Key header for authenticating with the Clause Extraction API.",
+    )
+    clause_extractor_timeout: float = Field(
+        default=60.0,
+        description="Request timeout in seconds when calling the Clause Extraction API.",
+    )
+
     class Config:
         env_file = ".env"
         env_file_encoding = "utf-8"
