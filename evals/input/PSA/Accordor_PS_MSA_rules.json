@@ -1,0 +1,706 @@
+`{
+  "rulesinformation": [
+    {
+      "title": "SOW hierarchy and change authorization",
+      "instruction": "MSA controls unless signed SOW expressly identifies deviation; signed change orders control only amended scope; purchase orders and invoices do not amend; no service obligation before signed SOW.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-01",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "SOWs and change orders may be electronically signed by authorized representatives identifying scope and deviations.",
+          "fallback_id": "PS-MSA-01-FB-1",
+          "description": "Allow electronic approvals by authorized representatives.",
+          "order": 1
+        },
+        {
+          "instruction": "Emergency work requires Customer written approval of scope and maximum fees before commencement.",
+          "fallback_id": "PS-MSA-01-FB-2",
+          "description": "Allow limited emergency work with prior written approval.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check that SOW commitments and changes are signed and overrides expressly identify affected MSA provisions.",
+      "comments": "",
+      "source_clause_heading": "Purpose and Structure of Agreement; The Services",
+      "source_clause_number": "1(a)–(d); 3(a)–(b)"
+    },
+    {
+      "title": "Term and renewal control",
+      "instruction": "Three-year initial term; successive one-year renewals unless 60 days’ notice; active SOWs survive master expiry; SOW renewal only as specified.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-02",
+      "priority": "Medium",
+      "fallbacks": [
+        {
+          "instruction": "Annual renewal requires 90 days’ nonrenewal notice; Service Provider shall remind Customer at least 120 days before expiry.",
+          "fallback_id": "PS-MSA-02-FB-1",
+          "description": "Allow 90-day nonrenewal notice with reminder.",
+          "order": 1
+        },
+        {
+          "instruction": "Initial term is one year; renewal and active SOW protections remain unchanged.",
+          "fallback_id": "PS-MSA-02-FB-2",
+          "description": "Allow shorter initial term.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check renewal notice and active SOW continuity.",
+      "comments": "",
+      "source_clause_heading": "Term of Agreement; Renewal",
+      "source_clause_number": "2(a); 11"
+    },
+    {
+      "title": "Subcontracting consent",
+      "instruction": "Customer prior written consent before material subcontracting or replacing approved subcontractors; Service Provider fully responsible.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-03",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Customer consent shall not be unreasonably withheld; Service Provider remains fully responsible.",
+          "fallback_id": "PS-MSA-03-FB-1",
+          "description": "Allow reasonable consent standard.",
+          "order": 1
+        },
+        {
+          "instruction": "Listed subcontractors are approved; material replacements require prior written consent.",
+          "fallback_id": "PS-MSA-03-FB-2",
+          "description": "Allow listed subcontractors with approval for changes.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check prior written approval of material subcontracting and replacements and retained responsibility.",
+      "comments": "",
+      "source_clause_heading": "The Services",
+      "source_clause_number": "3(c)"
+    },
+    {
+      "title": "Acceptance and rejection",
+      "instruction": "20 business days for testing; written approval only; correction at provider expense within 10 business days and new review; failed correction or missed material deadline permits rejection, refund or termination subject to Section 9; warranties preserved.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-04",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Provider shall correct deficiencies within 15 business days unless a material deadline requires earlier correction.",
+          "fallback_id": "PS-MSA-04-FB-1",
+          "description": "Allow 15-day correction for complex work.",
+          "order": 1
+        },
+        {
+          "instruction": "Parties shall escalate failed correction for five business days; Customer retains rejection, refund and termination rights.",
+          "fallback_id": "PS-MSA-04-FB-2",
+          "description": "Allow escalation before termination.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check written acceptance, review and correction periods and remedies.",
+      "comments": "",
+      "source_clause_heading": "The Services",
+      "source_clause_number": "3(d)"
+    },
+    {
+      "title": "Fixed rates and expenses",
+      "instruction": "USD fees specified in SOW; fixed rates unless Customer approves change order; expenses reimbursable only if budgeted or separately approved in writing.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-05",
+      "priority": "Medium",
+      "fallbacks": [
+        {
+          "instruction": "Rates remain fixed during each SOW; renewal changes require written Customer approval.",
+          "fallback_id": "PS-MSA-05-FB-1",
+          "description": "Allow renewal-only rate changes.",
+          "order": 1
+        },
+        {
+          "instruction": "Renewal rates may increase by up to 3% on 60 days’ notice, subject to Customer’s right not to renew.",
+          "fallback_id": "PS-MSA-05-FB-2",
+          "description": "Allow capped renewal increases.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check currency, fixed rates and approved expenses.",
+      "comments": "",
+      "source_clause_heading": "Fees and Expenses",
+      "source_clause_number": "4(a)–(b)"
+    },
+    {
+      "title": "Payment and dispute rights",
+      "instruction": "Monthly arrears with records; 45 days for undisputed amounts; genuine disputes withheld; final amounts set off; interest lesser of 1% monthly or lawful maximum on overdue undisputed sums.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-06",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Undisputed amounts are payable within 30 days of supported invoice receipt; dispute and setoff rights remain.",
+          "fallback_id": "PS-MSA-06-FB-1",
+          "description": "Allow 30-day payment.",
+          "order": 1
+        },
+        {
+          "instruction": "Invoices may be submitted twice monthly in arrears with supporting records; other payment protections remain.",
+          "fallback_id": "PS-MSA-06-FB-2",
+          "description": "Allow negotiated invoice frequency without prepayment.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check billing support, payment period, withholding, setoff and interest.",
+      "comments": "",
+      "source_clause_heading": "Fees and Expenses",
+      "source_clause_number": "4(c)"
+    },
+    {
+      "title": "Restricted suspension",
+      "instruction": "Only affected services may be suspended for undisputed overdue amounts after 30 days’ written notice and opportunity to cure.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-07",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Noncritical affected services may be suspended after 20 days’ written notice and opportunity to cure undisputed overdue sums.",
+          "fallback_id": "PS-MSA-07-FB-1",
+          "description": "Allow 20-day notice for noncritical services.",
+          "order": 1
+        },
+        {
+          "instruction": "For repeated undisputed defaults, noncritical affected services may be suspended after 15 days’ notice and cure opportunity; critical services remain protected.",
+          "fallback_id": "PS-MSA-07-FB-2",
+          "description": "Allow shorter notice only for repeated undisputed defaults.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check suspension limited to affected services and undisputed overdue sums after notice and cure.",
+      "comments": "",
+      "source_clause_heading": "Fees and Expenses",
+      "source_clause_number": "4(c)"
+    },
+    {
+      "title": "Performance warranty and remedies",
+      "instruction": "Qualified personnel, industry standards, SOW specifications, criteria and material deadlines; 180 days after acceptance; free correction/reperformance then refund or termination subject to Section 9; no business outcome unless agreed.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-08",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Deliverables are warranted for 120 days after acceptance; correction and refund rights remain.",
+          "fallback_id": "PS-MSA-08-FB-1",
+          "description": "Allow 120-day warranty.",
+          "order": 1
+        },
+        {
+          "instruction": "Low-risk deliverables expressly identified in the SOW carry a 90-day warranty; other express remedies remain.",
+          "fallback_id": "PS-MSA-08-FB-2",
+          "description": "Allow 90 days for low-risk work.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check professional standards, SOW conformity, warranty period and correction/refund rights.",
+      "comments": "",
+      "source_clause_heading": "Warranty",
+      "source_clause_number": "5"
+    },
+    {
+      "title": "Ownership of commissioned work",
+      "instruction": "Customer owns specifically created work upon creation, excluding Background IP and approved third-party materials; provider secures personnel assignments.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-09",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Title transfers on payment for the relevant deliverable; Customer may use work pending transfer under an irrevocable license.",
+          "fallback_id": "PS-MSA-09-FB-1",
+          "description": "Allow transfer upon payment with interim license.",
+          "order": 1
+        },
+        {
+          "instruction": "Title transfers upon payment of undisputed fees for the deliverable; Provider shall deliver work and not withhold it over disputed sums.",
+          "fallback_id": "PS-MSA-09-FB-2",
+          "description": "Allow transfer on undisputed payment only.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check present assignment upon creation and personnel assignments.",
+      "comments": "",
+      "source_clause_heading": "Ownership of Work Product",
+      "source_clause_number": "6"
+    },
+    {
+      "title": "Embedded Background IP license",
+      "instruction": "Perpetual, irrevocable, worldwide, royalty-free, transferable and sublicensable license to embedded Background IP as necessary to exploit deliverables; Customer materials used solely for services.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-10",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Customer may sublicense to affiliates, successors and service providers as necessary to exploit deliverables.",
+          "fallback_id": "PS-MSA-10-FB-1",
+          "description": "Limit sublicense to operational recipients.",
+          "order": 1
+        },
+        {
+          "instruction": "Third-party license restrictions apply only to materials approved in writing and shall not materially impair agreed use.",
+          "fallback_id": "PS-MSA-10-FB-2",
+          "description": "Allow disclosed third-party restrictions only.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check perpetual, irrevocable and transferable rights needed to exploit deliverables.",
+      "comments": "",
+      "source_clause_heading": "Ownership of Work Product",
+      "source_clause_number": "6"
+    },
+    {
+      "title": "Confidentiality and disclosure controls",
+      "instruction": "Nonpublic designated or reasonably confidential information; reasonable care and need-to-know access; recipient responsible; stated exceptions; compelled disclosure notice and assistance; immediate breach notice and mitigation; equitable relief available.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-11",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Recipient shall promptly notify unauthorized disclosure and immediately notify material breaches; mitigation obligations remain.",
+          "fallback_id": "PS-MSA-11-FB-1",
+          "description": "Allow reasonable notice for nonmaterial breaches.",
+          "order": 1
+        },
+        {
+          "instruction": "Either Party may seek equitable relief subject to applicable law and court discretion; other remedies remain.",
+          "fallback_id": "PS-MSA-11-FB-2",
+          "description": "Allow court discretion on equitable relief.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check scope, purpose, representative responsibility, exceptions and breach response.",
+      "comments": "",
+      "source_clause_heading": "Confidential Information",
+      "source_clause_number": "7(a)–(e)"
+    },
+    {
+      "title": "Return and survival",
+      "instruction": "Prompt return or certified destruction on request or within 30 days after expiry/termination; confidentiality survives two years.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-12",
+      "priority": "Medium",
+      "fallbacks": [
+        {
+          "instruction": "Information shall be returned or destroyed within 45 days after termination, or promptly upon request.",
+          "fallback_id": "PS-MSA-12-FB-1",
+          "description": "Allow 45-day post-term return deadline.",
+          "order": 1
+        },
+        {
+          "instruction": "Legally required retained copies may be isolated and protected against further use; all other copies shall be returned or destroyed.",
+          "fallback_id": "PS-MSA-12-FB-2",
+          "description": "Allow protected legally required retention.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check return/destruction and post-term confidentiality period.",
+      "comments": "",
+      "source_clause_heading": "Confidential Information",
+      "source_clause_number": "7(f)"
+    },
+    {
+      "title": "Data protection and incident response",
+      "instruction": "Lawful documented instructions; appropriate safeguards and access restrictions; prior written subprocessor approval; notice within 24 hours of actual or reasonably suspected incident; remediation, cooperation and evidence; processing terms before processing.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-13",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Provider shall give initial notice within 24 hours and promptly supplement with verified details and remediation updates.",
+          "fallback_id": "PS-MSA-13-FB-1",
+          "description": "Allow staged reporting within same deadline.",
+          "order": 1
+        },
+        {
+          "instruction": "No fallback authorized for processing without agreed terms or required approvals; escalate to legal and security.",
+          "fallback_id": "PS-MSA-13-FB-2",
+          "description": "No concession on lawful processing or unauthorized subprocessors.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check processing instructions, safeguards, subprocessor consent and incident deadline.",
+      "comments": "",
+      "source_clause_heading": "Confidential Information",
+      "source_clause_number": "7(g)"
+    },
+    {
+      "title": "Supplier indemnity and settlement controls",
+      "instruction": "Provider defends and indemnifies for negligence, willful misconduct, deliverable infringement, confidentiality/security breaches and employment obligations; stated IP exclusions; prejudice-based notice; consent to adverse settlement; Section 9 applies.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-14",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Provider indemnifies covered third-party claims to the extent caused by its conduct or deliverables; direct remedies remain.",
+          "fallback_id": "PS-MSA-14-FB-1",
+          "description": "Allow proportionate causation.",
+          "order": 1
+        },
+        {
+          "instruction": "Provider controls defense with qualified counsel; Customer may participate and retain separate counsel for material conflicts.",
+          "fallback_id": "PS-MSA-14-FB-2",
+          "description": "Allow defense control with conflict protection.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check third-party coverage and defense mechanics, preserving direct remedies.",
+      "comments": "",
+      "source_clause_heading": "Indemnification",
+      "source_clause_number": "8"
+    },
+    {
+      "title": "Narrow Customer indemnity",
+      "instruction": "Customer indemnifies only infringement caused solely by Customer materials supplied for authorized use; Section 9 applies.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-15",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Customer indemnifies infringement claims only to the extent caused by authorized Customer materials and not Provider conduct.",
+          "fallback_id": "PS-MSA-15-FB-1",
+          "description": "Allow proportionate responsibility for shared causation.",
+          "order": 1
+        },
+        {
+          "instruction": "No fallback authorized for general Customer indemnity unrelated to supplied materials.",
+          "fallback_id": "PS-MSA-15-FB-2",
+          "description": "Escalate broader Customer indemnity requests.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check Customer indemnity does not extend beyond infringement solely caused by authorized Customer materials.",
+      "comments": "",
+      "source_clause_heading": "Indemnification",
+      "source_clause_number": "8"
+    },
+    {
+      "title": "Asymmetric liability caps",
+      "instruction": "Provider 2x affected SOW fees paid/payable; confidentiality, security and indemnity separate 3x cap; Customer 1x except payment; non-SOW claims use MSA fees; fraud, willful misconduct, nonlimitable liability and properly due service amounts excluded from caps/exclusions.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-16",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Provider general cap is 1.5x applicable fees; separate 3x cap, Customer cap and carve-outs remain.",
+          "fallback_id": "PS-MSA-16-FB-1",
+          "description": "Allow 1.5x general provider cap.",
+          "order": 1
+        },
+        {
+          "instruction": "Provider general cap is 1x applicable fees; separate 3x cap and all carve-outs remain unchanged.",
+          "fallback_id": "PS-MSA-16-FB-2",
+          "description": "Allow 1x general cap subject to legal approval.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check fee base, enhanced cap, damages exclusions and carve-outs.",
+      "comments": "",
+      "source_clause_heading": "Limitation of Liability; Actions",
+      "source_clause_number": "9"
+    },
+    {
+      "title": "Damages exclusion and claim period",
+      "instruction": "Indirect, special, consequential, punitive damages and lost profits excluded except third-party amounts under Section 8 and stated carve-outs; no double recovery; statutory limitation period applies.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-17",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Covered third-party judgments, settlements and reasonable defense costs remain recoverable subject to Section 9.",
+          "fallback_id": "PS-MSA-17-FB-1",
+          "description": "Clarify reasonable third-party defense costs.",
+          "order": 1
+        },
+        {
+          "instruction": "No fallback authorized for shortening statutory limitation periods without legal approval.",
+          "fallback_id": "PS-MSA-17-FB-2",
+          "description": "Escalate contractual shortening of claims period.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check third-party amounts remain recoverable and statutory limitation period is not shortened.",
+      "comments": "",
+      "source_clause_heading": "Limitation of Liability; Actions",
+      "source_clause_number": "9"
+    },
+    {
+      "title": "Professional liability insurance",
+      "instruction": "USD 2m per claim and USD 4m aggregate during performance; two-year tail if claims-made; certificates before commencement; prompt lapse notice; insurance does not limit liability.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-18",
+      "priority": "Medium",
+      "fallbacks": [
+        {
+          "instruction": "Equivalent combined primary and excess coverage may satisfy limits; evidence and tail remain required.",
+          "fallback_id": "PS-MSA-18-FB-1",
+          "description": "Allow equivalent coverage across policies.",
+          "order": 1
+        },
+        {
+          "instruction": "Customer may approve USD 1m per claim and USD 2m aggregate for expressly designated low-risk SOWs; tail and liability protections remain.",
+          "fallback_id": "PS-MSA-18-FB-2",
+          "description": "Allow lower limits for low-risk SOWs only.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check limits, evidence and claims-made tail.",
+      "comments": "",
+      "source_clause_heading": "Limitation of Liability; Actions",
+      "source_clause_number": "9"
+    },
+    {
+      "title": "Dependency relief and additional fees",
+      "instruction": "Provider promptly notifies and mitigates dependency failures; relief limited to demonstrated unavoidable direct effects; extra fees require signed Customer approval.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-19",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Provider receives reasonable schedule relief for documented direct dependency delays after mitigation.",
+          "fallback_id": "PS-MSA-19-FB-1",
+          "description": "Allow reasonable documented schedule relief.",
+          "order": 1
+        },
+        {
+          "instruction": "Unavoidable documented incremental costs require Customer’s signed approval before being incurred.",
+          "fallback_id": "PS-MSA-19-FB-2",
+          "description": "Allow approved incremental costs.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check Customer cooperation does not create automatic cost or schedule relief.",
+      "comments": "",
+      "source_clause_heading": "Cooperation of Customer",
+      "source_clause_number": "10"
+    },
+    {
+      "title": "Termination rights and notice",
+      "instruction": "15-day material breach cure, immediate incurable termination; insolvency subject to law; Customer 30-day convenience termination without penalty; Provider 90-day master notice and completes active SOWs unless agreed otherwise.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-20",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Noncritical curable material breaches have 30 days to cure; incurable breach and convenience rights remain.",
+          "fallback_id": "PS-MSA-20-FB-1",
+          "description": "Allow 30-day cure for noncritical breaches.",
+          "order": 1
+        },
+        {
+          "instruction": "Customer may terminate designated noncritical SOWs on 60 days’ notice without penalty; Provider completes active SOWs.",
+          "fallback_id": "PS-MSA-20-FB-2",
+          "description": "Allow 60-day Customer convenience notice for designated SOWs.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check breach, insolvency and asymmetric convenience rights.",
+      "comments": "",
+      "source_clause_heading": "Termination",
+      "source_clause_number": "12(a)–(c)"
+    },
+    {
+      "title": "Termination payments and handover",
+      "instruction": "Pay only conforming services and approved unavoidable commitments; refund unperformed services and unearned advances; handover at agreed rates, free for Provider breach; deliver work product and return/destroy confidential information; accrued rights survive.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-21",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Reasonable transition assistance is charged at agreed rates except assistance required to remedy Provider breach.",
+          "fallback_id": "PS-MSA-21-FB-1",
+          "description": "Allow documented transition charges.",
+          "order": 1
+        },
+        {
+          "instruction": "Unearned advances shall be refunded within 30 days of termination, net of properly due amounts.",
+          "fallback_id": "PS-MSA-21-FB-2",
+          "description": "Allow agreed refund timing.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check refunds, conforming work, handover and survival.",
+      "comments": "",
+      "source_clause_heading": "Termination; Survival",
+      "source_clause_number": "12(d); 22"
+    },
+    {
+      "title": "Escalate reversed non-solicitation wording",
+      "instruction": "Source is defective: it says Provider shall directly and specifically solicit personnel. Intended position cannot be established from the wording; seek legal confirmation before generating a substantive rule.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-22",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Not authorized; legal review required.",
+          "fallback_id": "PS-MSA-22-FB-1",
+          "description": "No fallback until intended restriction and legality confirmed.",
+          "order": 1
+        },
+        {
+          "instruction": "Not authorized; legal review required.",
+          "fallback_id": "PS-MSA-22-FB-2",
+          "description": "No second fallback for defective source wording.",
+          "order": 2
+        }
+      ],
+      "guidance": "Flag that the clause affirmatively requires solicitation rather than prohibiting it; do not infer a prohibition or treat it as an approved policy.",
+      "comments": "",
+      "source_clause_heading": "Non-Solicitation",
+      "source_clause_number": "13"
+    },
+    {
+      "title": "Force majeure scope and notice",
+      "instruction": "Excuse only while qualifying beyond-control event renders performance impracticable or impossible; payment obligations excluded; reasonable efforts to notify within five business days.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-23",
+      "priority": "Medium",
+      "fallbacks": [
+        {
+          "instruction": "Notice shall be given within five business days or as soon as reasonably practicable if the event prevents notice.",
+          "fallback_id": "PS-MSA-23-FB-1",
+          "description": "Allow notice as soon as reasonably practicable if impossible within five days.",
+          "order": 1
+        },
+        {
+          "instruction": "Initial notice may be electronic, followed by formal notice when practicable; payment exception remains.",
+          "fallback_id": "PS-MSA-23-FB-2",
+          "description": "Allow alternative notice channel.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check beyond-control trigger, payment exception and notification.",
+      "comments": "",
+      "source_clause_heading": "Force Majeure",
+      "source_clause_number": "15"
+    },
+    {
+      "title": "Forum and litigation costs",
+      "instruction": "Delaware law; exclusive competent state/federal courts in New Castle County; prevailing party reasonable fees and costs as awarded; own collection expenses otherwise.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-24",
+      "priority": "Medium",
+      "fallbacks": [
+        {
+          "instruction": "Delaware law governs; another US venue may be agreed in writing by both Parties.",
+          "fallback_id": "PS-MSA-24-FB-1",
+          "description": "Allow mutually agreed US venue.",
+          "order": 1
+        },
+        {
+          "instruction": "Each Party bears its own legal fees and collection expenses except where mandatory law or court sanctions provide otherwise.",
+          "fallback_id": "PS-MSA-24-FB-2",
+          "description": "Allow each party to bear own fees.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check Delaware law, exclusive forum and limited cost recovery.",
+      "comments": "",
+      "source_clause_heading": "Governing Law and Venue; Attorney’s Fees; Collection Expenses",
+      "source_clause_number": "16–18"
+    },
+    {
+      "title": "Assignment control",
+      "instruction": "Customer may assign to affiliate or successor assuming obligations on notice; Provider requires prior written consent; no third-party enforcement except permitted successors and assigns.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-25",
+      "priority": "Medium",
+      "fallbacks": [
+        {
+          "instruction": "Provider affiliate assignment requires Customer consent not unreasonably withheld and assumption of obligations.",
+          "fallback_id": "PS-MSA-25-FB-1",
+          "description": "Allow Provider affiliate transfer with consent not unreasonably withheld.",
+          "order": 1
+        },
+        {
+          "instruction": "Provider may assign to a successor on notice if obligations are assumed; Customer may terminate affected SOWs if material risk increases.",
+          "fallback_id": "PS-MSA-25-FB-2",
+          "description": "Allow successor transfer with risk protection.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check Customer affiliate/successor flexibility and Provider consent requirement.",
+      "comments": "",
+      "source_clause_heading": "Assignment; No Third Party Beneficiaries",
+      "source_clause_number": "19"
+    },
+    {
+      "title": "Signed amendments and SOW liability deviations",
+      "instruction": "Entire agreement supersedes prior communications; amendments signed by authorized representatives; Exhibit 2 applies Section 1(d) hierarchy and Section 9 unless expressly identified mutually signed deviation.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "PS-MSA-26",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Amendments may be electronically signed by authorized representatives and shall identify affected provisions.",
+          "fallback_id": "PS-MSA-26-FB-1",
+          "description": "Allow electronic signatures for amendments.",
+          "order": 1
+        },
+        {
+          "instruction": "A mutually signed change register may amend identified provisions only; no implied changes apply.",
+          "fallback_id": "PS-MSA-26-FB-2",
+          "description": "Allow a signed consolidated change register.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check changes are signed and SOW liability deviations expressly identified.",
+      "comments": "",
+      "source_clause_heading": "Entire Agreement; Modification; Form of Statement of Work",
+      "source_clause_number": "28; Exhibit 2 §§1,5"
+    }
+  ]
+}

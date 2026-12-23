@@ -1,0 +1,1141 @@
+{
+    "rules_review": [
+        {
+            "rule_title": "Use of the Epit Specifications",
+            "rule_type": "Primary",
+            "rule_instruction": "Verify limited revocable, nontransferable, nonsublicensable customer-specific licence, discretionary updates and immediate risk suspension, subject to approved retention.",
+            "rule_description": "Vendor receives nonexclusive, nontransferable, nonsublicensable, revocable term licence solely for approved Customer Purpose. Updates and availability are discretionary; Epit may immediately suspend or revoke for reasonable security, confidentiality or IP risk; post-term retention requires consent.",
+            "content": {
+                "rule_index": 0,
+                "para_identifiers": [
+                    "34F29BEC"
+                ],
+                "matched_clause_name": "License Grant",
+                "status": "High",
+                "reason": "Section 3.2 grants a limited, nonexclusive, revocable, non-sublicensable licence for the approved purpose, and Section 10.2 permits immediate suspension without advance notice, satisfying the risk-suspension and discretionary-availability elements. However, Section 12.7 permits assignment on M&A, departing from the strict non-transferability required. Section 1.3 reserves Epit's right to change fees and modify the API without any notice obligation, which is consistent with discretionary updates. The M&A transfer carve-out means the licence is not fully non-transferable as position 0 requires, leaving the client exposed to a successor entity holding the licence without its consent.",
+                "suggestion": "",
+                "suggested_fix": "License Grant. Subject to the terms and conditions in, and only during the term of, this Agreement, Epit grants you the limited, nonexclusive, revocable, non-sublicensable and non-transferable license to access and use the API solely to develop, test, display, distribute and execute your Application; to access and display in your Application the Content obtained through the Service; and to allow others to access your Application. This license is specific to you and may not be assigned or transferred to any successor, acquirer or other third party for any reason. You will not, and will not permit any person, directly or indirectly, to (i) reverse engineer, disassemble, reconstruct, decompile, translate, modify, copy or, other than as explicitly permitted hereunder (except to the extent the foregoing restriction is expressly prohibited by applicable law notwithstanding this limitation), or (ii) create derivative works of the API or the Service, or any aspect or portion thereof, including without limitation, source code and algorithms. You shall not distribute or otherwise disseminate the API by any means or in any form, except as an integral part of your Application.",
+                "rule_id": "R01",
+                "outcome": "issue",
+                "matched_position": null,
+                "confidence": 0.67,
+                "quote": "Epit grants you the limited, nonexclusive, revocable, non-sublicensable and non-transferable (except as provided in Section 12.7) license to access and use the API solely to develop, test, display, distribute and execute your Application",
+                "other_edits": [],
+                "fallbacks": [
+                    {
+                        "position": 1,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Section 1.3 gives Epit an unfettered right to modify the API and change fees with no obligation to notify of material updates, so the concession requiring reasonable efforts to notify of material updates is absent.",
+                        "approved_language": "Epit shall use reasonable efforts to notify Vendor of material specification updates made generally available; Epit is not required to provide updates or continued access.",
+                        "suggested_fix": "License Grant. Subject to the terms and conditions in, and only during the term of, this Agreement, Epit grants you the limited, nonexclusive, revocable, non-sublicensable and non-transferable license to access and use the API solely to develop, test, display, distribute and execute your Application; to access and display in your Application the Content obtained through the Service; and to allow others to access your Application. This license is specific to you and may not be assigned or transferred to any successor, acquirer or other third party for any reason. Epit shall use reasonable efforts to notify Vendor of material specification updates made generally available; Epit is not required to provide updates or continued access. You will not, and will not permit any person, directly or indirectly, to (i) reverse engineer, disassemble, reconstruct, decompile, translate, modify, copy or, other than as explicitly permitted hereunder (except to the extent the foregoing restriction is expressly prohibited by applicable law notwithstanding this limitation), or (ii) create derivative works of the API or the Service, or any aspect or portion thereof, including without limitation, source code and algorithms. You shall not distribute or otherwise disseminate the API by any means or in any form, except as an integral part of your Application.",
+                        "other_edits": []
+                    },
+                    {
+                        "position": 2,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Section 10.2 expressly permits suspension 'at any time and without advance notice,' which is the opposite of the concession requiring reasonable notice before nonurgent suspension.",
+                        "approved_language": "Except where immediate action is reasonably necessary to address security, confidentiality or IP risk, Epit shall give Vendor reasonable notice before revoking access; no continued availability is guaranteed.",
+                        "suggested_fix": "License Grant. Subject to the terms and conditions in, and only during the term of, this Agreement, Epit grants you the limited, nonexclusive, revocable, non-sublicensable and non-transferable license to access and use the API solely to develop, test, display, distribute and execute your Application; to access and display in your Application the Content obtained through the Service; and to allow others to access your Application. This license is specific to you and may not be assigned or transferred to any successor, acquirer or other third party for any reason. Except where immediate action is reasonably necessary to address security, confidentiality or IP risk, Epit shall give Vendor reasonable notice before revoking access; no continued availability is guaranteed. You will not, and will not permit any person, directly or indirectly, to (i) reverse engineer, disassemble, reconstruct, decompile, translate, modify, copy or, other than as explicitly permitted hereunder (except to the extent the foregoing restriction is expressly prohibited by applicable law notwithstanding this limitation), or (ii) create derivative works of the API or the Service, or any aspect or portion thereof, including without limitation, source code and algorithms. You shall not distribute or otherwise disseminate the API by any means or in any form, except as an integral part of your Application.",
+                        "other_edits": []
+                    }
+                ],
+                "suggested_clause": "",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "High",
+                    "finding_type": "deviation",
+                    "linked_para_identifiers": [
+                        "60E1CAA4",
+                        "171FF837",
+                        "7ED1B0F3"
+                    ],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "Use of the Epit Specifications",
+                    "preferred_position": "Vendor receives nonexclusive, nontransferable, nonsublicensable, revocable term licence solely for approved Customer Purpose. Updates and availability are discretionary; Epit may immediately suspend or revoke for reasonable security, confidentiality or IP risk; post-term retention requires consent.",
+                    "source_clause": "Background; 1; 13(3)",
+                    "mapping_status": "no_clause",
+                    "mapped_clauses": [],
+                    "found_by": "search"
+                }
+            }
+        },
+        {
+            "rule_title": "Restrictions on Use and Disclosure",
+            "rule_type": "Primary",
+            "rule_instruction": "Assess purpose-only use, bound need-to-know recipients, safeguards, publication and reverse-engineering bans, AI restrictions and Vendor responsibility for personnel.",
+            "rule_description": "Use is limited to approved Customer Purpose; necessary Customer and personnel disclosures require protective written terms and reasonable safeguards. Public posting, third-party marketing disclosure, non-Customer development and reverse engineering prohibited; AI training/external upload requires prior Epit consent. Vendor responsible for personnel.",
+            "content": {
+                "rule_index": 1,
+                "para_identifiers": [
+                    "59AE6849"
+                ],
+                "matched_clause_name": "Prohibited Uses",
+                "status": "High",
+                "reason": "Section 3.2 limits use to the approved Application purpose and prohibits reverse engineering, and Section 9 restricts internal distribution to need-to-know personnel with reasonable precautions. However, the contract imposes no requirement for written protective terms when disclosing to personnel or advisers, contains no AI training or external upload restriction, and does not expressly make the Vendor responsible for personnel compliance. The absence of AI restrictions is a material gap: the client has no contractual protection against the Vendor using Epit's API or content to train AI models or upload data externally.",
+                "suggestion": "Adds to Section 1.4 requirements for written protective terms on personnel disclosures, Vendor responsibility for personnel compliance, and a prohibition on AI training or external upload of API content without Epit's prior written consent.",
+                "suggested_fix": "Prohibited Uses. The Epit API is made available to issuers in order to permit them to link to the Epit Platform for the purposes of processing investment information to the general public. Without limiting other restrictions in this Agreement, you agree that: (i) the API may not be used to create Applications that offer or promote services that may be damaging to, disparaging of or otherwise detrimental to Epit or its licensors, licensees, affiliates and partners; (ii) the API may not be used for or to create Applications that transfer, display or use Content from Epit without the Application creating an additional or distinct benefit for Epit's end users' use of the Service; (iii) you may disclose the API and Content only to your personnel and professional advisers who have a need to know solely for the purpose for which the API was licensed to you, and only under written obligations of confidentiality and use restriction at least as protective as this Agreement; (iv) you are responsible for ensuring that all such personnel and advisers comply with the terms of this Agreement, and any breach by them shall be deemed a breach by you; (v) you shall not publicly post, disclose to third parties for marketing purposes, or use the API or Content for any development purpose other than your licensed Application; and (vi) you shall not use the API or any Content to train, fine-tune or otherwise develop any artificial intelligence or machine learning model, or upload the API or Content to any external platform or service, without Epit's prior written consent.",
+                "rule_id": "R02",
+                "outcome": "issue",
+                "matched_position": null,
+                "confidence": 1,
+                "quote": "the API may not be used to create Applications that offer or promote services that may be damaging to, disparaging of or otherwise detrimental to Epit or its licensors, licensees, affiliates and partners",
+                "other_edits": [],
+                "fallbacks": [
+                    {
+                        "position": 1,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "The contract permits disclosure to internal personnel under Section 9 but imposes no written obligations on those recipients at least as protective as the Agreement, so the concession for bound specialist advisers under written obligations is not satisfied.",
+                        "approved_language": "Vendor may disclose necessary Specifications to professional advisers solely for the Purpose under written obligations at least as protective as this Agreement; Vendor remains responsible for compliance.",
+                        "suggested_fix": "Prohibited Uses. The Epit API is made available to issuers in order to permit them to link to the Epit Platform for the purposes of processing investment information to the general public. Without limiting other restrictions in this Agreement, you agree that: (i) the API may not be used to create Applications that offer or promote services that may be damaging to, disparaging of or otherwise detrimental to Epit or its licensors, licensees, affiliates and partners; (ii) the API may not be used for or to create Applications that transfer, display or use Content from Epit without the Application creating an additional or distinct benefit for Epit's end users' use of the Service; (iii) you may disclose necessary Specifications to professional advisers solely for the purpose for which the API was licensed to you under written obligations at least as protective as this Agreement; you remain responsible for compliance by such advisers; (iv) you shall not publicly post, disclose to third parties for marketing purposes, or use the API or Content for any development purpose other than your licensed Application; and (v) you shall not use the API or any Content to train, fine-tune or otherwise develop any artificial intelligence or machine learning model, or upload the API or Content to any external platform or service, without Epit's prior written consent.",
+                        "other_edits": []
+                    },
+                    {
+                        "position": 2,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "The contract contains no AI-related provision whatsoever; the concession permitting controlled internal AI processing with prior written approval is entirely absent.",
+                        "approved_language": "With Epit’s prior written approval, Vendor may use a designated isolated internal AI tool solely for the Purpose, without model training, external disclosure or retention beyond approved limits; Vendor remains responsible for compliance.",
+                        "suggested_fix": "Prohibited Uses. The Epit API is made available to issuers in order to permit them to link to the Epit Platform for the purposes of processing investment information to the general public. Without limiting other restrictions in this Agreement, you agree that: (i) the API may not be used to create Applications that offer or promote services that may be damaging to, disparaging of or otherwise detrimental to Epit or its licensors, licensees, affiliates and partners; (ii) the API may not be used for or to create Applications that transfer, display or use Content from Epit without the Application creating an additional or distinct benefit for Epit's end users' use of the Service; (iii) you may disclose necessary Specifications to professional advisers solely for the purpose for which the API was licensed to you under written obligations at least as protective as this Agreement; you remain responsible for compliance by such advisers; (iv) you shall not publicly post, disclose to third parties for marketing purposes, or use the API or Content for any development purpose other than your licensed Application; and (v) with Epit's prior written approval, you may use a designated isolated internal artificial intelligence tool solely for the purpose for which the API was licensed to you, without model training, external disclosure or retention beyond approved limits; you remain responsible for compliance; absent such approval, no use of the API or Content to train, fine-tune or otherwise develop any artificial intelligence or machine learning model, or to upload the API or Content to any external platform or service, is permitted.",
+                        "other_edits": []
+                    }
+                ],
+                "suggested_clause": "",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "High",
+                    "finding_type": "omission",
+                    "linked_para_identifiers": [
+                        "19CDAD87",
+                        "34F29BEC",
+                        "6554B47C",
+                        "3F4D46C6"
+                    ],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "Restrictions on Use and Disclosure",
+                    "preferred_position": "Use is limited to approved Customer Purpose; necessary Customer and personnel disclosures require protective written terms and reasonable safeguards. Public posting, third-party marketing disclosure, non-Customer development and reverse engineering prohibited; AI training/external upload requires prior Epit consent. Vendor responsible for personnel.",
+                    "source_clause": "2(1)–(3); Background",
+                    "mapping_status": "mapped",
+                    "mapped_clauses": [
+                        "1.4 Description, Licenses, and Restrictions > Prohibited Uses",
+                        "1.5 Description, Licenses, and Restrictions > Monitoring Use of the Epit API"
+                    ],
+                    "found_by": "heading_path"
+                }
+            }
+        },
+        {
+            "rule_title": "No Access to Epit Software or Other Information",
+            "rule_type": "Primary",
+            "rule_instruction": "Verify no unauthorised access or recordings, reasonable prevention, confidentiality, prompt reporting, containment and Vendor-funded remediation.",
+            "rule_description": "Vendor may not access Other Epit Information absent written consent; reasonable prevention required. Inadvertent access is confidential, unused and promptly reported; unauthorised access/disclosure immediately contained and reported without undue delay, with Vendor-funded cooperation. Epit software screen recordings prohibited.",
+            "content": {
+                "rule_index": 2,
+                "para_identifiers": [
+                    "6554B47C"
+                ],
+                "matched_clause_name": "Confidential Information",
+                "status": "High",
+                "reason": "Section 9 imposes confidentiality obligations and reasonable precautions against unauthorised dissemination of Epit Confidential Information, and Section 1.5 permits Epit to monitor the Vendor's platform. However, the contract contains no obligation to report inadvertent or unauthorised access, no containment obligation, no Vendor-funded remediation requirement, and no prohibition on screen recordings of Epit software. The client has no contractual mechanism to require prompt notification or cost recovery if the Vendor inadvertently or unlawfully accesses Epit systems or data.",
+                "suggestion": "Adds to Section 9 obligations to prevent unauthorised access to Epit systems, to treat inadvertent access as confidential and report it promptly, to immediately contain and report any unauthorised access or disclosure, to cooperate at Vendor's cost in remediation, and to prohibit screen recordings of Epit software.",
+                "suggested_fix": "Confidential Information. The term \"Epit Confidential Information\" means any information of or relating to Epit that becomes known to you through disclosure, observation or otherwise, and that either is designated as confidential by Epit or that is not generally known or readily ascertainable to the public, including, without limitation, nonpublic information regarding EPIT'S API and EPIT'S products, services, programs, features, data, techniques, technology, code, ideas, inventions, research, testing, methods, procedures, know-how, trade secrets, business and financial information and other activities. All Epit Confidential Information remains the property of Epit, and no license or other right in any Epit Confidential Information is granted hereby. You will not disclose any Epit Confidential Information to any third party, and will take all reasonable precautions to prevent its unauthorized dissemination, both during and after the term of this Agreement. If you are an organization, you will limit your internal distribution of Epit Confidential Information to your personnel and agents who have a need to know, and will take steps to ensure that dissemination is so limited. You will not use any Epit Confidential Information for the benefit of anyone other than Epit. Upon EPIT'S written request, you will destroy or return to Epit all Epit Confidential Information in your custody or control. In addition to the terms of this provision, you and Epit will continue to be subject to any nondisclosure agreement that you and Epit have entered into separately.\n\nYou shall not access any Epit systems, software, data or other information beyond what is expressly authorised under this Agreement without Epit's prior written consent, and shall implement reasonable technical and organisational measures to prevent such access. You shall not make or retain any screen recording, screenshot or other visual capture of any Epit software or system interface. If you inadvertently access any Epit system, software or data beyond your authorised scope, you shall: (i) treat all information obtained as Epit Confidential Information; (ii) make no use of such information; and (iii) promptly notify Epit in writing. If you become aware of any unauthorised access to or disclosure of Epit systems, software or data, you shall: (i) immediately take all reasonable steps to contain and stop such access or disclosure; (ii) notify Epit without undue delay; and (iii) cooperate fully with Epit in investigating and remediating the incident at your own cost and expense.\n\nThis provision will survive any termination of this Agreement.",
+                "rule_id": "R03",
+                "outcome": "issue",
+                "matched_position": null,
+                "confidence": 1,
+                "quote": "You will not disclose any Epit Confidential Information to any third party, and will take all reasonable precautions to prevent its unauthorized dissemination, both during and after the term of this Agreement.",
+                "other_edits": [],
+                "fallbacks": [
+                    {
+                        "position": 1,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "The contract does not address supervised test access to a designated nonproduction environment; the concession's conditions are entirely absent.",
+                        "approved_language": "Epit may authorise supervised access to a designated nonproduction environment solely for approved testing; no copying or further disclosure is permitted.",
+                        "suggested_fix": "Confidential Information. The term \"Epit Confidential Information\" means any information of or relating to Epit that becomes known to you through disclosure, observation or otherwise, and that either is designated as confidential by Epit or that is not generally known or readily ascertainable to the public, including, without limitation, nonpublic information regarding EPIT'S API and EPIT'S products, services, programs, features, data, techniques, technology, code, ideas, inventions, research, testing, methods, procedures, know-how, trade secrets, business and financial information and other activities. All Epit Confidential Information remains the property of Epit, and no license or other right in any Epit Confidential Information is granted hereby. You will not disclose any Epit Confidential Information to any third party, and will take all reasonable precautions to prevent its unauthorized dissemination, both during and after the term of this Agreement. If you are an organization, you will limit your internal distribution of Epit Confidential Information to your personnel and agents who have a need to know, and will take steps to ensure that dissemination is so limited. You will not use any Epit Confidential Information for the benefit of anyone other than Epit. Upon EPIT'S written request, you will destroy or return to Epit all Epit Confidential Information in your custody or control. In addition to the terms of this provision, you and Epit will continue to be subject to any nondisclosure agreement that you and Epit have entered into separately.\n\nYou shall not access any Epit systems, software, data or other information beyond what is expressly authorised under this Agreement without Epit's prior written consent, and shall implement reasonable technical and organisational measures to prevent such access. Epit may authorise supervised access to a designated nonproduction environment solely for approved testing; no copying or further disclosure is permitted. You shall not make or retain any screen recording, screenshot or other visual capture of any Epit software or system interface. If you inadvertently access any Epit system, software or data beyond your authorised scope, you shall: (i) treat all information obtained as Epit Confidential Information; (ii) make no use of such information; and (iii) promptly notify Epit in writing. If you become aware of any unauthorised access to or disclosure of Epit systems, software or data, you shall: (i) immediately take all reasonable steps to contain and stop such access or disclosure; (ii) notify Epit without undue delay; and (iii) cooperate fully with Epit in investigating and remediating the incident at your own cost and expense.\n\nThis provision will survive any termination of this Agreement.",
+                        "other_edits": []
+                    },
+                    {
+                        "position": 2,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "The contract contains no provision for screen recordings of any kind; the concession permitting restricted internal recordings by prior written approval is entirely absent.",
+                        "approved_language": "With Epit’s prior written approval, Vendor may create specified nonproduction screen recordings solely for internal troubleshooting, excluding patient data, with restricted access and deletion on Epit’s request.",
+                        "suggested_fix": "Confidential Information. The term \"Epit Confidential Information\" means any information of or relating to Epit that becomes known to you through disclosure, observation or otherwise, and that either is designated as confidential by Epit or that is not generally known or readily ascertainable to the public, including, without limitation, nonpublic information regarding EPIT'S API and EPIT'S products, services, programs, features, data, techniques, technology, code, ideas, inventions, research, testing, methods, procedures, know-how, trade secrets, business and financial information and other activities. All Epit Confidential Information remains the property of Epit, and no license or other right in any Epit Confidential Information is granted hereby. You will not disclose any Epit Confidential Information to any third party, and will take all reasonable precautions to prevent its unauthorized dissemination, both during and after the term of this Agreement. If you are an organization, you will limit your internal distribution of Epit Confidential Information to your personnel and agents who have a need to know, and will take steps to ensure that dissemination is so limited. You will not use any Epit Confidential Information for the benefit of anyone other than Epit. Upon EPIT'S written request, you will destroy or return to Epit all Epit Confidential Information in your custody or control. In addition to the terms of this provision, you and Epit will continue to be subject to any nondisclosure agreement that you and Epit have entered into separately.\n\nYou shall not access any Epit systems, software, data or other information beyond what is expressly authorised under this Agreement without Epit's prior written consent, and shall implement reasonable technical and organisational measures to prevent such access. With Epit's prior written approval, you may create specified nonproduction screen recordings solely for internal troubleshooting, excluding patient data, with restricted access and deletion on Epit's request; absent such approval, you shall not make or retain any screen recording, screenshot or other visual capture of any Epit software or system interface. If you inadvertently access any Epit system, software or data beyond your authorised scope, you shall: (i) treat all information obtained as Epit Confidential Information; (ii) make no use of such information; and (iii) promptly notify Epit in writing. If you become aware of any unauthorised access to or disclosure of Epit systems, software or data, you shall: (i) immediately take all reasonable steps to contain and stop such access or disclosure; (ii) notify Epit without undue delay; and (iii) cooperate fully with Epit in investigating and remediating the incident at your own cost and expense.\n\nThis provision will survive any termination of this Agreement.",
+                        "other_edits": []
+                    }
+                ],
+                "suggested_clause": "",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "High",
+                    "finding_type": "omission",
+                    "linked_para_identifiers": [
+                        "18E205C2",
+                        "1CEE0598",
+                        "3F4D46C6"
+                    ],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "No Access to Epit Software or Other Information",
+                    "preferred_position": "Vendor may not access Other Epit Information absent written consent; reasonable prevention required. Inadvertent access is confidential, unused and promptly reported; unauthorised access/disclosure immediately contained and reported without undue delay, with Vendor-funded cooperation. Epit software screen recordings prohibited.",
+                    "source_clause": "3(1)–(3)",
+                    "mapping_status": "no_clause",
+                    "mapped_clauses": [],
+                    "found_by": "search"
+                }
+            }
+        },
+        {
+            "rule_title": "Ownership and Submissions",
+            "rule_type": "Primary",
+            "rule_instruction": "Verify Epit retains all specification/software IP, no implied rights, voluntary feedback licence and prohibition on encumbered submissions.",
+            "rule_description": "Epit retains Specifications, software and modifications; no implied rights. Voluntary Submissions grant Epit and Affiliates perpetual worldwide royalty-free exploitation rights for any purpose; no submissions requiring reciprocal licensing or third-party rights.",
+            "content": {
+                "rule_index": 3,
+                "para_identifiers": [
+                    "685A329D"
+                ],
+                "matched_clause_name": "Epit Property",
+                "status": "Good",
+                "reason": "Section 3.1 expressly vests all IP in the API, software, content and derivative works in Epit. Section 3.2 grants only an express limited licence with no implied rights. Section 3.9 provides that any Feedback voluntarily submitted is assigned outright to Epit for exploitation without restriction, confidentiality, attribution or compensation, satisfying the perpetual royalty-free exploitation requirement. Section 3.8's warranty that use will not violate third-party rights addresses the encumbered-submissions concern.",
+                "suggestion": "",
+                "suggested_fix": "",
+                "rule_id": "R04",
+                "outcome": "compliant",
+                "matched_position": "primary",
+                "confidence": 0.67,
+                "quote": "Epit retains all right, title and interest, including without limitation all intellectual property rights, in and to, (i) the API and any and all elements and components thereof, including content, technology, software, code, user interfaces and any derivative works and/or compilations thereof",
+                "other_edits": [],
+                "fallbacks": [],
+                "suggested_clause": "",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "High",
+                    "finding_type": null,
+                    "linked_para_identifiers": [
+                        "69FD8419",
+                        "7ED1B0F3",
+                        "34F29BEC"
+                    ],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "Ownership and Submissions",
+                    "preferred_position": "Epit retains Specifications, software and modifications; no implied rights. Voluntary Submissions grant Epit and Affiliates perpetual worldwide royalty-free exploitation rights for any purpose; no submissions requiring reciprocal licensing or third-party rights.",
+                    "source_clause": "4(1)–(2)",
+                    "mapping_status": "mapped",
+                    "mapped_clauses": [
+                        "3.8 Proprietary Rights > Your Warranty , Ownership and License Grants",
+                        "2.2 Directory > Submission Requirements"
+                    ],
+                    "found_by": "heading_path"
+                }
+            }
+        },
+        {
+            "rule_title": "Ownership and Submissions",
+            "rule_type": "Primary",
+            "rule_instruction": "Verify Customer ownership of Works, Vendor support-only licence, retained Epit IP and prior consent for cross-customer reuse.",
+            "rule_description": "Customer owns Works under its written Vendor agreement; Vendor retains limited nonexclusive support/maintenance licence for that Customer Purpose. No Epit IP transfers; Customer-specific Works cannot be reused for another customer without Epit consent.",
+            "content": {
+                "rule_index": 4,
+                "para_identifiers": [
+                    "7ED1B0F3"
+                ],
+                "matched_clause_name": "Your Warranty, Ownership and License Grants",
+                "status": "High",
+                "reason": "Section 3.8 confirms Epit claims no ownership over the Application, and Section 3.1 retains Epit IP, satisfying those elements. However, the licence granted to Epit in Section 3.8 is irrevocable, worldwide, royalty-free and sublicensable to affiliates and third-party partners for the full term—far broader than a support/maintenance-only licence. Additionally, the contract contains no requirement for prior Epit consent before cross-customer reuse of any works. The client therefore lacks the narrow support-only licence protection and has no contractual bar on reuse of its works for other customers.",
+                "suggestion": "Narrows the licence granted to Epit in Section 3.8 to a support and maintenance purpose only, limits sublicensing to service providers acting solely on Epit's behalf, and adds a prohibition on reuse of your Application or Licensee Brands for another customer without prior written consent.",
+                "suggested_fix": "Your Warranty, Ownership and License Grants. You represent and warrant that: (i) your Application and the Licensee Brands is your original work or was legally obtained; and (ii) our and our sublicensees' and affiliates' use of your Application and the Licensee Brands as permitted by the licenses granted herein will not violate any third party's rights. Except to the extent your Application and its content contains Epit Property, Epit claims no ownership or control over your Application or the content sent, posted or displayed through your Application, or any of the Licensee Brands. During the term of this Agreement you hereby grant to us a paid-up, royalty-free, nonexclusive, worldwide right and license, under all of your intellectual property rights, solely to the extent necessary to support and maintain your Application and its connection to the Service, to: (i) use, perform and display your Application (to the extent you have provided us the means to do so) and Licensee Brands; (ii) link to and direct users to your Application; and (iii) sublicense the foregoing rights solely to our service providers acting on our behalf in connection with hosting, operating and maintaining the Service, provided that such service providers are bound by written obligations at least as protective of your rights as this Agreement. Epit shall not use your Application or any Licensee Brands in connection with any other customer's application or offering without your prior written consent. Following the termination of this Agreement and upon written request from you, Epit shall make commercially reasonable efforts, as determined in its sole discretion, to remove all references and links to your Application and any Licensee Brands from the Epit website and service. Epit shall have no other obligation to delete copies of, or references or links to, your Application.",
+                "rule_id": "R05",
+                "outcome": "issue",
+                "matched_position": null,
+                "confidence": 1,
+                "quote": "Except to the extent your Application and its content contains Epit Property, Epit claims no ownership or control over your Application or the content sent, posted or displayed through your Application, or any of the Licensee Brands.",
+                "other_edits": [],
+                "fallbacks": [
+                    {
+                        "position": 1,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 1 concedes only Vendor retention of independently developed generic tools; it does not address the overbroad irrevocable sublicensable licence to Epit or the absence of any cross-customer reuse consent requirement. Those departures remain uncured.",
+                        "approved_language": "Vendor retains ownership of independently developed generic tools that contain no Epit IP or Customer-specific Works; Customer ownership and support rights otherwise remain unchanged.",
+                        "suggested_fix": "Your Warranty, Ownership and License Grants. You represent and warrant that: (i) your Application and the Licensee Brands is your original work or was legally obtained; and (ii) our and our sublicensees' and affiliates' use of your Application and the Licensee Brands as permitted by the licenses granted herein will not violate any third party's rights. Except to the extent your Application and its content contains Epit Property, Epit claims no ownership or control over your Application or the content sent, posted or displayed through your Application, or any of the Licensee Brands. Vendor retains ownership of independently developed generic tools that contain no Epit IP or Customer-specific Works; Customer ownership and support rights otherwise remain unchanged. During the term of this Agreement you hereby grant to us a paid-up, royalty-free, nonexclusive, worldwide right and license, under all of your intellectual property rights, solely to the extent necessary to support and maintain your Application and its connection to the Service, to: (i) use, perform and display your Application (to the extent you have provided us the means to do so) and Licensee Brands; (ii) link to and direct users to your Application; and (iii) sublicense the foregoing rights solely to our service providers acting on our behalf in connection with hosting, operating and maintaining the Service, provided that such service providers are bound by written obligations at least as protective of your rights as this Agreement. Epit shall not use your Application or any Licensee Brands in connection with any other customer's application or offering without your prior written consent. Following the termination of this Agreement and upon written request from you, Epit shall make commercially reasonable efforts, as determined in its sole discretion, to remove all references and links to your Application and any Licensee Brands from the Epit website and service. Epit shall have no other obligation to delete copies of, or references or links to, your Application.",
+                        "other_edits": []
+                    },
+                    {
+                        "position": 2,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 2 concedes approved reuse of separable generic components but still does not cure the overbroad irrevocable licence granted to Epit in Section 3.8, which goes well beyond what either fallback permits.",
+                        "approved_language": "Vendor may reuse separable generic components with prior written Epit consent and necessary Customer permissions, provided no Epit IP or Customer confidential information is transferred or disclosed.",
+                        "suggested_fix": "Your Warranty, Ownership and License Grants. You represent and warrant that: (i) your Application and the Licensee Brands is your original work or was legally obtained; and (ii) our and our sublicensees' and affiliates' use of your Application and the Licensee Brands as permitted by the licenses granted herein will not violate any third party's rights. Except to the extent your Application and its content contains Epit Property, Epit claims no ownership or control over your Application or the content sent, posted or displayed through your Application, or any of the Licensee Brands. During the term of this Agreement you hereby grant to us a paid-up, royalty-free, nonexclusive, worldwide right and license, under all of your intellectual property rights, solely to the extent necessary to support and maintain your Application and its connection to the Service, to: (i) use, perform and display your Application (to the extent you have provided us the means to do so) and Licensee Brands; (ii) link to and direct users to your Application; and (iii) sublicense the foregoing rights solely to our service providers acting on our behalf in connection with hosting, operating and maintaining the Service, provided that such service providers are bound by written obligations at least as protective of your rights as this Agreement. Vendor may reuse separable generic components with prior written Epit consent and necessary Customer permissions, provided no Epit IP or Customer confidential information is transferred or disclosed; absent such consent, Epit shall not use your Application or any Licensee Brands in connection with any other customer's application or offering. Following the termination of this Agreement and upon written request from you, Epit shall make commercially reasonable efforts, as determined in its sole discretion, to remove all references and links to your Application and any Licensee Brands from the Epit website and service. Epit shall have no other obligation to delete copies of, or references or links to, your Application.",
+                        "other_edits": []
+                    }
+                ],
+                "suggested_clause": "",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "High",
+                    "finding_type": "deviation",
+                    "linked_para_identifiers": [
+                        "685A329D",
+                        "3AD36345"
+                    ],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "Ownership and Submissions",
+                    "preferred_position": "Customer owns Works under its written Vendor agreement; Vendor retains limited nonexclusive support/maintenance licence for that Customer Purpose. No Epit IP transfers; Customer-specific Works cannot be reused for another customer without Epit consent.",
+                    "source_clause": "4(3)",
+                    "mapping_status": "mapped",
+                    "mapped_clauses": [
+                        "3.8 Proprietary Rights > Your Warranty , Ownership and License Grants",
+                        "2.2 Directory > Submission Requirements"
+                    ],
+                    "found_by": "heading_path"
+                }
+            }
+        },
+        {
+            "rule_title": "Integration Testing",
+            "rule_type": "Primary",
+            "rule_instruction": "Verify Epit-controlled testing, reasonable satisfaction and written approval before production, Vendor costs and no certification or warranty.",
+            "rule_description": "Vendor cooperates in requested testing with Epit/Customer; Epit explains deficiencies and may permit correction. Production requires Epit’s reasonable satisfaction and written approval; Vendor bears testing/remediation costs. Approval is not certification, endorsement or warranty.",
+            "content": {
+                "rule_index": 5,
+                "para_identifiers": [],
+                "matched_clause_name": "",
+                "status": "Not Found",
+                "reason": "No supplied paragraph establishes an integration testing process, a requirement for Epit's written approval before production, any obligation to explain deficiencies, a correction opportunity, or Vendor cost allocation for testing. The subject is wholly absent from the contract.",
+                "suggestion": "Adds an integration testing clause requiring Vendor cooperation, written deficiency notice, correction opportunity, Epit written approval before production, Vendor cost allocation, and a disclaimer that approval is not a certification or warranty.",
+                "suggested_fix": "",
+                "rule_id": "R06",
+                "outcome": "not_found",
+                "matched_position": null,
+                "confidence": 1,
+                "quote": "",
+                "other_edits": [],
+                "fallbacks": [],
+                "suggested_clause": "Integration Testing. You shall cooperate fully with any integration testing requested by Epit, including providing access to your Application and relevant technical resources as reasonably required. Epit shall notify you in writing of any deficiencies identified during testing and shall provide you a reasonable opportunity to correct such deficiencies before a further test is conducted. Your Application may not be deployed into production use of the Service until Epit is reasonably satisfied with the results of testing and has provided its written approval. You shall bear all costs of testing and any remediation required to achieve approval. Epit's written approval does not constitute a certification, endorsement or warranty of your Application or its fitness for any purpose.",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "High",
+                    "finding_type": "omission",
+                    "linked_para_identifiers": [],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "Integration Testing",
+                    "preferred_position": "Vendor cooperates in requested testing with Epit/Customer; Epit explains deficiencies and may permit correction. Production requires Epit’s reasonable satisfaction and written approval; Vendor bears testing/remediation costs. Approval is not certification, endorsement or warranty.",
+                    "source_clause": "5",
+                    "mapping_status": "no_clause",
+                    "mapped_clauses": [],
+                    "found_by": "search"
+                }
+            }
+        },
+        {
+            "rule_title": "Customer Licensing and Pricing",
+            "rule_type": "Primary",
+            "rule_instruction": "Verify successful testing prerequisite, comparable-use pricing parity, notice and extension of better terms to Customers, and compliance records.",
+            "rule_description": "After successful requested testing, Vendor may license to Customers; fees cannot exceed comparable-use customer fees. Vendor notifies Epit and offers Customers more favourable comparable terms, maintaining compliance records subject to law.",
+            "content": {
+                "rule_index": 6,
+                "para_identifiers": [],
+                "matched_clause_name": "",
+                "status": "Not Found",
+                "reason": "No supplied paragraph establishes a successful-testing prerequisite to customer licensing, comparable-use pricing parity, an obligation to notify Epit, an obligation to extend more favourable terms to Customers, or compliance record-keeping. The contract is silent on this subject.",
+                "suggestion": "Adds a customer licensing and pricing clause conditioning Customer licensing on successful integration testing approval, capping Customer fees at comparable-use parity, requiring notice to Epit, extension of better terms to similarly situated Customers, and compliance record-keeping.",
+                "suggested_fix": "",
+                "rule_id": "R07",
+                "outcome": "not_found",
+                "matched_position": null,
+                "confidence": 1,
+                "quote": "",
+                "other_edits": [],
+                "fallbacks": [],
+                "suggested_clause": "Customer Licensing and Pricing. Following Epit's written approval of your Application pursuant to the integration testing process, you may license your Application to customers (\"Customers\"). The fees you charge Customers for use of your Application in connection with the Service may not exceed the fees you charge comparable customers for comparable use. You shall notify Epit promptly in writing before licensing your Application to any Customer. Where you offer any Customer terms more favourable than those generally available for comparable use, you shall extend those more favourable terms to all similarly situated Customers. You shall maintain accurate records sufficient to demonstrate compliance with this clause for so long as required by applicable law, and shall make such records available to Epit upon reasonable written request.",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "High",
+                    "finding_type": "omission",
+                    "linked_para_identifiers": [],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "Customer Licensing and Pricing",
+                    "preferred_position": "After successful requested testing, Vendor may license to Customers; fees cannot exceed comparable-use customer fees. Vendor notifies Epit and offers Customers more favourable comparable terms, maintaining compliance records subject to law.",
+                    "source_clause": "6",
+                    "mapping_status": "no_clause",
+                    "mapped_clauses": [],
+                    "found_by": "search"
+                }
+            }
+        },
+        {
+            "rule_title": "Support",
+            "rule_type": "Primary",
+            "rule_instruction": "Verify Vendor support responsibility, Epit discretion, contacts, cooperation, standard-rate charges and Vendor-funded resolution.",
+            "rule_description": "Vendor supports Vendor Software and promptly resolves attributable issues at its expense. Epit has no support obligation, may assist or refer Customers, and may charge Vendor standard rates; parties exchange contacts and cooperate.",
+            "content": {
+                "rule_index": 7,
+                "para_identifiers": [
+                    "6EC38D91"
+                ],
+                "matched_clause_name": "Support",
+                "status": "Medium",
+                "reason": "Section 1.9 confirms Epit has no support obligation and that the Vendor is solely responsible for user support, satisfying those elements. Epit may redirect users to the Vendor's email address, providing partial referral. However, Section 1.9 contains no provision for Epit charging Vendor standard rates for any support it elects to provide, no obligation on either party to exchange support contacts, and no cooperation obligation. The client therefore lacks the standard-rate charge mechanism and the contact/cooperation framework the position requires.",
+                "suggestion": "Adds standard-rate charge mechanism and contact/cooperation framework to Section 1.9.",
+                "suggested_fix": "Support. Epit has no obligation to provide you or your users with support, software upgrades, enhancements or modifications to the API (\"Support\"). You understand and agree that you are solely responsible for providing user support and any other technical assistance for your Application, and shall promptly resolve at your own expense any issues attributable to your Application. Epit may redirect users and potential users of your Application to your email address on your account for purposes of answering general Application inquiries and support questions. If Epit elects at any time to provide Support, it shall be considered part of the Service for purposes of Section 7, and Epit may terminate the Support at any time without notice to you for any or no reason; any Support Epit elects to provide may be charged to you at Epit's standard rates then in effect. Each party shall designate and maintain a support contact and shall provide the other party with current contact details for that person. The parties shall cooperate in good faith to resolve issues that may involve both the API and your Application.",
+                "rule_id": "R08",
+                "outcome": "issue",
+                "matched_position": null,
+                "confidence": 1,
+                "quote": "",
+                "other_edits": [],
+                "fallbacks": [
+                    {
+                        "position": 1,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 1 requires Epit to provide a reasonable advance estimate before undertaking chargeable non-urgent support. Section 1.9 contains no chargeable support mechanism at all, so the estimate requirement cannot be met.",
+                        "approved_language": "Epit shall provide a reasonable estimate before undertaking chargeable nonurgent support for Vendor; urgent support may be charged at standard rates.",
+                        "suggested_fix": "Support. Epit has no obligation to provide you or your users with support, software upgrades, enhancements or modifications to the API (\"Support\"). You understand and agree that you are solely responsible for providing user support and any other technical assistance for your Application, and shall promptly resolve at your own expense any issues attributable to your Application. Epit may redirect users and potential users of your Application to your email address on your account for purposes of answering general Application inquiries and support questions. If Epit elects at any time to provide Support, it shall be considered part of the Service for purposes of Section 7, and Epit may terminate the Support at any time without notice to you for any or no reason; any Support Epit elects to provide may be charged to you at Epit's standard rates then in effect, provided that Epit shall provide a reasonable estimate before undertaking chargeable nonurgent support for Vendor; urgent support may be charged at standard rates. Each party shall designate and maintain a support contact and shall provide the other party with current contact details for that person. The parties shall cooperate in good faith to resolve issues that may involve both the API and your Application.",
+                        "other_edits": []
+                    },
+                    {
+                        "position": 2,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 2 requires agreed included support hours in writing and a standard-rate charge for additional discretionary support. Section 1.9 provides neither; if anything it confirms Epit may terminate any elected support at any time without notice, which is inconsistent with agreed included hours.",
+                        "approved_language": "Epit shall provide the limited support hours expressly agreed in writing without charge; additional support is discretionary and chargeable at standard rates. Vendor remains responsible for Vendor Software.",
+                        "suggested_fix": "Support. Epit has no obligation to provide you or your users with support, software upgrades, enhancements or modifications to the API (\"Support\"). You understand and agree that you are solely responsible for providing user support and any other technical assistance for your Application, and shall promptly resolve at your own expense any issues attributable to your Application. You remain responsible for your Application at all times. Epit shall provide the limited support hours expressly agreed in writing without charge; additional support is discretionary and chargeable at standard rates. Epit may redirect users and potential users of your Application to your email address on your account for purposes of answering general Application inquiries and support questions. If Epit elects at any time to provide Support beyond the agreed included hours, it shall be considered part of the Service for purposes of Section 7, and Epit may terminate such Support at any time without notice to you for any or no reason. Each party shall designate and maintain a support contact and shall provide the other party with current contact details for that person. The parties shall cooperate in good faith to resolve issues that may involve both the API and your Application.",
+                        "other_edits": []
+                    }
+                ],
+                "suggested_clause": "",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "Medium",
+                    "finding_type": "deviation",
+                    "linked_para_identifiers": [],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "Support",
+                    "preferred_position": "Vendor supports Vendor Software and promptly resolves attributable issues at its expense. Epit has no support obligation, may assist or refer Customers, and may charge Vendor standard rates; parties exchange contacts and cooperate.",
+                    "source_clause": "7",
+                    "mapping_status": "mapped",
+                    "mapped_clauses": [
+                        "1.9 Description, Licenses, and Restrictions > Sup p ort"
+                    ],
+                    "found_by": "heading_path"
+                }
+            }
+        },
+        {
+            "rule_title": "Advertising and Use of Name",
+            "rule_type": "Primary",
+            "rule_instruction": "Verify accurate basic compatibility statements only, prior approval for other marks and headlines, and withdrawal rights.",
+            "rule_description": "Vendor may make accurate basic compatibility statements reflecting achieved integration or public standards; other Epit name/mark use and press-release headlines require prior written consent. Epit may withdraw consent and Vendor promptly ceases use.",
+            "content": {
+                "rule_index": 8,
+                "para_identifiers": [
+                    "2688F429"
+                ],
+                "matched_clause_name": "Publicity",
+                "status": "Medium",
+                "reason": "Section 5 allows Vendor to promote its platform broadly in any media without prior written consent from Epit, subject only to truthfulness and compliance with Trademark Guidelines. There is no requirement for prior written consent before using Epit Brands in press-release headlines or other mark uses beyond basic compatibility statements, and no withdrawal-of-consent mechanism obliging Vendor to promptly cease use. Epit therefore lacks the approval gate and withdrawal right the position requires.",
+                "suggestion": "Replaces Section 5 to restrict Vendor to accurate basic compatibility statements without prior consent, require Epit's prior written consent for all other Epit name or mark use and press-release headlines, and give Epit a withdrawal right with prompt cessation obligation.",
+                "suggested_fix": "Publicity. You may make accurate statements that your platform is compatible with, or used with, the Service, provided that such statements accurately reflect the integration you have achieved or publicly available standards and do not imply any endorsement, sponsorship or affiliation beyond your licensed right to use the API. Any other use of the Epit Brands, including use of any Epit name or mark in a press-release headline or in any promotional material beyond a basic compatibility statement, requires Epit's prior written consent. Epit may withdraw any consent granted under this Section at any time by written notice to you, and upon receipt of such notice you shall promptly cease all use of the Epit Brands in the manner for which consent has been withdrawn. Any use of the Epit Brands must at all times comply with the Trademark Guidelines and Section 3.5. In addition, you must submit to us a copy or image of any media release or advertising you create including any Epit Brands, and we request that you provide us a copy of any other media release concerning your Application; these should be submitted via our website.",
+                "rule_id": "R09",
+                "outcome": "issue",
+                "matched_position": null,
+                "confidence": 1,
+                "quote": "You are free to promote your platform, including advertising in traditional and online media and communicating with your users about your offering, so long as you do so truthfully and without implying that your platform is created or endorsed in any manner by Epit",
+                "other_edits": [],
+                "fallbacks": [
+                    {
+                        "position": 1,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 1 concedes a 30-day removal period for printed materials upon withdrawal of consent, but the contract contains no withdrawal-of-consent right at all. The concession addresses the mechanics of cessation, not the absence of the underlying withdrawal right, so the fallback is not met.",
+                        "approved_language": "Upon withdrawal of consent, Vendor shall immediately stop new use and remove existing printed materials within thirty days, unless misleading use requires earlier cessation.",
+                        "suggested_fix": "Publicity. You may make accurate statements that your platform is compatible with, or used with, the Service, provided that such statements accurately reflect the integration you have achieved or publicly available standards and do not imply any endorsement, sponsorship or affiliation beyond your licensed right to use the API. Any other use of the Epit Brands, including use of any Epit name or mark in a press-release headline or in any promotional material beyond a basic compatibility statement, requires Epit's prior written consent. Epit may withdraw any consent granted under this Section at any time by written notice to you; upon receipt of such notice you shall immediately stop all new use of the Epit Brands in the manner for which consent has been withdrawn and shall remove existing printed materials incorporating such use within thirty days, unless the continued display would be misleading, in which case earlier cessation is required. Any use of the Epit Brands must at all times comply with the Trademark Guidelines and Section 3.5. In addition, you must submit to us a copy or image of any media release or advertising you create including any Epit Brands, and we request that you provide us a copy of any other media release concerning your Application; these should be submitted via our website.",
+                        "other_edits": []
+                    },
+                    {
+                        "position": 2,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 2 allows preapproved standard compatibility wording in agreed channels without repeated approval, subject to accuracy and Epit's withdrawal rights. The contract permits far broader promotion without any prior approval and without Epit's withdrawal rights, which exceeds what the concession allows.",
+                        "approved_language": "Vendor may use Epit-approved standard compatibility wording in agreed channels without repeated approval, subject to accuracy and Epit’s withdrawal rights; no endorsement is implied.",
+                        "suggested_fix": "Publicity. You may use Epit-approved standard compatibility wording in channels agreed in writing with Epit without seeking repeated approval for each use, provided that such wording accurately reflects the integration you have achieved or publicly available standards, no endorsement by Epit is implied, and your use remains subject to the Trademark Guidelines and Section 3.5. Any other use of the Epit Brands, including use of any Epit name or mark in a press-release headline or in any promotional material beyond the approved standard compatibility wording, requires Epit's prior written consent. Epit may withdraw any consent or approval granted under this Section at any time by written notice to you; upon receipt of such notice you shall immediately stop all new use of the Epit Brands in the manner for which consent has been withdrawn and shall remove existing printed materials incorporating such use within thirty days, unless the continued display would be misleading, in which case earlier cessation is required. In addition, you must submit to us a copy or image of any media release or advertising you create including any Epit Brands, and we request that you provide us a copy of any other media release concerning your Application; these should be submitted via our website.",
+                        "other_edits": []
+                    }
+                ],
+                "suggested_clause": "",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "Medium",
+                    "finding_type": "omission",
+                    "linked_para_identifiers": [
+                        "15B4D8B8",
+                        "67D8577A"
+                    ],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "Advertising and Use of Name",
+                    "preferred_position": "Vendor may make accurate basic compatibility statements reflecting achieved integration or public standards; other Epit name/mark use and press-release headlines require prior written consent. Epit may withdraw consent and Vendor promptly ceases use.",
+                    "source_clause": "8",
+                    "mapping_status": "mapped",
+                    "mapped_clauses": [
+                        "5 Publicity"
+                    ],
+                    "found_by": "heading_path"
+                }
+            }
+        },
+        {
+            "rule_title": "Audit",
+            "rule_type": "Primary",
+            "rule_instruction": "Check 30-day notice, annual routine audit, reasonable operations protection, material breach cost recovery, urgent exceptions, records and cooperation.",
+            "rule_description": "Epit may audit annually on 30 days’ notice during business hours without unreasonable interference; Epit pays unless material breach found, then Vendor reimburses reasonable costs. Notice/frequency limits waived for reasonable suspected material breach/security incident; Vendor maintains records and cooperates.",
+            "content": {
+                "rule_index": 9,
+                "para_identifiers": [
+                    "3F4D46C6"
+                ],
+                "matched_clause_name": "Monitoring Use of the Epit API",
+                "status": "High",
+                "reason": "Section 1.5 grants Epit access to Vendor's platform and materials 'as reasonably requested' with no 30-day notice, no annual frequency cap, no protection against unreasonable operational interference, no cost allocation (Epit pays / Vendor reimburses on material breach), no urgent-exception carve-out, and no records-maintenance obligation. Vendor has no procedural protections against intrusive or repeated audits and no cost recovery mechanism. Exhibit B is referenced but not supplied, so any additional terms there cannot be verified.",
+                "suggestion": "Replaces Section 1.5 to add 30-day notice, annual frequency cap, business-hours and non-interference protections, cost allocation with material-breach reimbursement, urgent-exception carve-out, and records-maintenance and cooperation obligations.",
+                "suggested_fix": "Monitoring Use of the Epit API. Epit may audit your platform and materials related to your use of the API no more than once per calendar year, on not less than thirty (30) days' prior written notice, during normal business hours and in a manner that does not unreasonably interfere with your operations. You agree to maintain complete and accurate records relating to your use of the API throughout the term of this Agreement and for a period of [number of years] following termination, and to cooperate reasonably with any such audit. Epit shall bear the reasonable costs of each routine audit; provided, however, that if an audit reveals a material breach of this Agreement by you, you shall reimburse Epit for its reasonable costs of that audit. The notice and frequency requirements of this Section shall not apply where Epit reasonably suspects a material breach of this Agreement or a security incident, in which case Epit may conduct an audit on such shorter notice as is reasonable in the circumstances. You agree that Epit may crawl or otherwise monitor your online platforms and you agree not to block or interfere with such efforts by Epit.",
+                "rule_id": "R10",
+                "outcome": "issue",
+                "matched_position": null,
+                "confidence": 1,
+                "quote": "You agree to provide us with access to your platform and/or other materials related to your use of the API as reasonably requested by us to verify your compliance with this Agreement.",
+                "other_edits": [],
+                "fallbacks": [
+                    {
+                        "position": 1,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 1 requires routine audits to begin with remote document review; the contract imposes no such sequencing and the other missing protections (notice, cost, urgency carve-out) are also absent.",
+                        "approved_language": "Routine audits shall begin with remote document review where reasonably sufficient; Epit retains onsite audit rights and urgent exceptions under Section 9.",
+                        "suggested_fix": "Monitoring Use of the Epit API. Epit may audit your platform and materials related to your use of the API no more than once per calendar year, on not less than thirty (30) days' prior written notice, during normal business hours and in a manner that does not unreasonably interfere with your operations. Routine audits shall begin with remote document review where reasonably sufficient; Epit retains onsite audit rights and urgent exceptions under Section 9. You agree to maintain complete and accurate records relating to your use of the API throughout the term of this Agreement and for a period of [number of years] following termination, and to cooperate reasonably with any such audit. Epit shall bear the reasonable costs of each routine audit; provided, however, that if an audit reveals a material breach of this Agreement by you, you shall reimburse Epit for its reasonable costs of that audit. The notice and frequency requirements of this Section shall not apply where Epit reasonably suspects a material breach of this Agreement or a security incident, in which case Epit may conduct an audit on such shorter notice as is reasonable in the circumstances. You agree that Epit may crawl or otherwise monitor your online platforms and you agree not to block or interfere with such efforts by Epit.",
+                        "other_edits": []
+                    },
+                    {
+                        "position": 2,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 2 requires an independent auditor bound to confidentiality for routine audits, with material breach cost recovery and urgent audit rights retained; none of these elements appear in the contract.",
+                        "approved_language": "Routine audits may be conducted by an independent auditor bound to confidentiality, with findings supplied to Epit; urgent breach/security audits and material breach cost recovery remain available.",
+                        "suggested_fix": "Monitoring Use of the Epit API. Epit may audit your platform and materials related to your use of the API no more than once per calendar year, on not less than thirty (30) days' prior written notice, during normal business hours and in a manner that does not unreasonably interfere with your operations. Routine audits may be conducted by an independent auditor bound to confidentiality, with findings supplied to Epit; urgent breach/security audits and material breach cost recovery remain available. You agree to maintain complete and accurate records relating to your use of the API throughout the term of this Agreement and for a period of [number of years] following termination, and to cooperate reasonably with any such audit. Epit shall bear the reasonable costs of each routine audit; provided, however, that if an audit reveals a material breach of this Agreement by you, you shall reimburse Epit for its reasonable costs of that audit. The notice and frequency requirements of this Section shall not apply where Epit reasonably suspects a material breach of this Agreement or a security incident, in which case Epit may conduct an audit on such shorter notice as is reasonable in the circumstances. You agree that Epit may crawl or otherwise monitor your online platforms and you agree not to block or interfere with such efforts by Epit.",
+                        "other_edits": []
+                    }
+                ],
+                "suggested_clause": "",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "High",
+                    "finding_type": "omission",
+                    "linked_para_identifiers": [
+                        "39148925"
+                    ],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "Audit",
+                    "preferred_position": "Epit may audit annually on 30 days’ notice during business hours without unreasonable interference; Epit pays unless material breach found, then Vendor reimburses reasonable costs. Notice/frequency limits waived for reasonable suspected material breach/security incident; Vendor maintains records and cooperates.",
+                    "source_clause": "9",
+                    "mapping_status": "no_clause",
+                    "mapped_clauses": [],
+                    "found_by": "search"
+                }
+            }
+        },
+        {
+            "rule_title": "Remedies and Indemnity",
+            "rule_type": "Primary",
+            "rule_instruction": "Verify Epit equitable relief, broad Vendor third-party defence/indemnity, protected persons, settlement consent and uncapped Vendor exposure.",
+            "rule_description": "Epit may seek injunctive relief without bond where permitted and other remedies. Vendor defends/indemnifies Epit, Affiliates, officers, employees and customers for third-party Vendor Software activities, breach, infringement and personnel acts; settlements imposing obligations or fault require consent. Vendor liability remains unlimited by Section 12.",
+            "content": {
+                "rule_index": 10,
+                "para_identifiers": [
+                    "3CBBF5FE"
+                ],
+                "matched_clause_name": "Indemnity",
+                "status": "High",
+                "reason": "Section 10.7 grants Epit injunctive relief but does not state 'without bond where permitted.' Section 6 indemnity covers Epit and its subsidiaries, affiliates, directors, officers, agents, employees, advertisers and partners but omits 'customers' as a protected class. No settlement consent right is provided, leaving Epit exposed to settlements that impose obligations or admissions without its approval. Vendor liability is uncapped (Section 8 caps only Epit's liability), which satisfies that element. The missing 'without bond' language, absent customer protection and lack of settlement consent are the outstanding gaps.",
+                "suggestion": "Adds 'without bond where permitted by law' to injunctive relief in Section 10.7, extends indemnity to Epit's customers, and requires your consent before any settlement that imposes obligations or admissions on Epit. Section 10.7 is also amended to reflect the bond waiver.",
+                "suggested_fix": "You agree to indemnify and hold Epit, its subsidiaries, affiliates, directors, officers, agents, employees, advertisers, partners and customers harmless from and against any and all claims, liabilities, damages (actual and consequential), losses and expenses (including legal and other professional fees) arising from or in any way related to any third party claims relating to your use of the API, your Application, any violation of this Agreement or any other actions connected with your use of or interaction with, or the Application's use of or interaction with, the Epit Service. Epit shall not enter into any settlement of any such claim that imposes any obligation, restriction or admission of fault on Epit without your prior written consent, which shall not be unreasonably withheld. In the event of such claim, we will provide notice of the claim, suit or action to the contact information we have for you, provided that any failure to deliver such notice to you shall not eliminate or reduce your indemnification obligation hereunder.",
+                "rule_id": "R11",
+                "outcome": "issue",
+                "matched_position": null,
+                "confidence": 1,
+                "quote": "You agree to indemnify and hold Epit, its subsidiaries, affiliates, directors, officers, agents, employees, advertisers and partners harmless from and against any and all claims, liabilities, damages (actual and consequential), losses and expenses (including legal and other professional fees) arising from or in any way related to any third party claims relating to your use of the API, your Application, any violation of this Agreement",
+                "other_edits": [
+                    {
+                        "para_identifier": "369520A6",
+                        "suggested_fix": "10.7 Remedies. You acknowledge that your breach of this Agreement may cause irreparable harm to Epit, the extent of which would be difficult to ascertain. Accordingly, you agree that, in addition to any other remedies to which Epit may be legally entitled, Epit shall have the right to seek immediate injunctive relief without bond where permitted by law in the event of a breach of this Agreement by you or any of your officers, employees, consultants or other agents."
+                    }
+                ],
+                "fallbacks": [
+                    {
+                        "position": 1,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 1 concedes limiting indemnity to claims attributable to Vendor; the contract does not contain that limitation (Vendor is better off on scope), but the gaps in protected persons (customers) and settlement consent remain unaddressed, so the fallback is not fully met.",
+                        "approved_language": "Vendor shall defend and indemnify the protected persons under Section 10(2) to the extent claims arise from Vendor’s specified activities, breach, infringement or personnel acts.",
+                        "suggested_fix": "You agree to indemnify and hold Epit, its subsidiaries, affiliates, directors, officers, agents, employees, advertisers, partners and customers harmless from and against any and all claims, liabilities, damages (actual and consequential), losses and expenses (including legal and other professional fees) arising from or in any way related to any third party claims relating to your use of the API, your Application, any violation of this Agreement or any other actions connected with your use of or interaction with, or the Application's use of or interaction with, the Epit Service, to the extent such claims arise from your specified activities, breach, infringement or the acts or omissions of your personnel. Epit shall not enter into any settlement of any such claim that imposes any obligation, restriction or admission of fault on Epit without your prior written consent, which shall not be unreasonably withheld. In the event of such claim, we will provide notice of the claim, suit or action to the contact information we have for you, provided that any failure to deliver such notice to you shall not eliminate or reduce your indemnification obligation hereunder.",
+                        "other_edits": [
+                            {
+                                "para_identifier": "369520A6",
+                                "suggested_fix": "10.7 Remedies. You acknowledge that your breach of this Agreement may cause irreparable harm to Epit, the extent of which would be difficult to ascertain. Accordingly, you agree that, in addition to any other remedies to which Epit may be legally entitled, Epit shall have the right to seek immediate injunctive relief without bond where permitted by law in the event of a breach of this Agreement by you or any of your officers, employees, consultants or other agents."
+                            }
+                        ]
+                    },
+                    {
+                        "position": 2,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 2 concedes excluding Epit gross negligence/wilful misconduct from indemnity; the contract contains no such exclusion, but the gaps in protected persons and settlement consent persist, so the fallback is not met.",
+                        "approved_language": "Vendor’s indemnity shall not apply to the extent a claim is caused by Epit’s gross negligence or wilful misconduct; all remaining Section 10 and Section 12 protections apply.",
+                        "suggested_fix": "You agree to indemnify and hold Epit, its subsidiaries, affiliates, directors, officers, agents, employees, advertisers, partners and customers harmless from and against any and all claims, liabilities, damages (actual and consequential), losses and expenses (including legal and other professional fees) arising from or in any way related to any third party claims relating to your use of the API, your Application, any violation of this Agreement or any other actions connected with your use of or interaction with, or the Application's use of or interaction with, the Epit Service; provided that your indemnity shall not apply to the extent a claim is caused by Epit's gross negligence or wilful misconduct. Epit shall not enter into any settlement of any such claim that imposes any obligation, restriction or admission of fault on Epit without your prior written consent, which shall not be unreasonably withheld. In the event of such claim, we will provide notice of the claim, suit or action to the contact information we have for you, provided that any failure to deliver such notice to you shall not eliminate or reduce your indemnification obligation hereunder.",
+                        "other_edits": [
+                            {
+                                "para_identifier": "369520A6",
+                                "suggested_fix": "10.7 Remedies. You acknowledge that your breach of this Agreement may cause irreparable harm to Epit, the extent of which would be difficult to ascertain. Accordingly, you agree that, in addition to any other remedies to which Epit may be legally entitled, Epit shall have the right to seek immediate injunctive relief without bond where permitted by law in the event of a breach of this Agreement by you or any of your officers, employees, consultants or other agents."
+                            }
+                        ]
+                    }
+                ],
+                "suggested_clause": "",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "High",
+                    "finding_type": "omission",
+                    "linked_para_identifiers": [
+                        "369520A6",
+                        "18E205C2"
+                    ],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "Remedies and Indemnity",
+                    "preferred_position": "Epit may seek injunctive relief without bond where permitted and other remedies. Vendor defends/indemnifies Epit, Affiliates, officers, employees and customers for third-party Vendor Software activities, breach, infringement and personnel acts; settlements imposing obligations or fault require consent. Vendor liability remains unlimited by Section 12.",
+                    "source_clause": "10(1)–(2); 12",
+                    "mapping_status": "mapped",
+                    "mapped_clauses": [
+                        "6 Indemnity",
+                        "10.7 Term and Termination > Remedies"
+                    ],
+                    "found_by": "heading_path"
+                }
+            }
+        },
+        {
+            "rule_title": "Disclaimer of Warranties",
+            "rule_type": "Primary",
+            "rule_instruction": "Verify sole right-to-disclose warranty and as-is disclaimer including accuracy, compatibility, noninfringement and fitness.",
+            "rule_description": "Epit warrants only its right to disclose Specifications; otherwise as-is, with all other express/implied warranties disclaimed, including accuracy, merchantability, fitness, noninfringement, compatibility and error-free operation.",
+            "content": {
+                "rule_index": 11,
+                "para_identifiers": [
+                    "1A210AF5"
+                ],
+                "matched_clause_name": "Disclaimer of Warranties",
+                "status": "High",
+                "reason": "Sections 7(a)–(d) provide a broad as-is disclaimer covering merchantability, fitness, noninfringement, accuracy, reliability and error-free operation, satisfying those elements. However, the contract contains no positive warranty by Epit of its right to disclose Specifications, which position 0 requires as the sole warranty Epit gives. The absence of that warranty means Epit provides no warranty at all — it gives away less than the position contemplates, which may leave Vendor without a baseline assurance the position was designed to provide.",
+                "suggestion": "Inserts Epit's sole warranty — that it has the right to disclose the API specifications — immediately before the existing as-is disclaimer in Section 7(a), leaving all other disclaimer language unchanged.",
+                "suggested_fix": "YOUR USE OF THE API AND THE SERVICE IS AT YOUR SOLE RISK. EPIT WARRANTS ONLY THAT IT HAS THE RIGHT TO DISCLOSE THE API AND ITS SPECIFICATIONS TO YOU. EXCEPT FOR THAT LIMITED WARRANTY, THE API AND THE SERVICE ARE EACH PROVIDED ON AN \"AS IS\" AND \"AS AVAILABLE\" BASIS. TO THE MAXIMUM EXTENT PERMITTED BY LAW, Epit EXPRESSLY DISCLAIMS ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ACCURACY, COMPATIBILITY AND ERROR-FREE OPERATION.",
+                "rule_id": "R12",
+                "outcome": "issue",
+                "matched_position": null,
+                "confidence": 1,
+                "quote": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, Epit EXPRESSLY DISCLAIMS ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.",
+                "other_edits": [],
+                "fallbacks": [
+                    {
+                        "position": 1,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 1 concedes commercially reasonable correction efforts for reported material specification errors without creating a warranty. The contract makes no such commitment; the concession is simply absent, so the fallback is not met.",
+                        "approved_language": "Epit may use commercially reasonable efforts to address reported material specification errors; this does not create any warranty or obligation to provide updates.",
+                        "suggested_fix": "YOUR USE OF THE API AND THE SERVICE IS AT YOUR SOLE RISK. EPIT WARRANTS ONLY THAT IT HAS THE RIGHT TO DISCLOSE THE API AND ITS SPECIFICATIONS TO YOU. EXCEPT FOR THAT LIMITED WARRANTY, THE API AND THE SERVICE ARE EACH PROVIDED ON AN \"AS IS\" AND \"AS AVAILABLE\" BASIS. Epit may use commercially reasonable efforts to address reported material specification errors; this does not create any warranty or obligation to provide updates. TO THE MAXIMUM EXTENT PERMITTED BY LAW, Epit EXPRESSLY DISCLAIMS ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ACCURACY, COMPATIBILITY AND ERROR-FREE OPERATION.",
+                        "other_edits": []
+                    },
+                    {
+                        "position": 2,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 2 concedes a limited published-version conformity warranty with correction/replacement as sole remedy. The contract contains no such warranty and no correction/replacement obligation, so the fallback is not met.",
+                        "approved_language": "Epit warrants that the supplied Specifications materially correspond to the identified published version at delivery; Epit’s sole contractual remedy obligation is correction or replacement, subject to Section 12. Other warranties remain disclaimed.",
+                        "suggested_fix": "YOUR USE OF THE API AND THE SERVICE IS AT YOUR SOLE RISK. Epit warrants that the supplied API specifications materially correspond to the identified published version at delivery; Epit's sole contractual remedy obligation is correction or replacement, subject to Section 12. EXCEPT FOR THAT LIMITED WARRANTY, THE API AND THE SERVICE ARE EACH PROVIDED ON AN \"AS IS\" AND \"AS AVAILABLE\" BASIS. TO THE MAXIMUM EXTENT PERMITTED BY LAW, Epit EXPRESSLY DISCLAIMS ALL OTHER WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, ACCURACY, COMPATIBILITY AND ERROR-FREE OPERATION.",
+                        "other_edits": []
+                    }
+                ],
+                "suggested_clause": "",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "High",
+                    "finding_type": "omission",
+                    "linked_para_identifiers": [
+                        "30F932A8",
+                        "58101CB6",
+                        "5B715F02"
+                    ],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "Disclaimer of Warranties",
+                    "preferred_position": "Epit warrants only its right to disclose Specifications; otherwise as-is, with all other express/implied warranties disclaimed, including accuracy, merchantability, fitness, noninfringement, compatibility and error-free operation.",
+                    "source_clause": "11",
+                    "mapping_status": "mapped",
+                    "mapped_clauses": [
+                        "7(a) Disclaimer of Warranties",
+                        "7(b) Disclaimer of Warranties",
+                        "7(d) Disclaimer of Warranties",
+                        "7(c) Disclaimer of Warranties"
+                    ],
+                    "found_by": "heading_path"
+                }
+            }
+        },
+        {
+            "rule_title": "Limitation of Liability",
+            "rule_type": "Primary",
+            "rule_instruction": "Verify Epit-only $1,000 aggregate cap and indirect damages exclusion, all theories, lawful exceptions and preservation of Vendor breach/indemnity exposure.",
+            "rule_description": "Epit excludes indirect, incidental, consequential, special, punitive and exemplary damages and caps total liability at $1,000 across theories to maximum lawful extent. Vendor breach and indemnification liabilities are not limited by Section 12.",
+            "content": {
+                "rule_index": 12,
+                "para_identifiers": [
+                    "18E205C2"
+                ],
+                "matched_clause_name": "Limitation of Liability",
+                "status": "High",
+                "reason": "Section 8 excludes all direct, indirect, incidental, special, consequential and exemplary damages in favour of Epit, which satisfies the indirect-damages exclusion element. However, the section contains no aggregate monetary cap whatsoever – the required $1,000 ceiling on Epit's total liability is entirely absent. There is also no carve-out preserving Epit's exposure for its own breach or indemnification obligations. The client therefore has no contractual ceiling on Epit's aggregate liability and no express preservation of Vendor breach/indemnity exposure.",
+                "suggestion": "Adds a US$1,000 aggregate cap on Epit's total liability and a carve-out preserving unlimited exposure for your own breach and indemnification obligations, while retaining the existing indirect-damages exclusion unchanged.",
+                "suggested_fix": "YOU EXPRESSLY UNDERSTAND AND AGREE THAT Epit, ITS SUBSIDIARIES, AFFILIATES AND LICENSORS, AND OUR AND THEIR RESPECTIVE DIRECTORS, OFFICERS, EMPLOYEES AND AGENTS, SHALL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, COVER OR OTHER INTANGIBLE LOSSES (EVEN IF Epit HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES) RESULTING FROM: (i) THE USE OF OR THE INABILITY TO USE THE API; (ii) UNAUTHORIZED ACCESS TO, OR THE LOSS, CORRUPTION OR ALTERATION OF, YOUR APPLICATION, TRANSMISSIONS, CONTENT OR DATA; (iii) STATEMENTS OR CONDUCT OF ANY THIRD PARTY USING THE APPLICATION OR THE SERVICE; (iv) EPIT'S ACTIONS OR OMISSIONS IN RELIANCE UPON YOUR ACCOUNT INFORMATION AND ANY CHANGES THERETO OR NOTICES RECEIVED THEREFROM; (v) YOUR FAILURE TO PROTECT THE CONFIDENTIALITY OF ANY PASSWORDS OR ACCESS RIGHTS TO YOUR ACCOUNT INFORMATION OR THE ACCOUNT INFORMATION OF ANY USER OF YOUR APPLICATION; (vi) THE ACTS OR OMISSIONS OF ANY THIRD PARTY USING THE APPLICATION OR THE SERVICE; (vii) THE TERMINATION OF AVAILABILITY OF THE API OR THIS AGREEMENT; OR (viii) ANY OTHER MATTER RELATING TO THE API. TO THE MAXIMUM EXTENT PERMITTED BY LAW, EPIT'S TOTAL AGGREGATE LIABILITY TO YOU UNDER OR IN CONNECTION WITH THIS AGREEMENT, UNDER ANY THEORY OF LIABILITY, SHALL NOT EXCEED US$1,000. THE FOREGOING AGGREGATE CAP SHALL NOT APPLY TO, AND SHALL NOT LIMIT, YOUR LIABILITY FOR YOUR OWN BREACH OF THIS AGREEMENT OR YOUR INDEMNIFICATION OBLIGATIONS HEREUNDER, WHICH SHALL REMAIN UNLIMITED.",
+                "rule_id": "R13",
+                "outcome": "issue",
+                "matched_position": null,
+                "confidence": 1,
+                "quote": "SHALL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, COVER OR OTHER INTANGIBLE LOSSES",
+                "other_edits": [],
+                "fallbacks": [
+                    {
+                        "position": 1,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 1 requires a $2,500 aggregate cap with all other Section 12 limitations intact. No cap of any amount exists in the contract, so this fallback is not met.",
+                        "approved_language": "Epit’s total aggregate liability under this Agreement shall not exceed US$2,500; all other Section 12 limitations and Vendor liability treatment remain unchanged.",
+                        "suggested_fix": "YOU EXPRESSLY UNDERSTAND AND AGREE THAT Epit, ITS SUBSIDIARIES, AFFILIATES AND LICENSORS, AND OUR AND THEIR RESPECTIVE DIRECTORS, OFFICERS, EMPLOYEES AND AGENTS, SHALL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, COVER OR OTHER INTANGIBLE LOSSES (EVEN IF Epit HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES) RESULTING FROM: (i) THE USE OF OR THE INABILITY TO USE THE API; (ii) UNAUTHORIZED ACCESS TO, OR THE LOSS, CORRUPTION OR ALTERATION OF, YOUR APPLICATION, TRANSMISSIONS, CONTENT OR DATA; (iii) STATEMENTS OR CONDUCT OF ANY THIRD PARTY USING THE APPLICATION OR THE SERVICE; (iv) EPIT'S ACTIONS OR OMISSIONS IN RELIANCE UPON YOUR ACCOUNT INFORMATION AND ANY CHANGES THERETO OR NOTICES RECEIVED THEREFROM; (v) YOUR FAILURE TO PROTECT THE CONFIDENTIALITY OF ANY PASSWORDS OR ACCESS RIGHTS TO YOUR ACCOUNT INFORMATION OR THE ACCOUNT INFORMATION OF ANY USER OF YOUR APPLICATION; (vi) THE ACTS OR OMISSIONS OF ANY THIRD PARTY USING THE APPLICATION OR THE SERVICE; (vii) THE TERMINATION OF AVAILABILITY OF THE API OR THIS AGREEMENT; OR (viii) ANY OTHER MATTER RELATING TO THE API. TO THE MAXIMUM EXTENT PERMITTED BY LAW, EPIT'S TOTAL AGGREGATE LIABILITY TO YOU UNDER OR IN CONNECTION WITH THIS AGREEMENT, UNDER ANY THEORY OF LIABILITY, SHALL NOT EXCEED US$2,500; ALL OTHER LIMITATIONS IN THIS SECTION AND YOUR UNLIMITED LIABILITY FOR BREACH AND INDEMNIFICATION REMAIN UNCHANGED.",
+                        "other_edits": []
+                    },
+                    {
+                        "position": 2,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 2 requires a $5,000 aggregate cap. No cap of any amount exists in the contract, so this fallback is not met.",
+                        "approved_language": "Epit’s total aggregate liability shall not exceed US$5,000 to the maximum extent permitted by law; excluded damages and unlimited Vendor breach and indemnity exposure remain unchanged.",
+                        "suggested_fix": "YOU EXPRESSLY UNDERSTAND AND AGREE THAT Epit, ITS SUBSIDIARIES, AFFILIATES AND LICENSORS, AND OUR AND THEIR RESPECTIVE DIRECTORS, OFFICERS, EMPLOYEES AND AGENTS, SHALL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, COVER OR OTHER INTANGIBLE LOSSES (EVEN IF Epit HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES) RESULTING FROM: (i) THE USE OF OR THE INABILITY TO USE THE API; (ii) UNAUTHORIZED ACCESS TO, OR THE LOSS, CORRUPTION OR ALTERATION OF, YOUR APPLICATION, TRANSMISSIONS, CONTENT OR DATA; (iii) STATEMENTS OR CONDUCT OF ANY THIRD PARTY USING THE APPLICATION OR THE SERVICE; (iv) EPIT'S ACTIONS OR OMISSIONS IN RELIANCE UPON YOUR ACCOUNT INFORMATION AND ANY CHANGES THERETO OR NOTICES RECEIVED THEREFROM; (v) YOUR FAILURE TO PROTECT THE CONFIDENTIALITY OF ANY PASSWORDS OR ACCESS RIGHTS TO YOUR ACCOUNT INFORMATION OR THE ACCOUNT INFORMATION OF ANY USER OF YOUR APPLICATION; (vi) THE ACTS OR OMISSIONS OF ANY THIRD PARTY USING THE APPLICATION OR THE SERVICE; (vii) THE TERMINATION OF AVAILABILITY OF THE API OR THIS AGREEMENT; OR (viii) ANY OTHER MATTER RELATING TO THE API. TO THE MAXIMUM EXTENT PERMITTED BY LAW, EPIT'S TOTAL AGGREGATE LIABILITY TO YOU UNDER OR IN CONNECTION WITH THIS AGREEMENT, UNDER ANY THEORY OF LIABILITY, SHALL NOT EXCEED US$5,000; THE EXCLUDED DAMAGES CATEGORIES ABOVE AND YOUR UNLIMITED LIABILITY FOR YOUR OWN BREACH OF THIS AGREEMENT AND YOUR INDEMNIFICATION OBLIGATIONS HEREUNDER REMAIN UNCHANGED.",
+                        "other_edits": []
+                    }
+                ],
+                "suggested_clause": "",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "High",
+                    "finding_type": "omission",
+                    "linked_para_identifiers": [],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "Limitation of Liability",
+                    "preferred_position": "Epit excludes indirect, incidental, consequential, special, punitive and exemplary damages and caps total liability at $1,000 across theories to maximum lawful extent. Vendor breach and indemnification liabilities are not limited by Section 12.",
+                    "source_clause": "12; 10(2)",
+                    "mapping_status": "mapped",
+                    "mapped_clauses": [
+                        "8 Limitation of Liability"
+                    ],
+                    "found_by": "heading_path"
+                }
+            }
+        },
+        {
+            "rule_title": "Term and Termination",
+            "rule_type": "Primary",
+            "rule_instruction": "Assess annual renewal, 30-day nonrenewal, asymmetric convenience notice, immediate risk/restriction suspension or termination, 15-day other breach cure and Customer-specific exit.",
+            "rule_description": "Twelve-month term renews annually absent 30-day notice. Epit convenience exit on 30 days, Vendor on 90 days; Epit immediate suspension/termination for restriction breaches or attributable material security risk, other material breach after 15-day cure. Either may terminate for one or all Customers.",
+            "content": {
+                "rule_index": 13,
+                "para_identifiers": [
+                    "60E1CAA4"
+                ],
+                "matched_clause_name": "Epit Termination",
+                "status": "High",
+                "reason": "Section 10.1 sets a 1-year term but provides no annual auto-renewal or 30-day nonrenewal notice. Section 10.2 permits Epit to terminate at any time without any advance notice – no 30-day convenience notice and no 15-day cure period for material breach. Section 10.3 allows the Vendor to terminate at any time by ceasing use, with no 90-day notice obligation. There is no Customer-specific exit mechanism. The client is exposed to immediate termination by Epit with no cure right and no renewal certainty.",
+                "suggestion": "Replaces Section 10.2 to add annual auto-renewal, 30-day nonrenewal notice, 30-day Epit convenience notice, 90-day Vendor convenience notice, immediate suspension/termination for restriction breaches or material security risk, and 15-day cure for other material breach.",
+                "suggested_fix": "Epit Termination. This Agreement shall renew automatically for successive one-year terms unless either party provides the other with written notice of non-renewal at least thirty (30) days before the end of the then-current term. Epit may terminate this Agreement for convenience on thirty (30) days' written notice to you. You may terminate this Agreement for convenience on ninety (90) days' written notice to Epit. Epit may, immediately and without notice, suspend or terminate your use of the API and your rights under this Agreement if you breach any of the restrictions set out in Sections 1.4, 1.8 or 3.5 through 3.7, or if your use of the API creates, in Epit's reasonable determination, a material security risk to the Platform or its users. For any other material breach of this Agreement by you, Epit shall provide written notice specifying the breach in reasonable detail, and this Agreement shall terminate if you have not cured such breach within fifteen (15) days after receipt of that notice. Epit may exercise any of the foregoing rights with respect to one or more of your Applications or Platforms without affecting its rights with respect to any other Application or Platform. In addition, this Agreement shall terminate automatically and without notice immediately upon any breach of the terms of this Agreement by you that is not subject to a cure period under this Section.",
+                "rule_id": "R14",
+                "outcome": "issue",
+                "matched_position": null,
+                "confidence": 1,
+                "quote": "Epit may change, suspend or discontinue the availability of the API, or the functioning of the API with the Service, at any time and without advance notice. Furthermore, Epit may limit, suspend or terminate your use of the API (and your rights under this Agreement) at any time.",
+                "other_edits": [
+                    {
+                        "para_identifier": "35EFBE14",
+                        "suggested_fix": "Term. You agree that this Agreement shall be deemed to be in effect upon the date on which you connect to the API, link your key, or successfully login to activate your platform, for an initial period of one (1) year, and shall thereafter renew in accordance with Section 10.2."
+                    },
+                    {
+                        "para_identifier": "7F588D06",
+                        "suggested_fix": "Your Termination. You may terminate this Agreement for convenience on ninety (90) days' written notice to Epit, subject to Section 10.6. You may also terminate this Agreement with respect to a specific Application or Platform by ceasing use of the API for that Application or Platform and providing written notice to Epit identifying the Application or Platform being discontinued."
+                    }
+                ],
+                "fallbacks": [
+                    {
+                        "position": 1,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 1 requires Epit to give 45 days' notice for convenience termination. Section 10.2 requires no notice at all; the concession is not present and the cure and renewal gaps remain.",
+                        "approved_language": "Epit may terminate for convenience on forty-five days’ written notice; immediate risk and breach rights remain unchanged.",
+                        "suggested_fix": "Epit Termination. This Agreement shall renew automatically for successive one-year terms unless either party provides the other with written notice of non-renewal at least thirty (30) days before the end of the then-current term. Epit may terminate for convenience on forty-five (45) days' written notice to you. You may terminate this Agreement for convenience on ninety (90) days' written notice to Epit. Epit may, immediately and without notice, suspend or terminate your use of the API and your rights under this Agreement if you breach any of the restrictions set out in Sections 1.4, 1.8 or 3.5 through 3.7, or if your use of the API creates, in Epit's reasonable determination, a material security risk to the Platform or its users. For any other material breach of this Agreement by you, Epit shall provide written notice specifying the breach in reasonable detail, and this Agreement shall terminate if you have not cured such breach within fifteen (15) days after receipt of that notice. Epit may exercise any of the foregoing rights with respect to one or more of your Applications or Platforms without affecting its rights with respect to any other Application or Platform. In addition, this Agreement shall terminate automatically and without notice immediately upon any breach of the terms of this Agreement by you that is not subject to a cure period under this Section.",
+                        "other_edits": [
+                            {
+                                "para_identifier": "35EFBE14",
+                                "suggested_fix": "Term. You agree that this Agreement shall be deemed to be in effect upon the date on which you connect to the API, link your key, or successfully login to activate your platform, for an initial period of one (1) year, and shall thereafter renew in accordance with Section 10.2."
+                            },
+                            {
+                                "para_identifier": "7F588D06",
+                                "suggested_fix": "Your Termination. You may terminate this Agreement for convenience on ninety (90) days' written notice to Epit, subject to Section 10.6. You may also terminate this Agreement with respect to a specific Application or Platform by ceasing use of the API for that Application or Platform and providing written notice to Epit identifying the Application or Platform being discontinued."
+                            }
+                        ]
+                    },
+                    {
+                        "position": 2,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 2 requires mutual 60-day convenience notice. The contract requires no notice from either party; the concession is absent and the cure and renewal gaps remain.",
+                        "approved_language": "Either party may terminate for convenience on sixty days’ written notice; Epit retains immediate suspension and termination rights and other material breach remedies under Section 13(2).",
+                        "suggested_fix": "Epit Termination. This Agreement shall renew automatically for successive one-year terms unless either party provides the other with written notice of non-renewal at least thirty (30) days before the end of the then-current term. Either party may terminate for convenience on sixty (60) days' written notice to the other party. Epit retains the right to immediately suspend or terminate your use of the API and your rights under this Agreement if you breach any of the restrictions set out in Sections 1.4, 1.8 or 3.5 through 3.7, or if your use of the API creates, in Epit's reasonable determination, a material security risk to the Platform or its users. For any other material breach of this Agreement by you, Epit shall provide written notice specifying the breach in reasonable detail, and this Agreement shall terminate if you have not cured such breach within fifteen (15) days after receipt of that notice. Epit may exercise any of the foregoing rights with respect to one or more of your Applications or Platforms without affecting its rights with respect to any other Application or Platform. In addition, this Agreement shall terminate automatically and without notice immediately upon any breach of the terms of this Agreement by you that is not subject to a cure period under this Section.",
+                        "other_edits": [
+                            {
+                                "para_identifier": "35EFBE14",
+                                "suggested_fix": "Term. You agree that this Agreement shall be deemed to be in effect upon the date on which you connect to the API, link your key, or successfully login to activate your platform, for an initial period of one (1) year, and shall thereafter renew in accordance with Section 10.2."
+                            },
+                            {
+                                "para_identifier": "7F588D06",
+                                "suggested_fix": "Your Termination. You may terminate this Agreement for convenience on sixty (60) days' written notice to Epit, subject to Section 10.6. You may also terminate this Agreement with respect to a specific Application or Platform by ceasing use of the API for that Application or Platform and providing written notice to Epit identifying the Application or Platform being discontinued."
+                            }
+                        ]
+                    }
+                ],
+                "suggested_clause": "",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "High",
+                    "finding_type": "deviation",
+                    "linked_para_identifiers": [
+                        "35EFBE14",
+                        "7F588D06",
+                        "71231B92",
+                        "073E4C78",
+                        "7C083A48",
+                        "369520A6",
+                        "0C622194"
+                    ],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "Term and Termination",
+                    "preferred_position": "Twelve-month term renews annually absent 30-day notice. Epit convenience exit on 30 days, Vendor on 90 days; Epit immediate suspension/termination for restriction breaches or attributable material security risk, other material breach after 15-day cure. Either may terminate for one or all Customers.",
+                    "source_clause": "13(1)–(2); 1",
+                    "mapping_status": "mapped",
+                    "mapped_clauses": [
+                        "10.2 Term and Termination > Epit Termination",
+                        "10.3 Term and Termination > Your Termination",
+                        "10.5 Term and Termination > Effect of Termination",
+                        "10.1 Term and Termination > Term",
+                        "10.7 Term and Termination > Remedies",
+                        "10.4 Term and Termination > Refusal of Certain Ap p lications",
+                        "10.6 Term and Termination > Survival",
+                        "10.7 Term and Termination"
+                    ],
+                    "found_by": "heading_path"
+                }
+            }
+        },
+        {
+            "rule_title": "Term and Termination",
+            "rule_type": "Primary",
+            "rule_instruction": "Verify cessation, return/destruction and certification on exit or request, consent-only limited retention up to one year, revocation, Customer scope and survival.",
+            "rule_description": "Vendor ceases use, promptly returns/destroys and certifies on expiry, termination or request. Prior Epit consent permits revocable retention solely for existing interface support up to one year; Customer-specific exit limited accordingly. Restrictions, access, ownership, remedies, warranties, liability, return, general matters and accrued/enforcement rights survive.",
+            "content": {
+                "rule_index": 14,
+                "para_identifiers": [
+                    "71231B92"
+                ],
+                "matched_clause_name": "Effect of Termination",
+                "status": "High",
+                "reason": "Section 10.5 terminates all licenses on exit but does not require the Vendor to cease use, return or destroy Epit materials, or provide written certification. There is no consent-gated retention mechanism, no revocation right, and no Customer-specific exit scope. The survival clause (Sections 10.6/10.7) preserves confidentiality and IP ownership but does not include any return or destruction obligation. The client has no contractual mechanism to confirm that its API, keys or confidential information have been purged after termination.",
+                "suggestion": "Replaces Section 10.5 to add Vendor cessation of use, return or destruction and written certification obligations on exit or request, consent-gated limited retention for existing interface support up to one year with Epit's right to revoke, and an express survival list covering all required provisions.",
+                "suggested_fix": "Effect of Termination. Upon the termination or expiry of this Agreement for any reason, the rights granted to you herein, including all licenses to the API and Epit Brands, shall terminate immediately. You shall immediately cease all use of the API, the Epit Brands and all Epit Confidential Information, and shall promptly return to Epit or destroy all copies of Epit Confidential Information, API documentation, Keys and any other Epit materials in your custody or control, and shall provide Epit with written certification of such return or destruction signed by an authorised representative within thirty (30) days after the effective date of termination or expiry. Notwithstanding the foregoing, you may retain minimum necessary copies of Epit materials solely to support existing interfaces of your Application that were live as of the termination date, provided that: (i) Epit has given its prior written consent to such retention; (ii) such retained copies are used solely for that support purpose and remain subject to all restrictions and confidentiality obligations in this Agreement; (iii) such retention shall not exceed one (1) year from the termination date; and (iv) Epit may revoke its consent at any time by written notice, whereupon you shall immediately cease use and complete return or destruction and certification as set out above. Where this Agreement is terminated with respect to a specific Application or Platform only, the foregoing obligations apply solely to Epit materials used exclusively in connection with that Application or Platform. Neither party shall be liable to the other party for damages of any sort resulting solely from the termination of this Agreement. The following provisions shall survive any termination or expiry of this Agreement: Sections 3.1, 3.6, 3.9, 4.1, 5, 6, 7, 8, 9, 10.5, 10.6, 10.7 and 11, together with any accrued payment obligations and any rights or remedies that have accrued prior to termination.",
+                "rule_id": "R15",
+                "outcome": "issue",
+                "matched_position": null,
+                "confidence": 1,
+                "quote": "Upon the termination of this Agreement for any reason the rights granted to you herein, including all licenses to the API and Epit brands shall terminate. Neither party shall be liable to the other party for damages of any sort resulting solely from the termination of this Agreement.",
+                "other_edits": [],
+                "fallbacks": [
+                    {
+                        "position": 1,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 1 requires cessation of use immediately and certified deletion within 30 days. No return, destruction or certification obligation exists in the contract; the concession cannot be satisfied.",
+                        "approved_language": "Vendor shall cease use immediately and complete return or destruction and written certification within thirty days; retained copies remain protected and inaccessible except as expressly approved.",
+                        "suggested_fix": "Effect of Termination. Upon the termination or expiry of this Agreement for any reason, the rights granted to you herein, including all licenses to the API and Epit Brands, shall terminate immediately. You shall cease use of the API, the Epit Brands and all Epit Confidential Information immediately upon termination, and shall complete the return or destruction of all copies of Epit Confidential Information, API documentation, Keys and any other Epit materials in your custody or control, and provide Epit with written certification of such return or destruction signed by an authorised representative, within thirty (30) days after the effective date of termination or expiry. Any copies retained during that thirty-day period shall remain subject to all restrictions and confidentiality obligations in this Agreement and shall not be accessed or used for any purpose. Where this Agreement is terminated with respect to a specific Application or Platform only, the foregoing obligations apply solely to Epit materials used exclusively in connection with that Application or Platform. Neither party shall be liable to the other party for damages of any sort resulting solely from the termination of this Agreement. The following provisions shall survive any termination or expiry of this Agreement: Sections 3.1, 3.6, 3.9, 4.1, 5, 6, 7, 8, 9, 10.5, 10.6, 10.7 and 11, together with any accrued payment obligations and any rights or remedies that have accrued prior to termination.",
+                        "other_edits": []
+                    },
+                    {
+                        "position": 2,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 2 requires a consent-gated retention right for up to 18 months with continuing restrictions and revocation. No such mechanism exists; the concession cannot be satisfied.",
+                        "approved_language": "Epit may consent in writing to retention of minimum necessary copies for existing interface support for up to eighteen months, subject to continuing restrictions and Epit’s right to revoke consent.",
+                        "suggested_fix": "Effect of Termination. Upon the termination or expiry of this Agreement for any reason, the rights granted to you herein, including all licenses to the API and Epit Brands, shall terminate immediately. You shall immediately cease all use of the API, the Epit Brands and all Epit Confidential Information, and shall promptly return to Epit or destroy all copies of Epit Confidential Information, API documentation, Keys and any other Epit materials in your custody or control, and shall provide Epit with written certification of such return or destruction signed by an authorised representative within thirty (30) days after the effective date of termination or expiry. Notwithstanding the foregoing, Epit may consent in writing to your retention of minimum necessary copies of Epit materials solely to support existing interfaces of your Application that were live as of the termination date for up to eighteen (18) months from the termination date, subject to continuing restrictions and confidentiality obligations in this Agreement and Epit's right to revoke such consent at any time by written notice, whereupon you shall immediately cease use and complete return or destruction and certification as set out above. Where this Agreement is terminated with respect to a specific Application or Platform only, the foregoing obligations apply solely to Epit materials used exclusively in connection with that Application or Platform. Neither party shall be liable to the other party for damages of any sort resulting solely from the termination of this Agreement. The following provisions shall survive any termination or expiry of this Agreement: Sections 3.1, 3.6, 3.9, 4.1, 5, 6, 7, 8, 9, 10.5, 10.6, 10.7 and 11, together with any accrued payment obligations and any rights or remedies that have accrued prior to termination.",
+                        "other_edits": []
+                    }
+                ],
+                "suggested_clause": "",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "High",
+                    "finding_type": "omission",
+                    "linked_para_identifiers": [
+                        "073E4C78",
+                        "7C083A48",
+                        "6554B47C",
+                        "60E1CAA4",
+                        "7F588D06"
+                    ],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "Term and Termination",
+                    "preferred_position": "Vendor ceases use, promptly returns/destroys and certifies on expiry, termination or request. Prior Epit consent permits revocable retention solely for existing interface support up to one year; Customer-specific exit limited accordingly. Restrictions, access, ownership, remedies, warranties, liability, return, general matters and accrued/enforcement rights survive.",
+                    "source_clause": "13(3)–(4); 2; 4",
+                    "mapping_status": "mapped",
+                    "mapped_clauses": [
+                        "10.5 Term and Termination > Effect of Termination",
+                        "10.2 Term and Termination > Epit Termination",
+                        "10.1 Term and Termination > Term",
+                        "10.3 Term and Termination > Your Termination",
+                        "10.4 Term and Termination > Refusal of Certain Ap p lications",
+                        "10.7 Term and Termination > Remedies",
+                        "10.6 Term and Termination > Survival",
+                        "10.7 Term and Termination"
+                    ],
+                    "found_by": "heading_path"
+                }
+            }
+        },
+        {
+            "rule_title": "General",
+            "rule_type": "Primary",
+            "rule_instruction": "Verify Vendor assignment consent and invalidity of unauthorised transfer, preserving Epit affiliate/successor assignment freedom.",
+            "rule_description": "Vendor assignment requires prior written Epit consent; unauthorised assignment void. Epit may assign to Affiliate or successor without Vendor consent.",
+            "content": {
+                "rule_index": 15,
+                "para_identifiers": [
+                    "3BD72690"
+                ],
+                "matched_clause_name": "Miscellaneous",
+                "status": "Medium",
+                "reason": "Section 12.7 prohibits Vendor assignment except to a merger or successor acquiring substantially all relevant business and assets, with no general prior-written-consent mechanism and no statement that unauthorised assignments are void. Epit's assignment right is limited to the same merger/successor scenario and does not expressly extend to Affiliates. The client cannot obtain Epit's consent to a non-successor assignment, and there is no express invalidity provision for unauthorised transfers. Epit also lacks the express freedom to assign to an Affiliate without Vendor consent.",
+                "suggestion": "Replaces Section 12.7 to require Epit's prior written consent for any Vendor assignment, void unauthorised assignments, and expressly permit Epit to assign to an Affiliate or successor without Vendor consent.",
+                "suggested_fix": "You may not assign or transfer your rights or obligations under this Agreement without the prior written consent of Epit, and any purported assignment or transfer without such consent shall be void and of no effect. Epit may assign this Agreement, without your consent, to (i) any affiliate of Epit, or (ii) a third party into which Epit has merged or which has otherwise succeeded to all or substantially all of its business and assets to which this Agreement pertains, by purchase of stock, assets, merger, reorganisation or otherwise, and which has assumed in writing or by operation of law its obligations under this Agreement.",
+                "rule_id": "R16",
+                "outcome": "issue",
+                "matched_position": null,
+                "confidence": 1,
+                "quote": "You may not assign or transfer your rights or obligations under this Agreement, except that both you and Epit may assign this Agreement to a third party into which it has merged or which has otherwise succeeded to all or substantially all of its business and assets",
+                "other_edits": [],
+                "fallbacks": [
+                    {
+                        "position": 1,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 1 requires a reasonable-consent standard for Vendor assignment. Section 12.7 contains no consent mechanism at all; the concession cannot be applied.",
+                        "approved_language": "Epit shall not unreasonably withhold consent to Vendor assignment where the assignee demonstrates equivalent security, technical capability and written assumption of obligations.",
+                        "suggested_fix": "You may not assign or transfer your rights or obligations under this Agreement without the prior written consent of Epit, and any purported assignment or transfer without such consent shall be void and of no effect. Epit shall not unreasonably withhold consent to your assignment where the proposed assignee demonstrates equivalent security, technical capability and has provided written assumption of your obligations under this Agreement. Epit may assign this Agreement, without your consent, to (i) any affiliate of Epit, or (ii) a third party into which Epit has merged or which has otherwise succeeded to all or substantially all of its business and assets to which this Agreement pertains, by purchase of stock, assets, merger, reorganisation or otherwise, and which has assumed in writing or by operation of law its obligations under this Agreement.",
+                        "other_edits": []
+                    },
+                    {
+                        "position": 2,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 2 requires prior written notice and Epit's reasonable objection right for qualified successor assignments. Section 12.7 permits successor assignment without notice or objection and omits the invalidity provision; the concession's conditions are not present.",
+                        "approved_language": "Vendor may assign to a successor acquiring substantially all relevant assets on prior written notice, subject to Epit’s reasonable objection on security, competitive or performance grounds and written assumption.",
+                        "suggested_fix": "You may not assign or transfer your rights or obligations under this Agreement without the prior written consent of Epit, and any purported assignment or transfer without such consent shall be void and of no effect; provided that you may assign this Agreement to a successor acquiring substantially all of the business and assets to which this Agreement pertains, on prior written notice to Epit, subject to Epit's right to object on reasonable security, competitive or performance grounds within thirty (30) days of such notice, and provided that the assignee has provided written assumption of your obligations under this Agreement. Epit may assign this Agreement, without your consent, to (i) any affiliate of Epit, or (ii) a third party into which Epit has merged or which has otherwise succeeded to all or substantially all of its business and assets to which this Agreement pertains, by purchase of stock, assets, merger, reorganisation or otherwise, and which has assumed in writing or by operation of law its obligations under this Agreement.",
+                        "other_edits": []
+                    }
+                ],
+                "suggested_clause": "",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "Medium",
+                    "finding_type": "deviation",
+                    "linked_para_identifiers": [],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "General",
+                    "preferred_position": "Vendor assignment requires prior written Epit consent; unauthorised assignment void. Epit may assign to Affiliate or successor without Vendor consent.",
+                    "source_clause": "14(1)",
+                    "mapping_status": "no_clause",
+                    "mapped_clauses": [],
+                    "found_by": "search"
+                }
+            }
+        },
+        {
+            "rule_title": "General",
+            "rule_type": "Primary",
+            "rule_instruction": "Verify Texas law without conflicts rules and exclusive Denton County state or federal courts with personal jurisdiction consent.",
+            "rule_description": "Texas law governs without conflicts rules; actions exclusively in state or federal courts located in Denton County, Texas, with personal jurisdiction consent.",
+            "content": {
+                "rule_index": 16,
+                "para_identifiers": [
+                    "37E1EA07"
+                ],
+                "matched_clause_name": "Miscellaneous",
+                "status": "Medium",
+                "reason": "Section 12.3 governs by North Carolina law (without conflicts rules) and places exclusive jurisdiction in Wake County, North Carolina courts. The client requires Texas law and exclusive jurisdiction in Denton County, Texas courts. Both the governing law and the venue are wrong. Personal jurisdiction consent is present, but that is the only element satisfied. The client is exposed to litigation in a foreign jurisdiction under a different state's law.",
+                "suggestion": "Replaces Section 12.3 to substitute Texas law (without conflicts rules) and exclusive jurisdiction in state or federal courts in Denton County, Texas, with personal jurisdiction consent, preserving Epit's right to seek injunctive relief in any jurisdiction.",
+                "suggested_fix": "This Agreement and the relationship between you and Epit shall be governed by the laws of the State of Texas without regard to its conflict of law provisions. You and Epit agree to submit to the personal and exclusive jurisdiction of the state and federal courts located within Denton County, Texas. Notwithstanding this, you agree that Epit shall still be allowed to apply for injunctive remedies (or an equivalent type of urgent legal relief) in any applicable jurisdiction.",
+                "rule_id": "R17",
+                "outcome": "issue",
+                "matched_position": null,
+                "confidence": 1,
+                "quote": "This Agreement and the relationship between you and Epit shall be governed by the laws of the State of North Carolina without regard to its conflict of law provisions. You and Epit agree to submit to the personal and exclusive jurisdiction of the courts located within the county of Wake, North Carolina.",
+                "other_edits": [],
+                "fallbacks": [
+                    {
+                        "position": 1,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 1 concedes only remote appearances while keeping Texas law and Denton County venue. Section 12.3 provides neither Texas law nor Denton County venue, so the concession does not account for the departures.",
+                        "approved_language": "Parties consent to remote appearances where permitted by the Denton County court; Texas law and exclusive venue remain unchanged.",
+                        "suggested_fix": "This Agreement and the relationship between you and Epit shall be governed by the laws of the State of Texas without regard to its conflict of law provisions. You and Epit agree to submit to the personal and exclusive jurisdiction of the state and federal courts located within Denton County, Texas, and the parties consent to remote appearances in such courts where permitted by the applicable court. Notwithstanding this, you agree that Epit shall still be allowed to apply for injunctive remedies (or an equivalent type of urgent legal relief) in any applicable jurisdiction.",
+                        "other_edits": []
+                    },
+                    {
+                        "position": 2,
+                        "fallback_id": null,
+                        "verdict": "not_met",
+                        "reason": "Fallback 2 concedes an alternative Texas venue by written agreement but still requires Texas law and Denton County as the base. Section 12.3 provides North Carolina law and Wake County, satisfying neither requirement.",
+                        "approved_language": "Any action shall be brought exclusively in the state or federal courts in Denton County or another Texas venue expressly agreed in writing; Texas law governs.",
+                        "suggested_fix": "This Agreement and the relationship between you and Epit shall be governed by the laws of the State of Texas without regard to its conflict of law provisions. You and Epit agree to submit to the personal and exclusive jurisdiction of the state and federal courts located within Denton County, Texas, or such other Texas venue as the parties may expressly agree in writing. Notwithstanding this, you agree that Epit shall still be allowed to apply for injunctive remedies (or an equivalent type of urgent legal relief) in any applicable jurisdiction.",
+                        "other_edits": []
+                    }
+                ],
+                "suggested_clause": "",
+                "in_scope": true,
+                "details": {
+                    "position": "primary",
+                    "priority": "Medium",
+                    "finding_type": "deviation",
+                    "linked_para_identifiers": [],
+                    "guidance": null,
+                    "comments": null,
+                    "clause_heading": "General",
+                    "preferred_position": "Texas law governs without conflicts rules; actions exclusively in state or federal courts located in Denton County, Texas, with personal jurisdiction consent.",
+                    "source_clause": "14(3)",
+                    "mapping_status": "no_clause",
+                    "mapped_clauses": [],
+                    "found_by": "search"
+                }
+            }
+        }
+    ],
+    "missing_clauses": [
+        {
+            "clause_name": "Notices",
+            "status": "absent",
+            "importance": "high",
+            "explanation": "The agreement contains no clause specifying how formal notices must be given (e.g., in writing, by email or courier, to a designated address), when they are deemed received, or who the authorised recipients are. Without this, the client has no reliable mechanism for serving or receiving contractually effective notices, including termination, breach, or indemnity notices."
+        },
+        {
+            "clause_name": "Fees and Payment Terms",
+            "status": "incomplete",
+            "importance": "high",
+            "explanation": "Section 1.3 references a 'mutually agreed fee schedule herein attached' and reserves Epit's right to change fees, but no fee schedule is reproduced in the supplied text and no payment terms (amount, invoicing, due date, late payment consequences) are set out. The client has no contractual certainty as to what it will be charged or when payment falls due."
+        },
+        {
+            "clause_name": "Dispute Resolution / Escalation",
+            "status": "absent",
+            "importance": "medium",
+            "explanation": "Beyond the governing law and jurisdiction clause (Section 12.3), the agreement contains no pre-litigation dispute escalation or resolution procedure (e.g., good-faith negotiation, mediation). The client is exposed to immediate litigation costs without any contractual obligation to attempt resolution first."
+        },
+        {
+            "clause_name": "Force Majeure",
+            "status": "absent",
+            "importance": "medium",
+            "explanation": "The agreement contains no force majeure or excused-performance clause. If either party is unable to perform due to circumstances beyond its control, there is no contractual framework allocating that risk or suspending obligations, leaving the client potentially in breach for non-performance it cannot control."
+        },
+        {
+            "clause_name": "Entire Agreement / Amendments",
+            "status": "incomplete",
+            "importance": "medium",
+            "explanation": "Section 12.1 states the agreement is the entire agreement between the parties but contains no clause specifying how it may be amended (e.g., requiring a signed written amendment). Without an amendment procedure, Epit's unilateral ability to change fees (Section 1.3) and usage limits (Section 1.6) is unconstrained by any formal change-control mechanism, and the client cannot rely on the agreement remaining stable."
+        },
+        {
+            "clause_name": "Counterparts / Execution",
+            "status": "absent",
+            "importance": "low",
+            "explanation": "The agreement references a 'Signature Page to follow' but contains no execution or counterparts clause confirming how the agreement is validly signed or that electronic signatures are accepted. This creates uncertainty about the manner and effectiveness of execution."
+        }
+    ],
+    "summary": {
+        "total_rules": 17,
+        "compliant": 1,
+        "meets_fallback": 0,
+        "issues": 14,
+        "not_found": 2,
+        "errors": 0,
+        "out_of_scope": 0,
+        "findings_by_priority": {
+            "High": 12,
+            "Medium": 4
+        },
+        "paragraphs_processed": 50,
+        "clauses_matched": 15,
+        "linked_clause_count": 17,
+        "rules_by_mapping": {
+            "mapped": 10,
+            "no_clause": 7
+        }
+    },
+    "playbook_id": "string",
+    "playbook_version": "string",
+    "warnings": [
+        "3 clause(s) span more than one paragraph and were kept whole under their first paragraph id: 1.8, 3.7, 12.7",
+        "The extractor sent only the opening of 2 non-clause unit(s), so they were left out: front_matter front_matter-1, signature signature-52. Call the extractor with ?include_steps=true to have them read.",
+        "1 rule(s) were anchored outside the clauses whose headings matched them: Ownership and Submissions (R04)",
+        "General (R16): the suggested wording sets thirty (30) days, which neither the playbook nor the contract clause states. Check it before the fix is used."
+    ]
+}

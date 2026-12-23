@@ -47,16 +47,20 @@ def build_para_map(textinformation: List[Any]) -> Dict[str, str]:
     and guarantees the caller's own paragraph id (e.g. "P0026") instead of a
     section number the model infers from the contract's own text.
     """
-    para_map: Dict[str, str] = {}
+    para_map: Dict[str, Dict[str, str]] = {}
     for para in textinformation:
         for title in extract_clause_titles(para.text):
             key = _norm_title(title)
             if key and key not in para_map:
-                para_map[key] = para.paraindetifier
+                para_map[key] = {
+                    "clause_type": para.clause_type,
+                    "canonical_type": para.canonical_type,
+                    "risk": para.risk,
+                }
     return para_map
 
 
-def _apply_para_ids(risks: List[RiskComplianceInsight], para_map: Optional[Dict[str, str]]) -> None:
+def _apply_para_ids(risks: List[RiskComplianceInsight], para_map: Optional[Dict[str, Dict[str, str]]]) -> None:
     """Overwrite each risk's para_identifier with the grounded input paragraph id."""
     if not para_map:
         return
@@ -105,7 +109,7 @@ async def _risk_consensus(model: Any, content: str, session_id: str) -> List[Ris
 
 
 async def analyze_contract_2call(
-    model: Any, content: str, session_id: str, para_map: Optional[Dict[str, str]] = None
+    model: Any, content: str, session_id: str, para_map: Optional[Dict[str, Dict[str, str]]] = None
 ) -> Tuple[ContractAnalyzerResponse, Dict[str, float]]:
     """Sections and risk consensus run concurrently, merged into one response."""
     t0 = time.time()
@@ -125,7 +129,7 @@ async def analyze_contract_2call(
     return response, {"total_s": total}
 
 
-def get_key_information_stream(model: Any, content: str, session_id: str, para_map: Optional[Dict[str, str]] = None) -> Any:
+def get_key_information_stream(model: Any, content: str, session_id: str, para_map: Optional[Dict[str, Dict[str, str]]] = None) -> Any:
     """Stream sections live while the risk consensus runs; splice into one JSON object."""
 
     async def event_stream() -> Any:

@@ -1,0 +1,3683 @@
+{
+  "document": {
+    "source": "Professional Services MSA - Negotiated Test V2.docx",
+    "paragraphs": 173,
+    "main_list": null,
+    "units": 48,
+    "clauses": 41,
+    "clauses_by_rule": {
+      "T2 typed_numbering": 24,
+      "T1 Article body (text under a numbered Article heading)": 17
+    },
+    "quality_gates": {
+      "all_paragraphs_assigned": true,
+      "clause_units": 44,
+      "untitled_units": 8,
+      "heading_only_units": 0,
+      "units_over_600_words": 0,
+      "median_words": 51,
+      "units_from_weak_signals_T6_T7": 2,
+      "long_units_with_a_possible_missed_boundary": [],
+      "signature_blocks_with_a_possible_missed_attachment": [],
+      "send_to_llm_segmenter": false
+    },
+    "references_found": 14,
+    "broken_references": [],
+    "partly_resolved_references": [],
+    "placeholders": [],
+    "attachments": [
+      {
+        "name": "Exhibit 1. Definitions.",
+        "unit_id": "attachment-47",
+        "prefix": "Exhibit1",
+        "paragraphs": 37,
+        "clauses": 36
+      },
+      {
+        "name": "Exhibit 2. Form of Statement of Work.",
+        "unit_id": "attachment-48",
+        "prefix": "Exhibit2",
+        "paragraphs": 26,
+        "clauses": 8
+      }
+    ]
+  },
+  "non_clause_units": [
+    {
+      "unit_id": "front_matter-1",
+      "kind": "front_matter",
+      "paragraph_ids": [
+        "5770FCB9",
+        "5770FCBB",
+        "P00003",
+        "P00004",
+        "P00005"
+      ],
+      "word_count": 119,
+      "text_start": "PROFESSIONAL SERVICES MASTER SERVICES AGREEMENT This Professional Services Master Services Agreement"
+    },
+    {
+      "unit_id": "untitled-2",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "5770FCBC"
+      ],
+      "word_count": 65,
+      "text_start": "The Parties agree to the terms and conditions set forth in this MSA and in each Statement of Work ex"
+    },
+    {
+      "unit_id": "18.1",
+      "kind": "clause",
+      "paragraph_ids": [
+        "5770FCEF"
+      ],
+      "word_count": 7,
+      "text_start": "Each Party bears its own collection expenses."
+    },
+    {
+      "unit_id": "29.1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "5770FD04",
+        "5770FD05",
+        "5770FD06"
+      ],
+      "word_count": 18,
+      "text_start": "The following Exhibits are incorporated into this MSA: Exhibit 1. Definitions Exhibit 2. Form of Sta"
+    },
+    {
+      "unit_id": "signature-46",
+      "kind": "signature",
+      "paragraph_ids": [
+        "5770FD08",
+        "P00101",
+        "P00102",
+        "P00103",
+        "P00104",
+        "P00105",
+        "P00106",
+        "P00107",
+        "P00108",
+        "P00109",
+        "P00110"
+      ],
+      "word_count": 39,
+      "text_start": "IN WITNESS WHEREOF, the Parties have executed this MSA through their authorized representatives. SER"
+    },
+    {
+      "unit_id": "attachment-47",
+      "kind": "attachment",
+      "paragraph_ids": [
+        "5770FD14",
+        "5770FD15",
+        "5770FD16",
+        "5770FD17",
+        "5770FD18",
+        "5770FD19",
+        "5770FD1A",
+        "5770FD1B",
+        "5770FD1C",
+        "5770FD1D",
+        "5770FD1E",
+        "5770FD1F",
+        "5770FD20",
+        "5770FD21",
+        "5770FD22",
+        "5770FD23",
+        "5770FD24",
+        "5770FD25",
+        "5770FD26",
+        "5770FD27",
+        "5770FD28",
+        "5770FD29",
+        "5770FD2A",
+        "5770FD2B",
+        "5770FD2C",
+        "5770FD2D",
+        "5770FD2E",
+        "5770FD2F",
+        "5770FD30",
+        "5770FD31",
+        "5770FD32",
+        "5770FD33",
+        "5770FD34",
+        "5770FD35",
+        "5770FD36",
+        "5770FD37",
+        "5770FD38"
+      ],
+      "word_count": 1778,
+      "text_start": "Exhibit 1. Definitions. The following terms used in the Agreement shall have the meanings indicated:"
+    },
+    {
+      "unit_id": "attachment-48",
+      "kind": "attachment",
+      "paragraph_ids": [
+        "5770FD3A",
+        "P00149",
+        "5770FD3B",
+        "P00151",
+        "5770FD3C",
+        "5770FD3D",
+        "5770FD3E",
+        "5770FD3F",
+        "5770FD40",
+        "5770FD41",
+        "5770FD42",
+        "5770FD43",
+        "5770FD44",
+        "P00161",
+        "5770FD45",
+        "5770FD7C",
+        "P00164",
+        "P00165",
+        "P00166",
+        "P00167",
+        "P00168",
+        "P00169",
+        "P00170",
+        "P00171",
+        "P00172",
+        "P00173"
+      ],
+      "word_count": 359,
+      "text_start": "Exhibit 2. Form of Statement of Work. 1. Introduction. This Statement of Work is effective as of Dec"
+    },
+    {
+      "unit_id": "Exhibit2-clause-1",
+      "kind": "clause",
+      "paragraph_ids": [
+        "5770FD3A"
+      ],
+      "word_count": 7,
+      "text_start": "Exhibit 2. Form of Statement of Work.",
+      "attachment": "Exhibit 2. Form of Statement of Work."
+    },
+    {
+      "unit_id": "Exhibit2-signature-10",
+      "kind": "signature",
+      "paragraph_ids": [
+        "P00166",
+        "P00167",
+        "P00168",
+        "P00169",
+        "P00170",
+        "P00171",
+        "P00172",
+        "P00173"
+      ],
+      "word_count": 21,
+      "text_start": "By: ____________________\nAuthorized Signature ____________________\nTaylor Reed ____________________\n",
+      "attachment": "Exhibit 2. Form of Statement of Work."
+    }
+  ],
+  "clauses": [
+    {
+      "unit_id": "1(a)",
+      "label": "1(a)",
+      "article": "1",
+      "heading_path": [
+        "Purpose and Structure of Agreement",
+        "Purpose"
+      ],
+      "title": "Purpose",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCC6"
+      ],
+      "word_count": 21,
+      "text": "(a) Purpose. This MSA establishes the terms governing professional services and related deliverables ordered under mutually executed Statements of Work (SOWs).",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "This MSA establishes the terms governing professional services and related deliverables ordered under mutually executed Statements of Work (SOWs)."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "1(b)",
+      "label": "1(b)",
+      "article": "1",
+      "heading_path": [
+        "Purpose and Structure of Agreement",
+        "Structure"
+      ],
+      "title": "Structure",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCC7"
+      ],
+      "word_count": 20,
+      "text": "(b) Structure. The Agreement consists of this MSA, its Exhibits, and each executed SOW, as amended by signed Change Orders.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "The Agreement consists of this MSA, its Exhibits, and each executed SOW, as amended by signed Change Orders."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "1(c)",
+      "label": "1(c)",
+      "article": "1",
+      "heading_path": [
+        "Purpose and Structure of Agreement",
+        "Definitions"
+      ],
+      "title": "Definitions",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCC8"
+      ],
+      "word_count": 40,
+      "text": "(c) Definitions. All capitalized terms used in the MSA shall have the meanings set forth in Exhibit 1. (Definitions) attached hereto. Other capitalized terms used in the Agreement are defined where they are used and have the meanings so indicated.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "All capitalized terms used in the MSA shall have the meanings set forth in Exhibit 1."
+        },
+        {
+          "id": "S2",
+          "text": "(Definitions) attached hereto."
+        },
+        {
+          "id": "S3",
+          "text": "Other capitalized terms used in the Agreement are defined where they are used and have the meanings so indicated."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Exhibit 1",
+          "resolves_to": "Exhibit 1 (in the document)",
+          "found_by": "attachment"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "1(d)",
+      "label": "1(d)",
+      "article": "1",
+      "heading_path": [
+        "Purpose and Structure of Agreement",
+        "Statements of Work"
+      ],
+      "title": "Statements of Work",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCC9"
+      ],
+      "word_count": 51,
+      "text": "(d) Statements of Work. Each SOW shall substantially follow Exhibit 2. This MSA controls in a conflict unless an SOW expressly identifies the MSA provision being overridden and both Parties sign that deviation. A Change Order controls only the expressly amended scope. Purchase orders and invoices do not amend the Agreement.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Each SOW shall substantially follow Exhibit 2."
+        },
+        {
+          "id": "S2",
+          "text": "This MSA controls in a conflict unless an SOW expressly identifies the MSA provision being overridden and both Parties sign that deviation."
+        },
+        {
+          "id": "S3",
+          "text": "A Change Order controls only the expressly amended scope."
+        },
+        {
+          "id": "S4",
+          "text": "Purchase orders and invoices do not amend the Agreement."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Exhibit 2",
+          "resolves_to": "Exhibit 2 (in the document)",
+          "found_by": "attachment"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "2(a)",
+      "label": "2(a)",
+      "article": "2",
+      "heading_path": [
+        "Term of Agreement"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCCB"
+      ],
+      "word_count": 49,
+      "text": "(a) The MSA begins on the Effective Date and continues for three years, subject to Sections 11 and 12. Each SOW has its own agreed term. Expiration or nonrenewal of the MSA does not terminate an active SOW; the MSA continues to govern that SOW until completion or termination.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "The MSA begins on the Effective Date and continues for three years, subject to Sections 11 and 12."
+        },
+        {
+          "id": "S2",
+          "text": "Each SOW has its own agreed term."
+        },
+        {
+          "id": "S3",
+          "text": "Expiration or nonrenewal of the MSA does not terminate an active SOW; the MSA continues to govern that SOW until completion or termination."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Sections 11",
+          "label": "11",
+          "resolves_to": "11 Renewal",
+          "first_sentence": "Following the initial term, the MSA renews for successive one-year periods unless either Party gives 60 days’ written notice before expiration.",
+          "found_by": "keyword"
+        },
+        {
+          "text": "Sections 12.",
+          "label": "12",
+          "resolves_to": "Article 12 Termination",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "3(a)",
+      "label": "3(a)",
+      "article": "3",
+      "heading_path": [
+        "The Services"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCCD"
+      ],
+      "word_count": 109,
+      "text": "(a) Service Provider will perform certain services and create and provide certain deliverables, as more particularly described in Statements of Work (each an \"SOW\" and collectively \"SOWs\") which will be entered into from time to time and, upon execution by the Parties, will be incorporated and made part of this Agreement (the \"Services\"). Service Provider shall incur no obligation to provide any Services until such time that an SOW has been executed by authorized representatives of both Parties. The existence of this MSA shall not be construed as imposing any obligation upon the Service Provider to agree to an SOW or to otherwise perform any Services for the Customer.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Service Provider will perform certain services and create and provide certain deliverables, as more particularly described in Statements of Work (each an \"SOW\" and collectively \"SOWs\") which will be entered into from time to time and, upon execution by the Parties, will be incorporated and made part of this Agreement (the \"Services\")."
+        },
+        {
+          "id": "S2",
+          "text": "Service Provider shall incur no obligation to provide any Services until such time that an SOW has been executed by authorized representatives of both Parties."
+        },
+        {
+          "id": "S3",
+          "text": "The existence of this MSA shall not be construed as imposing any obligation upon the Service Provider to agree to an SOW or to otherwise perform any Services for the Customer."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "3(b)",
+      "label": "3(b)",
+      "article": "3",
+      "heading_path": [
+        "The Services"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCCE"
+      ],
+      "word_count": 40,
+      "text": "(b) The Parties acknowledge and agree that during the term of the Agreement the Services may be modified and/or expanded from time to time upon a written Change Order executed by authorized representatives of the Parties expressly referencing this Agreement.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "The Parties acknowledge and agree that during the term of the Agreement the Services may be modified and/or expanded from time to time upon a written Change Order executed by authorized representatives of the Parties expressly referencing this Agreement."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "3(c)",
+      "label": "3(c)",
+      "article": "3",
+      "heading_path": [
+        "The Services"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCCF"
+      ],
+      "word_count": 35,
+      "text": "(c) Service Provider shall give Customer ten business days’ prior written notice before subcontracting material Services or replacing approved subcontractors, subject to Customer’s reasonable objection. Service Provider remains fully responsible for their acts and omissions.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Service Provider shall give Customer ten business days’ prior written notice before subcontracting material Services or replacing approved subcontractors, subject to Customer’s reasonable objection."
+        },
+        {
+          "id": "S2",
+          "text": "Service Provider remains fully responsible for their acts and omissions."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "3(d)",
+      "label": "3(d)",
+      "article": "3",
+      "heading_path": [
+        "The Services",
+        "Acceptance"
+      ],
+      "title": "Acceptance",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00018"
+      ],
+      "word_count": 77,
+      "text": "(d) Acceptance. Customer shall have 15 business days to test Deliverables against SOW criteria. Acceptance requires written approval; payment, silence or testing does not constitute acceptance. Service Provider shall correct deficiencies at its expense within 10 business days and resubmit for a new review period. If correction fails or a material deadline is missed, Customer may reject, obtain a refund for affected Deliverables or terminate affected scope, subject to Section 9. Acceptance does not waive warranty rights.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Customer shall have 15 business days to test Deliverables against SOW criteria."
+        },
+        {
+          "id": "S2",
+          "text": "Acceptance requires written approval; payment, silence or testing does not constitute acceptance."
+        },
+        {
+          "id": "S3",
+          "text": "Service Provider shall correct deficiencies at its expense within 10 business days and resubmit for a new review period."
+        },
+        {
+          "id": "S4",
+          "text": "If correction fails or a material deadline is missed, Customer may reject, obtain a refund for affected Deliverables or terminate affected scope, subject to Section 9."
+        },
+        {
+          "id": "S5",
+          "text": "Acceptance does not waive warranty rights."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 9.",
+          "label": "9",
+          "resolves_to": "9 Limitation of Liability; Actions",
+          "first_sentence": "Service Provider’s aggregate liability under an affected SOW shall not exceed 1 times fees paid or payable under that SOW; its confidentiality, data security and indemnity liabilities are subject to a",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "4(a)",
+      "label": "4(a)",
+      "article": "4",
+      "heading_path": [
+        "Fees and Expenses",
+        "Fees"
+      ],
+      "title": "Fees",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCD1"
+      ],
+      "word_count": 27,
+      "text": "(a) Fees. Customer shall pay the fees specified in each SOW, in US dollars. Rates are fixed for each SOW unless Customer expressly approves a Change Order.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Customer shall pay the fees specified in each SOW, in US dollars."
+        },
+        {
+          "id": "S2",
+          "text": "Rates are fixed for each SOW unless Customer expressly approves a Change Order."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "4(b)",
+      "label": "4(b)",
+      "article": "4",
+      "heading_path": [
+        "Fees and Expenses",
+        "Expenses"
+      ],
+      "title": "Expenses",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCD2"
+      ],
+      "word_count": 16,
+      "text": "(b) Expenses. Only expenses expressly budgeted in the SOW or separately approved in writing are reimbursable.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Only expenses expressly budgeted in the SOW or separately approved in writing are reimbursable."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "4(c)",
+      "label": "4(c)",
+      "article": "4",
+      "heading_path": [
+        "Fees and Expenses",
+        "Billing and Payment"
+      ],
+      "title": "Billing and Payment",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCD3"
+      ],
+      "word_count": 76,
+      "text": "(c) Billing and Payment. Invoices shall be submitted monthly in arrears with agreed supporting records. Customer shall pay undisputed amounts within 30 days of receipt. Customer may withhold genuinely disputed amounts and offset amounts finally determined to be due. Service Provider may suspend only affected Services for undisputed overdue amounts after 30 days’ written notice and an opportunity to cure. Overdue undisputed sums accrue interest at the lesser of 1% per month or the lawful maximum.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Invoices shall be submitted monthly in arrears with agreed supporting records."
+        },
+        {
+          "id": "S2",
+          "text": "Customer shall pay undisputed amounts within 30 days of receipt."
+        },
+        {
+          "id": "S3",
+          "text": "Customer may withhold genuinely disputed amounts and offset amounts finally determined to be due."
+        },
+        {
+          "id": "S4",
+          "text": "Service Provider may suspend only affected Services for undisputed overdue amounts after 30 days’ written notice and an opportunity to cure."
+        },
+        {
+          "id": "S5",
+          "text": "Overdue undisputed sums accrue interest at the lesser of 1% per month or the lawful maximum."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "4(d)",
+      "label": "4(d)",
+      "article": "4",
+      "heading_path": [
+        "Fees and Expenses",
+        "Compliance with Laws; Permits and Licenses"
+      ],
+      "title": "Compliance with Laws; Permits and Licenses",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCD4"
+      ],
+      "word_count": 52,
+      "text": "(d) Compliance with Laws; Permits and Licenses. Each Party shall comply with laws applicable to its obligations and maintain its required licenses and permits. Customer pays applicable transaction taxes, excluding taxes on Service Provider’s income, payroll or property. Each Party bears its own compliance costs unless the SOW expressly allocates them otherwise.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Each Party shall comply with laws applicable to its obligations and maintain its required licenses and permits."
+        },
+        {
+          "id": "S2",
+          "text": "Customer pays applicable transaction taxes, excluding taxes on Service Provider’s income, payroll or property."
+        },
+        {
+          "id": "S3",
+          "text": "Each Party bears its own compliance costs unless the SOW expressly allocates them otherwise."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "5",
+      "label": "5",
+      "article": "5",
+      "heading_path": [
+        "Warranty",
+        "Warranty"
+      ],
+      "title": "Warranty",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCD5",
+        "5770FCD6"
+      ],
+      "word_count": 90,
+      "text": "Service Provider warrants that qualified personnel will perform Services professionally and in accordance with generally accepted industry standards and all agreed SOW specifications, acceptance criteria and material deadlines. The warranty period for Deliverables is 90 days after acceptance. No specific business outcome is guaranteed unless expressly agreed in the SOW. Customer may require prompt correction or reperformance at no charge, and if unsuccessful, a refund or termination of affected Services, without limiting other express remedies subject to Section 9. Implied warranties are disclaimed only to the extent permitted by law.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Service Provider warrants that qualified personnel will perform Services professionally and in accordance with generally accepted industry standards and all agreed SOW specifications, acceptance criteria and material deadlines."
+        },
+        {
+          "id": "S2",
+          "text": "The warranty period for Deliverables is 90 days after acceptance."
+        },
+        {
+          "id": "S3",
+          "text": "No specific business outcome is guaranteed unless expressly agreed in the SOW."
+        },
+        {
+          "id": "S4",
+          "text": "Customer may require prompt correction or reperformance at no charge, and if unsuccessful, a refund or termination of affected Services, without limiting other express remedies subject to Section 9."
+        },
+        {
+          "id": "S5",
+          "text": "Implied warranties are disclaimed only to the extent permitted by law."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 9.",
+          "label": "9",
+          "resolves_to": "9 Limitation of Liability; Actions",
+          "first_sentence": "Service Provider’s aggregate liability under an affected SOW shall not exceed 1 times fees paid or payable under that SOW; its confidentiality, data security and indemnity liabilities are subject to a",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "6",
+      "label": "6",
+      "article": "6",
+      "heading_path": [
+        "Ownership of Work Product",
+        "Ownership of Work Product"
+      ],
+      "title": "Ownership of Work Product",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCD7"
+      ],
+      "word_count": 100,
+      "text": "Each Party retains its pre-existing intellectual property, tools, methods and materials (Background IP). Service Provider hereby assigns to Customer upon creation all rights in work product created specifically for Customer under the SOW, excluding Background IP and approved third-party materials. Service Provider shall secure necessary assignments from its personnel. Service Provider grants Customer a perpetual, irrevocable, worldwide, royalty-free, transferable and sublicensable license to embedded Background IP as necessary to exploit the Deliverables. Customer retains its materials and grants Service Provider a limited license to use them solely to perform Services. Disclosed third-party materials remain subject to their agreed license terms.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Each Party retains its pre-existing intellectual property, tools, methods and materials (Background IP)."
+        },
+        {
+          "id": "S2",
+          "text": "Service Provider hereby assigns to Customer upon creation all rights in work product created specifically for Customer under the SOW, excluding Background IP and approved third-party materials."
+        },
+        {
+          "id": "S3",
+          "text": "Service Provider shall secure necessary assignments from its personnel."
+        },
+        {
+          "id": "S4",
+          "text": "Service Provider grants Customer a perpetual, irrevocable, worldwide, royalty-free, transferable and sublicensable license to embedded Background IP as necessary to exploit the Deliverables."
+        },
+        {
+          "id": "S5",
+          "text": "Customer retains its materials and grants Service Provider a limited license to use them solely to perform Services."
+        },
+        {
+          "id": "S6",
+          "text": "Disclosed third-party materials remain subject to their agreed license terms."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "7(a)",
+      "label": "7(a)",
+      "article": "7",
+      "heading_path": [
+        "Confidential Information"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCD9"
+      ],
+      "word_count": 41,
+      "text": "(a) Confidential Information means nonpublic information disclosed by either Party that is designated confidential or reasonably understood to be confidential, including business, technical, financial and customer information, trade secrets and the terms of this Agreement. Ownership remains with the disclosing Party.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Confidential Information means nonpublic information disclosed by either Party that is designated confidential or reasonably understood to be confidential, including business, technical, financial and customer information, trade secrets and the terms of this Agreement."
+        },
+        {
+          "id": "S2",
+          "text": "Ownership remains with the disclosing Party."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "7(b)",
+      "label": "7(b)",
+      "article": "7",
+      "heading_path": [
+        "Confidential Information"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCDA"
+      ],
+      "word_count": 45,
+      "text": "(b) The receiving Party shall use Confidential Information only to perform or exercise rights under the Agreement, protect it with at least reasonable care and disclose it only to representatives with a need to know and binding confidentiality duties. It remains responsible for their compliance.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "The receiving Party shall use Confidential Information only to perform or exercise rights under the Agreement, protect it with at least reasonable care and disclose it only to representatives with a need to know and binding confidentiality duties."
+        },
+        {
+          "id": "S2",
+          "text": "It remains responsible for their compliance."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "7(c)",
+      "label": "7(c)",
+      "article": "7",
+      "heading_path": [
+        "Confidential Information",
+        "Exceptions"
+      ],
+      "title": "Exceptions",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCDB"
+      ],
+      "word_count": 103,
+      "text": "(c) Exceptions. Confidential Information does not include information that: (a) was lawfully in Receiving Party's possession before receipt from Disclosing Party; (b) at or after the time of disclosure, becomes generally available to the public other than through any act or omission of the Receiving Party; (c) is developed by Receiving Party independently of any Confidential Information it receives from Disclosing Party; (d) Receiving Party receives from a Third Party free to make such disclosure without, to the best of Receiving Party's knowledge, breach of any legal or contractual obligation, or (e) is disclosed by Receiving Party with Disclosing Party's prior written approval.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Confidential Information does not include information that: (a) was lawfully in Receiving Party's possession before receipt from Disclosing Party;"
+        },
+        {
+          "id": "S2",
+          "text": "(b) at or after the time of disclosure, becomes generally available to the public other than through any act or omission of the Receiving Party;"
+        },
+        {
+          "id": "S3",
+          "text": "(c) is developed by Receiving Party independently of any Confidential Information it receives from Disclosing Party;"
+        },
+        {
+          "id": "S4",
+          "text": "(d) Receiving Party receives from a Third Party free to make such disclosure without, to the best of Receiving Party's knowledge, breach of any legal or contractual obligation, or (e) is disclosed by Receiving Party with Disclosing Party's prior written approval."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "7(d)",
+      "label": "7(d)",
+      "article": "7",
+      "heading_path": [
+        "Confidential Information",
+        "Required Disclosures"
+      ],
+      "title": "Required Disclosures",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCDC"
+      ],
+      "word_count": 97,
+      "text": "(d) Required Disclosures. If the Receiving Party is confronted with legal action to disclose Confidential Information received under this Agreement, the Receiving Party shall, unless prohibited by applicable law, provide prompt written notice to the Disclosing Party to allow the Disclosing Party an opportunity to seek a protective order or other relief it deems appropriate, and Receiving Party shall reasonably assist disclosing Party in such efforts. If disclosure is nonetheless required, the Receiving Party shall limit its disclosure to only that portion of the Confidential Information which it is advised by its legal counsel must be disclosed.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "If the Receiving Party is confronted with legal action to disclose Confidential Information received under this Agreement, the Receiving Party shall, unless prohibited by applicable law, provide prompt written notice to the Disclosing Party to allow the Disclosing Party an opportunity to seek a protective order or other relief it deems appropriate, and Receiving Party shall reasonably assist disclosing Party in such efforts."
+        },
+        {
+          "id": "S2",
+          "text": "If disclosure is nonetheless required, the Receiving Party shall limit its disclosure to only that portion of the Confidential Information which it is advised by its legal counsel must be disclosed."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "7(e)",
+      "label": "7(e)",
+      "article": "7",
+      "heading_path": [
+        "Confidential Information",
+        "Unauthorized Use or Disclosure of Confidential Information; Equitable Relief"
+      ],
+      "title": "Unauthorized Use or Disclosure of Confidential Information; Equitable Relief",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCDD"
+      ],
+      "word_count": 147,
+      "text": "(e) Unauthorized Use or Disclosure of Confidential Information; Equitable Relief. In the event the Receiving Party discovers that any Confidential Information has been used, disseminated, or accessed in violation of this Agreement, it will immediately notify the Disclosing Party; take all commercially reasonable actions available to minimize the impact of the use, dissemination, or publication; and take any and all necessary steps to prevent any further breach of this Agreement. The Parties agree and acknowledge that any breach or threatened breach regarding the treatment of the Confidential Information may result in irreparable harm to the Disclosing Party for which there may be no adequate remedy at law. In such event the Disclosing Party shall be entitled to seek an injunction, without the necessity of posting a bond, to prevent any further breach of this Agreement, in addition to all other remedies available in Law or at equity.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "In the event the Receiving Party discovers that any Confidential Information has been used, disseminated, or accessed in violation of this Agreement, it will immediately notify the Disclosing Party; take all commercially reasonable actions available to minimize the impact of the use, dissemination, or publication; and take any and all necessary steps to prevent any further breach of this Agreement."
+        },
+        {
+          "id": "S2",
+          "text": "The Parties agree and acknowledge that any breach or threatened breach regarding the treatment of the Confidential Information may result in irreparable harm to the Disclosing Party for which there may be no adequate remedy at law."
+        },
+        {
+          "id": "S3",
+          "text": "In such event the Disclosing Party shall be entitled to seek an injunction, without the necessity of posting a bond, to prevent any further breach of this Agreement, in addition to all other remedies available in Law or at equity."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "7(f)",
+      "label": "7(f)",
+      "article": "7",
+      "heading_path": [
+        "Confidential Information",
+        "Return of Confidential Information; Survival"
+      ],
+      "title": "Return of Confidential Information; Survival",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCDE"
+      ],
+      "word_count": 78,
+      "text": "(f) Return of Confidential Information; Survival. Receiving Party shall promptly return or, at Disclosing Party's option, certify destruction of all copies of Confidential Information at any time upon request or within thirty (30) days following the expiration or earlier termination of the Agreement. Notwithstanding any expiration or termination of this Agreement, Receiving Party's obligations to protect the Confidential Information pursuant to this Section will survive for two (2) years after the expiration or earlier termination of this Agreement.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Receiving Party shall promptly return or, at Disclosing Party's option, certify destruction of all copies of Confidential Information at any time upon request or within thirty (30) days following the expiration or earlier termination of the Agreement."
+        },
+        {
+          "id": "S2",
+          "text": "Notwithstanding any expiration or termination of this Agreement, Receiving Party's obligations to protect the Confidential Information pursuant to this Section will survive for two (2) years after the expiration or earlier termination of this Agreement."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "7(g)",
+      "label": "7(g)",
+      "article": "7",
+      "heading_path": [
+        "Confidential Information",
+        "Data Protection and Information Security"
+      ],
+      "title": "Data Protection and Information Security",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00036"
+      ],
+      "word_count": 88,
+      "text": "(g) Data Protection and Information Security. Service Provider shall process Customer personal information solely on lawful documented instructions, maintain appropriate technical and organizational safeguards, restrict access and obtain prior written approval for subprocessors. Service Provider shall notify Customer within 48 hours of becoming aware of an actual or reasonably suspected incident affecting Customer data, promptly investigate, remediate and cooperate with required notifications. Customer may request reasonable evidence of compliance. Required processing terms must be agreed before processing; data shall be returned or deleted at completion subject to law.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Service Provider shall process Customer personal information solely on lawful documented instructions, maintain appropriate technical and organizational safeguards, restrict access and obtain prior written approval for subprocessors."
+        },
+        {
+          "id": "S2",
+          "text": "Service Provider shall notify Customer within 48 hours of becoming aware of an actual or reasonably suspected incident affecting Customer data, promptly investigate, remediate and cooperate with required notifications."
+        },
+        {
+          "id": "S3",
+          "text": "Customer may request reasonable evidence of compliance."
+        },
+        {
+          "id": "S4",
+          "text": "Required processing terms must be agreed before processing; data shall be returned or deleted at completion subject to law."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "8",
+      "label": "8",
+      "article": "8",
+      "heading_path": [
+        "Indemnification",
+        "Indemnification"
+      ],
+      "title": "Indemnification",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCDF",
+        "5770FCE0"
+      ],
+      "word_count": 124,
+      "text": "Service Provider shall defend and indemnify Customer against third-party claims arising from Service Provider’s negligence, willful misconduct, infringement by Deliverables, employment obligations to its personnel. Customer shall indemnify Service Provider for infringement caused solely by Customer materials supplied for authorized use. IP indemnity excludes claims to the extent caused by unauthorized modifications or combinations not contemplated by the SOW. The indemnified Party shall promptly notify the claim (delay excuses performance only to the extent of material prejudice), permit the indemnifying Party to control defense and reasonably cooperate at its expense. No settlement imposing admission, nonmonetary obligations or incomplete release may be entered without consent. Section 9 governs liability. The indemnities in Section 8 apply to third-party claims and do not eliminate direct contractual remedies.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Service Provider shall defend and indemnify Customer against third-party claims arising from Service Provider’s negligence, willful misconduct, infringement by Deliverables, employment obligations to its personnel."
+        },
+        {
+          "id": "S2",
+          "text": "Customer shall indemnify Service Provider for infringement caused solely by Customer materials supplied for authorized use."
+        },
+        {
+          "id": "S3",
+          "text": "IP indemnity excludes claims to the extent caused by unauthorized modifications or combinations not contemplated by the SOW."
+        },
+        {
+          "id": "S4",
+          "text": "The indemnified Party shall promptly notify the claim (delay excuses performance only to the extent of material prejudice), permit the indemnifying Party to control defense and reasonably cooperate at its expense."
+        },
+        {
+          "id": "S5",
+          "text": "No settlement imposing admission, nonmonetary obligations or incomplete release may be entered without consent."
+        },
+        {
+          "id": "S6",
+          "text": "Section 9 governs liability."
+        },
+        {
+          "id": "S7",
+          "text": "The indemnities in Section 8 apply to third-party claims and do not eliminate direct contractual remedies."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 9",
+          "label": "9",
+          "resolves_to": "9 Limitation of Liability; Actions",
+          "first_sentence": "Service Provider’s aggregate liability under an affected SOW shall not exceed 1 times fees paid or payable under that SOW; its confidentiality, data security and indemnity liabilities are subject to a",
+          "found_by": "keyword"
+        },
+        {
+          "text": "Section 8",
+          "label": "8",
+          "resolves_to": "this clause",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "9",
+      "label": "9",
+      "article": "9",
+      "heading_path": [
+        "Limitation of Liability; Actions",
+        "Limitation of Liability; Actions"
+      ],
+      "title": "Limitation of Liability; Actions",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCE1",
+        "5770FCE2"
+      ],
+      "word_count": 131,
+      "text": "Service Provider’s aggregate liability under an affected SOW shall not exceed 1 times fees paid or payable under that SOW; its confidentiality, data security and indemnity liabilities are subject to a separate cap of 2 times those fees. Customer’s aggregate liability, other than payment obligations, shall not exceed 1 times those fees. For claims not attributable to an SOW, the corresponding multiplier applies to total fees paid or payable under this MSA. Neither Party is liable for indirect, special, consequential or punitive damages or lost profits, except amounts payable to third parties under Section 8. Neither caps nor exclusions apply to fraud, willful misconduct, liability that cannot lawfully be limited, or amounts properly due for Services. No duplicate recovery is permitted. Claims must be brought within the applicable statutory limitation period.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Service Provider’s aggregate liability under an affected SOW shall not exceed 1 times fees paid or payable under that SOW; its confidentiality, data security and indemnity liabilities are subject to a separate cap of 2 times those fees."
+        },
+        {
+          "id": "S2",
+          "text": "Customer’s aggregate liability, other than payment obligations, shall not exceed 1 times those fees."
+        },
+        {
+          "id": "S3",
+          "text": "For claims not attributable to an SOW, the corresponding multiplier applies to total fees paid or payable under this MSA."
+        },
+        {
+          "id": "S4",
+          "text": "Neither Party is liable for indirect, special, consequential or punitive damages or lost profits, except amounts payable to third parties under Section 8."
+        },
+        {
+          "id": "S5",
+          "text": "Neither caps nor exclusions apply to fraud, willful misconduct, liability that cannot lawfully be limited, or amounts properly due for Services."
+        },
+        {
+          "id": "S6",
+          "text": "No duplicate recovery is permitted."
+        },
+        {
+          "id": "S7",
+          "text": "Claims must be brought within the applicable statutory limitation period."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 8.",
+          "label": "8",
+          "resolves_to": "8 Indemnification",
+          "first_sentence": "Service Provider shall defend and indemnify Customer against third-party claims arising from Service Provider’s negligence, willful misconduct, infringement by Deliverables, employment obligations to ",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "10",
+      "label": "10",
+      "article": "10",
+      "heading_path": [
+        "Cooperation of Customer",
+        "Cooperation of Customer"
+      ],
+      "title": "Cooperation of Customer",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCE3"
+      ],
+      "word_count": 41,
+      "text": "Customer shall provide agreed access, information, decisions and resources on time. Service Provider shall promptly notify and mitigate dependency failures; relief is limited to demonstrated direct effects that could not reasonably be avoided, with additional fees subject to Customer’s signed approval.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Customer shall provide agreed access, information, decisions and resources on time."
+        },
+        {
+          "id": "S2",
+          "text": "Service Provider shall promptly notify and mitigate dependency failures; relief is limited to demonstrated direct effects that could not reasonably be avoided, with additional fees subject to Customer’s signed approval."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "11",
+      "label": "11",
+      "article": "11",
+      "heading_path": [
+        "Renewal",
+        "Renewal"
+      ],
+      "title": "Renewal",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCE4"
+      ],
+      "word_count": 31,
+      "text": "Following the initial term, the MSA renews for successive one-year periods unless either Party gives 60 days’ written notice before expiration. SOW renewal occurs only as specified in the applicable SOW.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Following the initial term, the MSA renews for successive one-year periods unless either Party gives 60 days’ written notice before expiration."
+        },
+        {
+          "id": "S2",
+          "text": "SOW renewal occurs only as specified in the applicable SOW."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "12(a)",
+      "label": "12(a)",
+      "article": "12",
+      "heading_path": [
+        "Termination",
+        "Termination for Breach"
+      ],
+      "title": "Termination for Breach",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCE6"
+      ],
+      "word_count": 45,
+      "text": "(a) Termination for Breach. Either Party may terminate the affected SOW or, for a material breach affecting the entire relationship, this MSA, if the other fails to cure a material breach within 15 days after written notice. An incurable material breach permits termination on notice.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Either Party may terminate the affected SOW or, for a material breach affecting the entire relationship, this MSA, if the other fails to cure a material breach within 15 days after written notice."
+        },
+        {
+          "id": "S2",
+          "text": "An incurable material breach permits termination on notice."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "12(b)",
+      "label": "12(b)",
+      "article": "12",
+      "heading_path": [
+        "Termination",
+        "Insolvency"
+      ],
+      "title": "Insolvency",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCE7"
+      ],
+      "word_count": 29,
+      "text": "(b) Insolvency. Either Party may terminate to the extent permitted by applicable bankruptcy and insolvency law if the other ceases business or enters liquidation other than a solvent restructuring.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Either Party may terminate to the extent permitted by applicable bankruptcy and insolvency law if the other ceases business or enters liquidation other than a solvent restructuring."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "12(c)",
+      "label": "12(c)",
+      "article": "12",
+      "heading_path": [
+        "Termination",
+        "Termination for Convenience"
+      ],
+      "title": "Termination for Convenience",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCE8"
+      ],
+      "word_count": 39,
+      "text": "(c) Termination for Convenience. Customer may terminate this MSA or any SOW on 60 days’ written notice without termination penalty. Service Provider may terminate the MSA on 90 days’ notice but shall complete active SOWs unless Customer agrees otherwise.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Customer may terminate this MSA or any SOW on 60 days’ written notice without termination penalty."
+        },
+        {
+          "id": "S2",
+          "text": "Service Provider may terminate the MSA on 90 days’ notice but shall complete active SOWs unless Customer agrees otherwise."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "12(d)",
+      "label": "12(d)",
+      "article": "12",
+      "heading_path": [
+        "Termination",
+        "Obligations upon Termination"
+      ],
+      "title": "Obligations upon Termination",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FCE9"
+      ],
+      "word_count": 72,
+      "text": "(d) Obligations upon Termination. Customer pays only for conforming Services performed and expressly approved unavoidable commitments; Service Provider refunds prepaid amounts for unperformed Services and provides reasonable handover assistance at agreed rates, without charge to remedy its breach. Service Provider shall deliver work product in accordance with Section 6 and refund unearned advances net of properly due amounts. Each Party shall return or destroy Confidential Information under Section 7. Accrued rights survive.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Customer pays only for conforming Services performed and expressly approved unavoidable commitments;"
+        },
+        {
+          "id": "S2",
+          "text": "Service Provider refunds prepaid amounts for unperformed Services and provides reasonable handover assistance at agreed rates, without charge to remedy its breach."
+        },
+        {
+          "id": "S3",
+          "text": "Service Provider shall deliver work product in accordance with Section 6 and refund unearned advances net of properly due amounts."
+        },
+        {
+          "id": "S4",
+          "text": "Each Party shall return or destroy Confidential Information under Section 7."
+        },
+        {
+          "id": "S5",
+          "text": "Accrued rights survive."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 6",
+          "label": "6",
+          "resolves_to": "6 Ownership of Work Product",
+          "first_sentence": "Each Party retains its pre-existing intellectual property, tools, methods and materials (Background IP).",
+          "found_by": "keyword"
+        },
+        {
+          "text": "Section 7.",
+          "label": "7",
+          "resolves_to": "Article 7 Confidential Information",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "14",
+      "label": "14",
+      "article": "14",
+      "heading_path": [
+        "Relationship of the Parties",
+        "Relationship of the Parties"
+      ],
+      "title": "Relationship of the Parties",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCEB"
+      ],
+      "word_count": 216,
+      "text": "The relationship of the Parties hereto is that of independent contractors. Nothing in this Agreement, and no course of dealing between the Parties, shall be construed to create or imply an employment or agency relationship or a partnership or joint venture relationship between the Parties or between one Party and the other Party's employees or agents. Each of the Parties is an independent contractor and neither Party has the authority to bind or contract any obligation in the name of or on account of the other Party or to incur any liability or make any statements, representations, warranties, or commitments on behalf of the other Party, or otherwise act on behalf of the other. The Agreement shall not be construed as constituting either Party as partner, joint venture or fiduciary of the other Party or to create any other form of legal association that would impose liability upon one Party for the act or failure to act of the other Party, or as providing either Party with the right, power or authority (express or implied) to create any duty or obligation of the other Party. Each Party shall be solely responsible for payment of the salaries of its employees and personnel (including withholding of income taxes and social security), workers compensation, and all other employment benefits.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "The relationship of the Parties hereto is that of independent contractors."
+        },
+        {
+          "id": "S2",
+          "text": "Nothing in this Agreement, and no course of dealing between the Parties, shall be construed to create or imply an employment or agency relationship or a partnership or joint venture relationship between the Parties or between one Party and the other Party's employees or agents."
+        },
+        {
+          "id": "S3",
+          "text": "Each of the Parties is an independent contractor and neither Party has the authority to bind or contract any obligation in the name of or on account of the other Party or to incur any liability or make any statements, representations, warranties, or commitments on behalf of the other Party, or otherwise act on behalf of the other."
+        },
+        {
+          "id": "S4",
+          "text": "The Agreement shall not be construed as constituting either Party as partner, joint venture or fiduciary of the other Party or to create any other form of legal association that would impose liability upon one Party for the act or failure to act of the other Party, or as providing either Party with the right, power or authority (express or implied) to create any duty or obligation of the other Party."
+        },
+        {
+          "id": "S5",
+          "text": "Each Party shall be solely responsible for payment of the salaries of its employees and personnel (including withholding of income taxes and social security), workers compensation, and all other employment benefits."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "15",
+      "label": "15",
+      "article": "15",
+      "heading_path": [
+        "Force Majeure",
+        "Force Majeure"
+      ],
+      "title": "Force Majeure",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCEC"
+      ],
+      "word_count": 151,
+      "text": "Neither Party shall be liable hereunder for any failure or delay in the performance of its obligations under this Agreement, except for the payment of money, if such failure or delay is on account of causes beyond its reasonable control, including civil commotion, war, fires, floods, accident, earthquakes, inclement weather, telecommunications line failures, electrical outages, network failures, governmental regulations or controls, casualty, strikes or labor disputes, terrorism, pandemics, epidemics, local disease outbreaks, public health emergencies, communicable diseases, quarantines, or acts of God, in addition to any and all events, regardless of their dissimilarity to the foregoing, beyond the reasonable control of the Party deemed to render performance of the Agreement impracticable or impossible , for so long as such force majeure event is in effect. Each Party shall use reasonable efforts to notify the other Party of the occurrence of such an event within five (5) business days of its occurrence.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Neither Party shall be liable hereunder for any failure or delay in the performance of its obligations under this Agreement, except for the payment of money, if such failure or delay is on account of causes beyond its reasonable control, including civil commotion, war, fires, floods, accident, earthquakes, inclement weather, telecommunications line failures, electrical outages, network failures, governmental regulations or controls, casualty, strikes or labor disputes, terrorism, pandemics, epidemics, local disease outbreaks, public health emergencies, communicable diseases, quarantines, or acts of God, in addition to any and all events, regardless of their dissimilarity to the foregoing, beyond the reasonable control of the Party deemed to render performance of the Agreement impracticable or impossible , for so long as such force majeure event is in effect."
+        },
+        {
+          "id": "S2",
+          "text": "Each Party shall use reasonable efforts to notify the other Party of the occurrence of such an event within five (5) business days of its occurrence."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "16",
+      "label": "16",
+      "article": "16",
+      "heading_path": [
+        "Governing Law and Venue",
+        "Governing Law and Venue"
+      ],
+      "title": "Governing Law and Venue",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCED"
+      ],
+      "word_count": 39,
+      "text": "This Agreement is governed by the laws of Delaware, USA, without regard to conflict-of-laws principles. The Parties consent to exclusive jurisdiction and venue in the state and federal courts of competent jurisdiction located in New Castle County, Delaware, USA.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "This Agreement is governed by the laws of Delaware, USA, without regard to conflict-of-laws principles."
+        },
+        {
+          "id": "S2",
+          "text": "The Parties consent to exclusive jurisdiction and venue in the state and federal courts of competent jurisdiction located in New Castle County, Delaware, USA."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "19",
+      "label": "19",
+      "article": "19",
+      "heading_path": [
+        "Assignment; No Third Party Beneficiaries",
+        "Assignment; No Third Party Beneficiaries"
+      ],
+      "title": "Assignment; No Third Party Beneficiaries",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCF0"
+      ],
+      "word_count": 39,
+      "text": "Customer may assign to an affiliate or successor assuming its obligations on notice. Service Provider requires Customer’s prior written consent to assign. Subcontracting is governed by Section 3. No third party has enforcement rights except permitted successors and assigns.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Customer may assign to an affiliate or successor assuming its obligations on notice."
+        },
+        {
+          "id": "S2",
+          "text": "Service Provider requires Customer’s prior written consent to assign."
+        },
+        {
+          "id": "S3",
+          "text": "Subcontracting is governed by Section 3."
+        },
+        {
+          "id": "S4",
+          "text": "No third party has enforcement rights except permitted successors and assigns."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 3.",
+          "label": "3",
+          "resolves_to": "Article 3 The Services",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "20",
+      "label": "20",
+      "article": "20",
+      "heading_path": [
+        "Severability",
+        "Severability"
+      ],
+      "title": "Severability",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCF1"
+      ],
+      "word_count": 40,
+      "text": "If any provision or portion of this Agreement shall be rendered by applicable Law or held by a court of competent jurisdiction to be illegal, invalid, or unenforceable, the remaining provisions or portions shall remain in full force and effect.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "If any provision or portion of this Agreement shall be rendered by applicable Law or held by a court of competent jurisdiction to be illegal, invalid, or unenforceable, the remaining provisions or portions shall remain in full force and effect."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "21",
+      "label": "21",
+      "article": "21",
+      "heading_path": [
+        "Headings; Construction",
+        "Headings; Construction"
+      ],
+      "title": "Headings; Construction",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCF2"
+      ],
+      "word_count": 93,
+      "text": "The headings/captions appearing in this Agreement have been inserted for the purposes of convenience and ready reference, and do not purport to and shall not be deemed to define, limit, or extend the scope or intent of the provisions to which they pertain. This Agreement is the result of negotiations between the Parties and their counsel. Accordingly, this Agreement shall not be construed more strongly against either Party regardless of which Party is more responsible for its preparation, and any ambiguity that might exist herein shall not be construed against the drafting Party.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "The headings/captions appearing in this Agreement have been inserted for the purposes of convenience and ready reference, and do not purport to and shall not be deemed to define, limit, or extend the scope or intent of the provisions to which they pertain."
+        },
+        {
+          "id": "S2",
+          "text": "This Agreement is the result of negotiations between the Parties and their counsel."
+        },
+        {
+          "id": "S3",
+          "text": "Accordingly, this Agreement shall not be construed more strongly against either Party regardless of which Party is more responsible for its preparation, and any ambiguity that might exist herein shall not be construed against the drafting Party."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "22",
+      "label": "22",
+      "article": "22",
+      "heading_path": [
+        "Survival",
+        "Survival"
+      ],
+      "title": "Survival",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCF3"
+      ],
+      "word_count": 29,
+      "text": "Accrued payment rights and provisions concerning ownership, confidentiality, data protection, indemnification, liability, dispute resolution and other provisions intended by their nature to survive remain effective after termination or expiration.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Accrued payment rights and provisions concerning ownership, confidentiality, data protection, indemnification, liability, dispute resolution and other provisions intended by their nature to survive remain effective after termination or expiration."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "24",
+      "label": "24",
+      "article": "24",
+      "heading_path": [
+        "Counterparts",
+        "Counterparts"
+      ],
+      "title": "Counterparts",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCF5"
+      ],
+      "word_count": 61,
+      "text": "This Agreement may be executed in one or more counterparts, each of which will be deemed to be an original, but all of which together will constitute one and the same instrument, without necessity of production of the others. An executed signature page delivered via facsimile transmission or electronic signature shall be deemed as effective as an original executed signature page.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "This Agreement may be executed in one or more counterparts, each of which will be deemed to be an original, but all of which together will constitute one and the same instrument, without necessity of production of the others."
+        },
+        {
+          "id": "S2",
+          "text": "An executed signature page delivered via facsimile transmission or electronic signature shall be deemed as effective as an original executed signature page."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "25",
+      "label": "25",
+      "article": "25",
+      "heading_path": [
+        "Authorized Signatories",
+        "Authorized Signatories"
+      ],
+      "title": "Authorized Signatories",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCF6"
+      ],
+      "word_count": 35,
+      "text": "It is agreed and warranted by the Parties that the individuals signing this Agreement on behalf of the respective Parties are authorized to execute such an agreement. No further proof of authorization shall be required.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "It is agreed and warranted by the Parties that the individuals signing this Agreement on behalf of the respective Parties are authorized to execute such an agreement."
+        },
+        {
+          "id": "S2",
+          "text": "No further proof of authorization shall be required."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "26",
+      "label": "26",
+      "article": "26",
+      "heading_path": [
+        "Notices",
+        "Notices"
+      ],
+      "title": "Notices",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FCF7",
+        "5770FCF8",
+        "5770FCF9",
+        "5770FCFA",
+        "5770FCFB",
+        "5770FCFC",
+        "5770FCFD",
+        "5770FCFE",
+        "5770FCFF",
+        "5770FD00",
+        "5770FD01",
+        "P00086",
+        "5770FD02"
+      ],
+      "word_count": 167,
+      "text": "All notices or other communications required under this Agreement shall be in writing and shall be deemed effective when received and made in writing by either (i) hand delivery, (ii) registered mail, (iii) certified mail, return receipt requested, or (iv) overnight mail, addressed to the Party to be notified at the following address or to such other address as such Party shall specify by like notice hereunder: Customer: 2603 Camino Ramon, Suite 200, San Ramon, California 94583, USA Attention: Legal Department +1 302-555-0142 legal@accodor.example Service Provider: 200 Example Avenue, Denver, Colorado 80202, USA Attention: Legal Department +1 303-555-0148 legal@harborfinch.example 27. Waiver. No waiver of any term or right in this Agreement shall be effective unless in writing, signed by an authorized representative of the waiving Party. The failure of either Party to enforce any provision of this Agreement shall not be construed as a waiver or modification of such provision, or impairment of its right to enforce such provision or any other provision of this Agreement thereafter.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "All notices or other communications required under this Agreement shall be in writing and shall be deemed effective when received and made in writing by either (i) hand delivery, (ii) registered mail, (iii) certified mail, return receipt requested, or (iv) overnight mail, addressed to the Party to be notified at the following address or to such other address as such Party shall specify by like notice hereunder: Customer: 2603 Camino Ramon, Suite 200, San Ramon, California 94583, USA Attention: Legal Department +1 302-555-0142 legal@accodor.example Service Provider: 200 Example Avenue, Denver, Colorado 80202, USA Attention: Legal Department +1 303-555-0148 legal@harborfinch.example 27. Waiver."
+        },
+        {
+          "id": "S2",
+          "text": "No waiver of any term or right in this Agreement shall be effective unless in writing, signed by an authorized representative of the waiving Party."
+        },
+        {
+          "id": "S3",
+          "text": "The failure of either Party to enforce any provision of this Agreement shall not be construed as a waiver or modification of such provision, or impairment of its right to enforce such provision or any other provision of this Agreement thereafter."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "28",
+      "label": "28",
+      "article": "28",
+      "heading_path": [
+        "Entire Agreement; Modification",
+        "Entire Agreement; Modification"
+      ],
+      "title": "Entire Agreement; Modification",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FD03",
+        "P00090",
+        "P00091",
+        "P00092",
+        "P00093",
+        "P00094",
+        "P00095"
+      ],
+      "word_count": 277,
+      "text": "This Agreement, and any exhibits attached hereto, is the entire agreement between the Parties with respect to the subject matter hereof and supersedes any prior agreement or communications between the Parties, whether written, oral, electronic, or otherwise. No change, modification, amendment, or addition of or to this Agreement or any part thereof shall be valid unless in writing and signed by authorized representatives of the Parties. Each Party hereto has received independent legal advice regarding this Agreement and their respective rights and obligations set forth herein. The Parties acknowledge and agree that they are not relying upon any representations or statements made by the other Party or the other Party's employees, agents, representatives, or attorneys regarding this Agreement, except to the extent such representations are expressly set forth in this Agreement. 28A. Rate Adjustment. Notwithstanding Section 4(a), Service Provider may increase rates for ongoing time-and-materials Services by up to 5% annually on 60 days’ written notice. Fixed-fee SOWs are unaffected. 28B. Publicity. Service Provider may identify Customer by name in its customer list unless Customer objects in writing. Use of Customer logos requires prior written consent. 28C. Exclusivity. During the term of an active SOW, Customer shall not engage another provider to perform substantially similar services within the scope of that SOW without Service Provider’s prior written consent, except where required by law or to address an uncured material breach. 28D. Non-Refundable Retainer. Notwithstanding Section 12(d), Customer shall pay a retainer equal to 10% of the fees under each new SOW upon execution. The retainer is credited against the final invoice but is non-refundable upon termination for convenience, including where the corresponding Services have not been performed.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "This Agreement, and any exhibits attached hereto, is the entire agreement between the Parties with respect to the subject matter hereof and supersedes any prior agreement or communications between the Parties, whether written, oral, electronic, or otherwise."
+        },
+        {
+          "id": "S2",
+          "text": "No change, modification, amendment, or addition of or to this Agreement or any part thereof shall be valid unless in writing and signed by authorized representatives of the Parties."
+        },
+        {
+          "id": "S3",
+          "text": "Each Party hereto has received independent legal advice regarding this Agreement and their respective rights and obligations set forth herein."
+        },
+        {
+          "id": "S4",
+          "text": "The Parties acknowledge and agree that they are not relying upon any representations or statements made by the other Party or the other Party's employees, agents, representatives, or attorneys regarding this Agreement, except to the extent such representations are expressly set forth in this Agreement. 28A. Rate Adjustment."
+        },
+        {
+          "id": "S5",
+          "text": "Notwithstanding Section 4(a), Service Provider may increase rates for ongoing time-and-materials Services by up to 5% annually on 60 days’ written notice."
+        },
+        {
+          "id": "S6",
+          "text": "Fixed-fee SOWs are unaffected. 28B. Publicity."
+        },
+        {
+          "id": "S7",
+          "text": "Service Provider may identify Customer by name in its customer list unless Customer objects in writing."
+        },
+        {
+          "id": "S8",
+          "text": "Use of Customer logos requires prior written consent. 28C. Exclusivity."
+        },
+        {
+          "id": "S9",
+          "text": "During the term of an active SOW, Customer shall not engage another provider to perform substantially similar services within the scope of that SOW without Service Provider’s prior written consent, except where required by law or to address an uncured material breach. 28D. Non-Refundable Retainer."
+        },
+        {
+          "id": "S10",
+          "text": "Notwithstanding Section 12(d), Customer shall pay a retainer equal to 10% of the fees under each new SOW upon execution."
+        },
+        {
+          "id": "S11",
+          "text": "The retainer is credited against the final invoice but is non-refundable upon termination for convenience, including where the corresponding Services have not been performed."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 4(a)",
+          "label": "4(a)",
+          "resolves_to": "4(a) Fees",
+          "first_sentence": "(a) Fees.",
+          "found_by": "keyword"
+        },
+        {
+          "text": "Section 12(d)",
+          "label": "12(d)",
+          "resolves_to": "12(d) Obligations upon Termination",
+          "first_sentence": "(d) Obligations upon Termination.",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    }
+  ],
+  "attachment_clauses": [
+    {
+      "unit_id": "Exhibit1-clause-1",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "Exhibit 1"
+      ],
+      "title": "Exhibit 1",
+      "started_by_rule": "T5 run_in_title (bold lead-in)",
+      "paragraph_ids": [
+        "5770FD14",
+        "5770FD15"
+      ],
+      "word_count": 15,
+      "text": "Exhibit 1. Definitions. The following terms used in the Agreement shall have the meanings indicated:",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Definitions."
+        },
+        {
+          "id": "S2",
+          "text": "The following terms used in the Agreement shall have the meanings indicated:"
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Agreement",
+          "definition": "\"Agreement\" means the Master Services Agreement, all Exhibits thereto, all Statements of Work executed pursuant to the Master Agreement, which documents are incorporated into the \"Agreement\" by this reference."
+        },
+        {
+          "term": "Exhibit",
+          "definition": "\"Exhibit\" means an attachment to the Master Agreement as such attachment may be amended."
+        }
+      ],
+      "references": [
+        {
+          "text": "Exhibit 1",
+          "resolves_to": "Exhibit 1 (in the document)",
+          "found_by": "attachment"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-2",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Affiliate”"
+      ],
+      "title": "“Affiliate”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD16"
+      ],
+      "word_count": 83,
+      "text": "\"Affiliate\" means, with respect to a Party, any entity at any tier that controls, is controlled by, or is under common control with that Party. For purposes of this definition, the term \"control\" (including with correlative meanings, the terms \"controlled by\" and \"under common control with\") means the possession directly or indirectly of the power to direct or cause the direction of the management and policies of an entity, whether through the ownership of voting securities, by trust, management agreement, contract or otherwise.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Affiliate\" means, with respect to a Party, any entity at any tier that controls, is controlled by, or is under common control with that Party."
+        },
+        {
+          "id": "S2",
+          "text": "For purposes of this definition, the term \"control\" (including with correlative meanings, the terms \"controlled by\" and \"under common control with\") means the possession directly or indirectly of the power to direct or cause the direction of the management and policies of an entity, whether through the ownership of voting securities, by trust, management agreement, contract or otherwise."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-3",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Agreement”"
+      ],
+      "title": "“Agreement”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD17"
+      ],
+      "word_count": 29,
+      "text": "\"Agreement\" means the Master Services Agreement, all Exhibits thereto, all Statements of Work executed pursuant to the Master Agreement, which documents are incorporated into the \"Agreement\" by this reference.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Agreement\" means the Master Services Agreement, all Exhibits thereto, all Statements of Work executed pursuant to the Master Agreement, which documents are incorporated into the \"Agreement\" by this reference."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Exhibit",
+          "definition": "\"Exhibit\" means an attachment to the Master Agreement as such attachment may be amended."
+        },
+        {
+          "term": "Services",
+          "definition": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term; (ii) the functions, responsibilities, activities, tasks and projects not spe"
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-4",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Change Order”"
+      ],
+      "title": "“Change Order”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD18"
+      ],
+      "word_count": 9,
+      "text": "\"Change Order\" means a document that amends the Agreement.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Change Order\" means a document that amends the Agreement."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Agreement",
+          "definition": "\"Agreement\" means the Master Services Agreement, all Exhibits thereto, all Statements of Work executed pursuant to the Master Agreement, which documents are incorporated into the \"Agreement\" by this reference."
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-5",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Charges”"
+      ],
+      "title": "“Charges”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD19"
+      ],
+      "word_count": 15,
+      "text": "\"Charges\" means, collectively, the charges for the Services as set forth in the applicable SOW.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Charges\" means, collectively, the charges for the Services as set forth in the applicable SOW."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Services",
+          "definition": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term; (ii) the functions, responsibilities, activities, tasks and projects not spe"
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-6",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Charges Schedule”"
+      ],
+      "title": "“Charges Schedule”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD1A"
+      ],
+      "word_count": 24,
+      "text": "\"Charges Schedule\" means the portion of each Statement of Work specifying the Charges applicable to the Services described in each such Statement of Work.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Charges Schedule\" means the portion of each Statement of Work specifying the Charges applicable to the Services described in each such Statement of Work."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Charges",
+          "definition": "\"Charges\" means, collectively, the charges for the Services as set forth in the applicable SOW."
+        },
+        {
+          "term": "Statement of Work",
+          "definition": "\"Statement of Work\" means a statement of work, in the form of Exhibit 2., entered into by the Parties describing the Services to be provided by Service Provider under that Statement of Work."
+        },
+        {
+          "term": "Services",
+          "definition": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term; (ii) the functions, responsibilities, activities, tasks and projects not spe"
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-7",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Claim”"
+      ],
+      "title": "“Claim”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD1B"
+      ],
+      "word_count": 29,
+      "text": "\"Claim\" means any civil, criminal, administrative, regulatory or investigative action or proceeding commenced or threatened by a Third Party, including Governmental Authorities and regulatory agencies, however described or denominated.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Claim\" means any civil, criminal, administrative, regulatory or investigative action or proceeding commenced or threatened by a Third Party, including Governmental Authorities and regulatory agencies, however described or denominated."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Third Party",
+          "definition": "\"Third Party\" means a business or entity other than the Customer or the Service Provider or any of their respective Affiliates."
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-8",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Commencement Date”"
+      ],
+      "title": "“Commencement Date”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD1C"
+      ],
+      "word_count": 44,
+      "text": "\"Commencement Date\" means the date on which Service Provider begins to provide Services under a Statement of Work to the Customer as agreed upon by the Parties. There may be a separate Commencement Date with respect to any particular Services or set of Services.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Commencement Date\" means the date on which Service Provider begins to provide Services under a Statement of Work to the Customer as agreed upon by the Parties."
+        },
+        {
+          "id": "S2",
+          "text": "There may be a separate Commencement Date with respect to any particular Services or set of Services."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Statement of Work",
+          "definition": "\"Statement of Work\" means a statement of work, in the form of Exhibit 2., entered into by the Parties describing the Services to be provided by Service Provider under that Statement of Work."
+        },
+        {
+          "term": "Services",
+          "definition": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term; (ii) the functions, responsibilities, activities, tasks and projects not spe"
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-9",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Customer Software”"
+      ],
+      "title": "“Customer Software”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD1D"
+      ],
+      "word_count": 36,
+      "text": "\"Customer Software\" means the Customer-Licensed and Customer-Owned Software identified in the applicable Statement of Work owned or licensed by the Customer that will be used by Service Provider in performing and providing Services under the Agreement.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Customer Software\" means the Customer-Licensed and Customer-Owned Software identified in the applicable Statement of Work owned or licensed by the Customer that will be used by Service Provider in performing and providing Services under the Agreement."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Agreement",
+          "definition": "\"Agreement\" means the Master Services Agreement, all Exhibits thereto, all Statements of Work executed pursuant to the Master Agreement, which documents are incorporated into the \"Agreement\" by this reference."
+        },
+        {
+          "term": "Statement of Work",
+          "definition": "\"Statement of Work\" means a statement of work, in the form of Exhibit 2., entered into by the Parties describing the Services to be provided by Service Provider under that Statement of Work."
+        },
+        {
+          "term": "Services",
+          "definition": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term; (ii) the functions, responsibilities, activities, tasks and projects not spe"
+        },
+        {
+          "term": "Software",
+          "definition": "\"Software\" means any computer programming code consisting of instructions or statements in a form readable by individuals (source code) or machines (object code), and related documentation and supporting materials therefor, in any form or medium, including electronic media."
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-10",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Derivative Work”"
+      ],
+      "title": "“Derivative Work”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD1E"
+      ],
+      "word_count": 16,
+      "text": "\"Derivative Work\" means a derivative work as defined in Title 17 U.S.C. § 101, as amended.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Derivative Work\" means a derivative work as defined in Title 17 U.S.C. § 101, as amended."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-11",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Deliverables”"
+      ],
+      "title": "“Deliverables”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD1F"
+      ],
+      "word_count": 31,
+      "text": "\"Deliverables\" means, as further specified in a Statement of Work, results of the Services to be provided by Service Provider to Customer, including output produced in electronic written or verbal form.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Deliverables\" means, as further specified in a Statement of Work, results of the Services to be provided by Service Provider to Customer, including output produced in electronic written or verbal form."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Statement of Work",
+          "definition": "\"Statement of Work\" means a statement of work, in the form of Exhibit 2., entered into by the Parties describing the Services to be provided by Service Provider under that Statement of Work."
+        },
+        {
+          "term": "Services",
+          "definition": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term; (ii) the functions, responsibilities, activities, tasks and projects not spe"
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-12",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Dispute”"
+      ],
+      "title": "“Dispute”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD20"
+      ],
+      "word_count": 38,
+      "text": "\"Dispute\" means any dispute, controversy, or Claim, including situations or circumstances in which the Parties are required to mutually agree on additions, deletions or changes to terms, conditions, or Charges, arising out of, or relating to, the Agreement.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Dispute\" means any dispute, controversy, or Claim, including situations or circumstances in which the Parties are required to mutually agree on additions, deletions or changes to terms, conditions, or Charges, arising out of, or relating to, the Agreement."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Agreement",
+          "definition": "\"Agreement\" means the Master Services Agreement, all Exhibits thereto, all Statements of Work executed pursuant to the Master Agreement, which documents are incorporated into the \"Agreement\" by this reference."
+        },
+        {
+          "term": "Charges",
+          "definition": "\"Charges\" means, collectively, the charges for the Services as set forth in the applicable SOW."
+        },
+        {
+          "term": "Claim",
+          "definition": "\"Claim\" means any civil, criminal, administrative, regulatory or investigative action or proceeding commenced or threatened by a Third Party, including Governmental Authorities and regulatory agencies, however described or denominated."
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-13",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Execution Date”"
+      ],
+      "title": "“Execution Date”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD21"
+      ],
+      "word_count": 23,
+      "text": "\"Execution Date\" means the date of execution of a Statement of Work by the Parties as set forth on the initial page thereof.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Execution Date\" means the date of execution of a Statement of Work by the Parties as set forth on the initial page thereof."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Statement of Work",
+          "definition": "\"Statement of Work\" means a statement of work, in the form of Exhibit 2., entered into by the Parties describing the Services to be provided by Service Provider under that Statement of Work."
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-14",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Exhibit”"
+      ],
+      "title": "“Exhibit”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD22"
+      ],
+      "word_count": 14,
+      "text": "\"Exhibit\" means an attachment to the Master Agreement as such attachment may be amended.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Exhibit\" means an attachment to the Master Agreement as such attachment may be amended."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Agreement",
+          "definition": "\"Agreement\" means the Master Services Agreement, all Exhibits thereto, all Statements of Work executed pursuant to the Master Agreement, which documents are incorporated into the \"Agreement\" by this reference."
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-15",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Facilities”"
+      ],
+      "title": "“Facilities”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD23"
+      ],
+      "word_count": 29,
+      "text": "\"Facilities\" means the Customer and/or Service Provider facilities at and from which Service Provider will provide and perform the Services, as set forth in the applicable Statement of Work.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Facilities\" means the Customer and/or Service Provider facilities at and from which Service Provider will provide and perform the Services, as set forth in the applicable Statement of Work."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Statement of Work",
+          "definition": "\"Statement of Work\" means a statement of work, in the form of Exhibit 2., entered into by the Parties describing the Services to be provided by Service Provider under that Statement of Work."
+        },
+        {
+          "term": "Services",
+          "definition": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term; (ii) the functions, responsibilities, activities, tasks and projects not spe"
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-16",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Governmental Authority”"
+      ],
+      "title": "“Governmental Authority”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD24"
+      ],
+      "word_count": 60,
+      "text": "\"Governmental Authority\" means any nation or government, any federal, state, province, territory, city, town, municipality, county, local or other political subdivision thereof or thereto, any quasi-Governmental Authority, and any court, tribunal, arbitral body, taxation authority, department, commission, board, bureau, agency, instrumentality thereof or thereto or otherwise which exercises executive, legislative, judicial, regulatory or administrative functions of or pertaining to government.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Governmental Authority\" means any nation or government, any federal, state, province, territory, city, town, municipality, county, local or other political subdivision thereof or thereto, any quasi-Governmental Authority, and any court, tribunal, arbitral body, taxation authority, department, commission, board, bureau, agency, instrumentality thereof or thereto or otherwise which exercises executive, legislative, judicial, regulatory or administrative functions of or pertaining to government."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-17",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Intellectual Property Rights”"
+      ],
+      "title": "“Intellectual Property Rights”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD25"
+      ],
+      "word_count": 157,
+      "text": "\"Intellectual Property Rights\" means any and all intellectual property rights existing from time to time under any Law, including patent law, copyright law, semiconductor chip protection law, moral rights law, trade secret law, trademark law (together with all of the goodwill associated therewith), unfair competition law, publicity rights law, or privacy rights law, and any and all other proprietary rights, and any and all applications, renewals, extensions and restorations of any of the foregoing, now or hereafter in force and effect worldwide. For purposes of this definition, rights under patent law shall include rights under any and all patent applications and patents (including letters patent and inventor's certificates) anywhere in the world, including any provisionals, substitutions, extensions, supplementary patent certificates, reissues, renewals, divisions, continuations in part (or in whole), continued prosecution applications, requests for continued examination, and other similar filings or stages thereof provided for under the laws of the United States, or of any other country.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Intellectual Property Rights\" means any and all intellectual property rights existing from time to time under any Law, including patent law, copyright law, semiconductor chip protection law, moral rights law, trade secret law, trademark law (together with all of the goodwill associated therewith), unfair competition law, publicity rights law, or privacy rights law, and any and all other proprietary rights, and any and all applications, renewals, extensions and restorations of any of the foregoing, now or hereafter in force and effect worldwide."
+        },
+        {
+          "id": "S2",
+          "text": "For purposes of this definition, rights under patent law shall include rights under any and all patent applications and patents (including letters patent and inventor's certificates) anywhere in the world, including any provisionals, substitutions, extensions, supplementary patent certificates, reissues, renewals, divisions, continuations in part (or in whole), continued prosecution applications, requests for continued examination, and other similar filings or stages thereof provided for under the laws of the United States, or of any other country."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Law",
+          "definition": "\"Law\" means all applicable laws (including those arising under common law), statutes, codes, rules, regulations, reporting or licensing requirements, ordinances and other pronouncement having the effect of law of the United States, any foreign country or any domestic or foreign state, county, city, "
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-18",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Key Personnel”"
+      ],
+      "title": "“Key Personnel”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD26"
+      ],
+      "word_count": 21,
+      "text": "\"Key Personnel\" means the Service Provider Contract Manager and designated Service Provider employees set forth in the applicable Statement of Work.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Key Personnel\" means the Service Provider Contract Manager and designated Service Provider employees set forth in the applicable Statement of Work."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Statement of Work",
+          "definition": "\"Statement of Work\" means a statement of work, in the form of Exhibit 2., entered into by the Parties describing the Services to be provided by Service Provider under that Statement of Work."
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-19",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Law”"
+      ],
+      "title": "“Law”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD27"
+      ],
+      "word_count": 58,
+      "text": "\"Law\" means all applicable laws (including those arising under common law), statutes, codes, rules, regulations, reporting or licensing requirements, ordinances and other pronouncement having the effect of law of the United States, any foreign country or any domestic or foreign state, county, city, province, or other political subdivision, including those promulgated, interpreted, or enforced by any Governmental Authority.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Law\" means all applicable laws (including those arising under common law), statutes, codes, rules, regulations, reporting or licensing requirements, ordinances and other pronouncement having the effect of law of the United States, any foreign country or any domestic or foreign state, county, city, province, or other political subdivision, including those promulgated, interpreted, or enforced by any Governmental Authority."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Governmental Authority",
+          "definition": "\"Governmental Authority\" means any nation or government, any federal, state, province, territory, city, town, municipality, county, local or other political subdivision thereof or thereto, any quasi-Governmental Authority, and any court, tribunal, arbitral body, taxation authority, department, commi"
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-20",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Losses”"
+      ],
+      "title": "“Losses”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD28"
+      ],
+      "word_count": 70,
+      "text": "\"Losses\" means any judgments, settlements, awards, losses, charges, liabilities, penalties, interest claims (including Taxes and all related interest and penalties incurred directly with respect thereto), however described or denominated, and all related reasonable costs, expenses and other charges (including all reasonable attorney's fees and reasonable internal and external costs of investigations, litigation, hearings, proceedings, document and data productions and discovery, settlement, judgment, award, interest and penalties), however described or denominated.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Losses\" means any judgments, settlements, awards, losses, charges, liabilities, penalties, interest claims (including Taxes and all related interest and penalties incurred directly with respect thereto), however described or denominated, and all related reasonable costs, expenses and other charges (including all reasonable attorney's fees and reasonable internal and external costs of investigations, litigation, hearings, proceedings, document and data productions and discovery, settlement, judgment, award, interest and penalties), however described or denominated."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-21",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“MSA”"
+      ],
+      "title": "“MSA”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD29"
+      ],
+      "word_count": 11,
+      "text": "\"MSA\" means this Professional Services Master Services Agreement and its Exhibits.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"MSA\" means this Professional Services Master Services Agreement and its Exhibits."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Agreement",
+          "definition": "\"Agreement\" means the Master Services Agreement, all Exhibits thereto, all Statements of Work executed pursuant to the Master Agreement, which documents are incorporated into the \"Agreement\" by this reference."
+        },
+        {
+          "term": "Exhibit",
+          "definition": "\"Exhibit\" means an attachment to the Master Agreement as such attachment may be amended."
+        },
+        {
+          "term": "Services",
+          "definition": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term; (ii) the functions, responsibilities, activities, tasks and projects not spe"
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-22",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“New Services”"
+      ],
+      "title": "“New Services”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD2A"
+      ],
+      "word_count": 35,
+      "text": "\"New Services\" means the functions, responsibilities, activities, tasks, and projects outside the scope of the Services that Service Provider may provide to the Customer on terms to be agreed upon pursuant to a Change Order.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"New Services\" means the functions, responsibilities, activities, tasks, and projects outside the scope of the Services that Service Provider may provide to the Customer on terms to be agreed upon pursuant to a Change Order."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Change Order",
+          "definition": "\"Change Order\" means a document that amends the Agreement."
+        },
+        {
+          "term": "Services",
+          "definition": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term; (ii) the functions, responsibilities, activities, tasks and projects not spe"
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-23",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Person”"
+      ],
+      "title": "“Person”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD2B"
+      ],
+      "word_count": 26,
+      "text": "\"Person\" means an individual, corporation, limited liability company, partnership, trust, association, joint venture, unincorporated organization or entity of any kind or nature, or a Governmental Authority.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Person\" means an individual, corporation, limited liability company, partnership, trust, association, joint venture, unincorporated organization or entity of any kind or nature, or a Governmental Authority."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Governmental Authority",
+          "definition": "\"Governmental Authority\" means any nation or government, any federal, state, province, territory, city, town, municipality, county, local or other political subdivision thereof or thereto, any quasi-Governmental Authority, and any court, tribunal, arbitral body, taxation authority, department, commi"
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-24",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Personally Identifiable Information (PII)”"
+      ],
+      "title": "“Personally Identifiable Information (PII)”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD2C"
+      ],
+      "word_count": 117,
+      "text": "\"Personally Identifiable Information (PII)\" means personally identifiable information of individuals, and any information that may be used to track, locate or identify such individuals (including, without limitation, names, addresses, credit card numbers, account numbers, specific items ordered, and also denominations and quantities ordered by customers and aggregate customer and/or product information if any individual person can be identified from such information), which is generated by or disclosed to Service Provider or any Service Provider Representatives in connection with the Services, and includes such information of the Customer employees and of individuals who seek to obtain, obtain or have obtained products or services from the Customer and/or who have been solicited by or on behalf of the Customer.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Personally Identifiable Information (PII)\" means personally identifiable information of individuals, and any information that may be used to track, locate or identify such individuals (including, without limitation, names, addresses, credit card numbers, account numbers, specific items ordered, and also denominations and quantities ordered by customers and aggregate customer and/or product information if any individual person can be identified from such information), which is generated by or disclosed to Service Provider or any Service Provider Representatives in connection with the Services, and includes such information of the Customer employees and of individuals who seek to obtain, obtain or have obtained products or services from the Customer and/or who have been solicited by or on behalf of the Customer."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Services",
+          "definition": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term; (ii) the functions, responsibilities, activities, tasks and projects not spe"
+        },
+        {
+          "term": "Service Provider Representatives",
+          "definition": "\"Service Provider Representatives\" means Service Provider Affiliates, subcontractors, representatives and agents, and the employees of the foregoing."
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-25",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Service Provider Equipment”"
+      ],
+      "title": "“Service Provider Equipment”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD2D"
+      ],
+      "word_count": 22,
+      "text": "\"Service Provider Equipment\" means all equipment owned or leased by Service Provider that is used, directly or indirectly, to provide the Services.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Service Provider Equipment\" means all equipment owned or leased by Service Provider that is used, directly or indirectly, to provide the Services."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Services",
+          "definition": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term; (ii) the functions, responsibilities, activities, tasks and projects not spe"
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-26",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Statement of Work”"
+      ],
+      "title": "“Statement of Work”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD2E"
+      ],
+      "word_count": 33,
+      "text": "\"Statement of Work\" means a statement of work, in the form of Exhibit 2., entered into by the Parties describing the Services to be provided by Service Provider under that Statement of Work.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Statement of Work\" means a statement of work, in the form of Exhibit 2., entered into by the Parties describing the Services to be provided by Service Provider under that Statement of Work."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Exhibit",
+          "definition": "\"Exhibit\" means an attachment to the Master Agreement as such attachment may be amended."
+        },
+        {
+          "term": "Services",
+          "definition": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term; (ii) the functions, responsibilities, activities, tasks and projects not spe"
+        }
+      ],
+      "references": [
+        {
+          "text": "Exhibit 2",
+          "resolves_to": null,
+          "note": "exhibit not in the document",
+          "found_by": "attachment"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [
+          "Exhibit 2"
+        ],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-27",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Statement of Work Term”"
+      ],
+      "title": "“Statement of Work Term”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD2F"
+      ],
+      "word_count": 17,
+      "text": "\"Statement of Work Term\" means the term of an applicable Statement of Work, as set forth therein.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Statement of Work Term\" means the term of an applicable Statement of Work, as set forth therein."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Statement of Work",
+          "definition": "\"Statement of Work\" means a statement of work, in the form of Exhibit 2., entered into by the Parties describing the Services to be provided by Service Provider under that Statement of Work."
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-28",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Services”"
+      ],
+      "title": "“Services”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD30"
+      ],
+      "word_count": 156,
+      "text": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term; (ii) the functions, responsibilities, activities, tasks and projects not specifically described in the Agreement as a part of Services which are required for the proper performance and provision of the Services or are an inherent part of, or necessary subpart included within, the Services; (iii) services, functions, responsibilities, activities, tasks and projects that are of a nature and type that would ordinarily be performed by a company in the Customer's industry sector, even if not specifically described in the Agreement; and (iv) services, functions, responsibilities, activities, tasks and projects routinely performed by the Customer personnel and subcontractors who are transitioned to Service Provider, displaced or whose functions were displaced as a result of the Agreement, even if not specifically described in the Agreement.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term;"
+        },
+        {
+          "id": "S2",
+          "text": "(ii) the functions, responsibilities, activities, tasks and projects not specifically described in the Agreement as a part of Services which are required for the proper performance and provision of the Services or are an inherent part of, or necessary subpart included within, the Services;"
+        },
+        {
+          "id": "S3",
+          "text": "(iii) services, functions, responsibilities, activities, tasks and projects that are of a nature and type that would ordinarily be performed by a company in the Customer's industry sector, even if not specifically described in the Agreement; and (iv) services, functions, responsibilities, activities, tasks and projects routinely performed by the Customer personnel and subcontractors who are transitioned to Service Provider, displaced or whose functions were displaced as a result of the Agreement, even if not specifically described in the Agreement."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Agreement",
+          "definition": "\"Agreement\" means the Master Services Agreement, all Exhibits thereto, all Statements of Work executed pursuant to the Master Agreement, which documents are incorporated into the \"Agreement\" by this reference."
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-29",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Software”"
+      ],
+      "title": "“Software”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD31"
+      ],
+      "word_count": 38,
+      "text": "\"Software\" means any computer programming code consisting of instructions or statements in a form readable by individuals (source code) or machines (object code), and related documentation and supporting materials therefor, in any form or medium, including electronic media.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Software\" means any computer programming code consisting of instructions or statements in a form readable by individuals (source code) or machines (object code), and related documentation and supporting materials therefor, in any form or medium, including electronic media."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-30",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Service Provider Representatives”"
+      ],
+      "title": "“Service Provider Representatives”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD32"
+      ],
+      "word_count": 17,
+      "text": "\"Service Provider Representatives\" means Service Provider Affiliates, subcontractors, representatives and agents, and the employees of the foregoing.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Service Provider Representatives\" means Service Provider Affiliates, subcontractors, representatives and agents, and the employees of the foregoing."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Affiliate",
+          "definition": "\"Affiliate\" means, with respect to a Party, any entity at any tier that controls, is controlled by, or is under common control with that Party. For purposes of this definition, the term \"control\" (including with correlative meanings, the terms \"controlled by\" and \"under common control with\") means t"
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-31",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Service Provider Software”"
+      ],
+      "title": "“Service Provider Software”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD33"
+      ],
+      "word_count": 106,
+      "text": "\"Service Provider Software\" means the Software used by Service Provider or any Service Provider Representatives in providing the Services and (i) owned by Service Provider or such Service Provider Representative before the Effective Date or acquired by Service Provider or such Service Provider Representative after the Effective Date, (ii) developed by Service Provider or such Service Provider Representative other than pursuant to the Agreement or any other agreement with Customer; or (iii) developed by Third Parties and licensed to Service Provider or such Service Provider Representative. Service Provider Software includes Software licensed by Service Provider or Service Provider Representatives pursuant to Service Provider Third Party Agreements.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Service Provider Software\" means the Software used by Service Provider or any Service Provider Representatives in providing the Services and (i) owned by Service Provider or such Service Provider Representative before the Effective Date or acquired by Service Provider or such Service Provider Representative after the Effective Date, (ii) developed by Service Provider or such Service Provider Representative other than pursuant to the Agreement or any other agreement with Customer; or (iii) developed by Third Parties and licensed to Service Provider or such Service Provider Representative."
+        },
+        {
+          "id": "S2",
+          "text": "Service Provider Software includes Software licensed by Service Provider or Service Provider Representatives pursuant to Service Provider Third Party Agreements."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Agreement",
+          "definition": "\"Agreement\" means the Master Services Agreement, all Exhibits thereto, all Statements of Work executed pursuant to the Master Agreement, which documents are incorporated into the \"Agreement\" by this reference."
+        },
+        {
+          "term": "Services",
+          "definition": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term; (ii) the functions, responsibilities, activities, tasks and projects not spe"
+        },
+        {
+          "term": "Software",
+          "definition": "\"Software\" means any computer programming code consisting of instructions or statements in a form readable by individuals (source code) or machines (object code), and related documentation and supporting materials therefor, in any form or medium, including electronic media."
+        },
+        {
+          "term": "Service Provider Representatives",
+          "definition": "\"Service Provider Representatives\" means Service Provider Affiliates, subcontractors, representatives and agents, and the employees of the foregoing."
+        },
+        {
+          "term": "Third Party",
+          "definition": "\"Third Party\" means a business or entity other than the Customer or the Service Provider or any of their respective Affiliates."
+        },
+        {
+          "term": "Third Party Agreements",
+          "definition": "\"Third Party Agreements\" means those agreements for which Service Provider has undertaken financial, management, operational, use, access and/or administrative responsibility and/or benefit in connection with the provision of the Services, and pursuant to which the Customer has contracted with a Thi"
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-32",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Tax”"
+      ],
+      "title": "“Tax”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD34"
+      ],
+      "word_count": 70,
+      "text": "\"Tax\" means federal, state, and local sales, use and other similar types of transfer taxes or fees, however designated or imposed, which are in the nature of a transaction tax or fee, but not including any taxes, duties or fees imposed on or measured by net or gross income or gross receipts, capital stock or net worth or in the nature of an income, capital, franchise, or net worth tax.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Tax\" means federal, state, and local sales, use and other similar types of transfer taxes or fees, however designated or imposed, which are in the nature of a transaction tax or fee, but not including any taxes, duties or fees imposed on or measured by net or gross income or gross receipts, capital stock or net worth or in the nature of an income, capital, franchise, or net worth tax."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-33",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Third Party”"
+      ],
+      "title": "“Third Party”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD35"
+      ],
+      "word_count": 21,
+      "text": "\"Third Party\" means a business or entity other than the Customer or the Service Provider or any of their respective Affiliates.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Third Party\" means a business or entity other than the Customer or the Service Provider or any of their respective Affiliates."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Affiliate",
+          "definition": "\"Affiliate\" means, with respect to a Party, any entity at any tier that controls, is controlled by, or is under common control with that Party. For purposes of this definition, the term \"control\" (including with correlative meanings, the terms \"controlled by\" and \"under common control with\") means t"
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-34",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Third Party Agreements”"
+      ],
+      "title": "“Third Party Agreements”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD36"
+      ],
+      "word_count": 92,
+      "text": "\"Third Party Agreements\" means those agreements for which Service Provider has undertaken financial, management, operational, use, access and/or administrative responsibility and/or benefit in connection with the provision of the Services, and pursuant to which the Customer has contracted with a Third Party Provider to obtain any Third Party products, software and/or services that will be used, accessed and/or managed in connection with the Services. Third Party Agreements are listed in the applicable Statement of Work, which list shall be promptly updated and modified by the Parties to reflect the then-current Third-Party Agreements.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Third Party Agreements\" means those agreements for which Service Provider has undertaken financial, management, operational, use, access and/or administrative responsibility and/or benefit in connection with the provision of the Services, and pursuant to which the Customer has contracted with a Third Party Provider to obtain any Third Party products, software and/or services that will be used, accessed and/or managed in connection with the Services."
+        },
+        {
+          "id": "S2",
+          "text": "Third Party Agreements are listed in the applicable Statement of Work, which list shall be promptly updated and modified by the Parties to reflect the then-current Third-Party Agreements."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Agreement",
+          "definition": "\"Agreement\" means the Master Services Agreement, all Exhibits thereto, all Statements of Work executed pursuant to the Master Agreement, which documents are incorporated into the \"Agreement\" by this reference."
+        },
+        {
+          "term": "Statement of Work",
+          "definition": "\"Statement of Work\" means a statement of work, in the form of Exhibit 2., entered into by the Parties describing the Services to be provided by Service Provider under that Statement of Work."
+        },
+        {
+          "term": "Services",
+          "definition": "\"Services\" means (i) services, functions, responsibilities, activities, tasks and projects to be performed by Service Provider set forth in the Agreement, as they may evolve and be supplemented and enhanced during the Term; (ii) the functions, responsibilities, activities, tasks and projects not spe"
+        },
+        {
+          "term": "Third Party",
+          "definition": "\"Third Party\" means a business or entity other than the Customer or the Service Provider or any of their respective Affiliates."
+        },
+        {
+          "term": "Third Party Provider",
+          "definition": "\"Third Party Provider\" means a business or entity other than the Customer or the Service Provider or any of their respective Affiliates that provides products, software and/or services under a Third Party Agreement."
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-35",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Third Party Provider”"
+      ],
+      "title": "“Third Party Provider”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD37"
+      ],
+      "word_count": 33,
+      "text": "\"Third Party Provider\" means a business or entity other than the Customer or the Service Provider or any of their respective Affiliates that provides products, software and/or services under a Third Party Agreement.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Third Party Provider\" means a business or entity other than the Customer or the Service Provider or any of their respective Affiliates that provides products, software and/or services under a Third Party Agreement."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Affiliate",
+          "definition": "\"Affiliate\" means, with respect to a Party, any entity at any tier that controls, is controlled by, or is under common control with that Party. For purposes of this definition, the term \"control\" (including with correlative meanings, the terms \"controlled by\" and \"under common control with\") means t"
+        },
+        {
+          "term": "Agreement",
+          "definition": "\"Agreement\" means the Master Services Agreement, all Exhibits thereto, all Statements of Work executed pursuant to the Master Agreement, which documents are incorporated into the \"Agreement\" by this reference."
+        },
+        {
+          "term": "Third Party",
+          "definition": "\"Third Party\" means a business or entity other than the Customer or the Service Provider or any of their respective Affiliates."
+        }
+      ],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit1-clause-36",
+      "label": null,
+      "article": null,
+      "heading_path": [
+        "Exhibit 1. Definitions.",
+        "“Trade Secrets”"
+      ],
+      "title": "“Trade Secrets”",
+      "started_by_rule": "T5 definition_term",
+      "paragraph_ids": [
+        "5770FD38"
+      ],
+      "word_count": 183,
+      "text": "\"Trade Secrets\" means with respect to a Party and/or designated group including such Party, information related to the services and/or business of the disclosing Party or such group, and/or of a Third Party, which (a) derives economic value, actual or potential, from not being generally known to or readily ascertainable by other persons who can obtain economic value from its disclosure or use; and (b) is the subject of efforts by the disclosing Party and/or such group that are reasonable under the circumstances to maintain its secrecy, including (i) marking any information clearly and conspicuously with a legend identifying its confidential or proprietary nature; (ii) identifying any oral presentation or communication as confidential immediately before, during or after such oral presentation or communication; or (iii) otherwise treating such information as confidential or secret. Assuming the criteria in sections (a) and (b) above are met, Trade Secrets include, but are not limited to, technical and nontechnical data, formulas, patterns, compilations, computer programs and software, devices, drawings, processes, methods, techniques, designs, programs, financial plans, product plans, and lists of actual or potential customers and suppliers.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "\"Trade Secrets\" means with respect to a Party and/or designated group including such Party, information related to the services and/or business of the disclosing Party or such group, and/or of a Third Party, which (a) derives economic value, actual or potential, from not being generally known to or readily ascertainable by other persons who can obtain economic value from its disclosure or use; and (b) is the subject of efforts by the disclosing Party and/or such group that are reasonable under the circumstances to maintain its secrecy, including (i) marking any information clearly and conspicuously with a legend identifying its confidential or proprietary nature;"
+        },
+        {
+          "id": "S2",
+          "text": "(ii) identifying any oral presentation or communication as confidential immediately before, during or after such oral presentation or communication; or (iii) otherwise treating such information as confidential or secret."
+        },
+        {
+          "id": "S3",
+          "text": "Assuming the criteria in sections (a) and (b) above are met, Trade Secrets include, but are not limited to, technical and nontechnical data, formulas, patterns, compilations, computer programs and software, devices, drawings, processes, methods, techniques, designs, programs, financial plans, product plans, and lists of actual or potential customers and suppliers."
+        }
+      ],
+      "definitions_used": [
+        {
+          "term": "Third Party",
+          "definition": "\"Third Party\" means a business or entity other than the Customer or the Service Provider or any of their respective Affiliates."
+        }
+      ],
+      "references": [
+        {
+          "text": "(a) and (b)",
+          "resolves_to": "inline items (a) to (b) of this clause",
+          "found_by": "item reference"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 1. Definitions."
+    },
+    {
+      "unit_id": "Exhibit2-1",
+      "label": "1",
+      "article": "1",
+      "heading_path": [
+        "Exhibit 2. Form of Statement of Work.",
+        "Introduction",
+        "Introduction"
+      ],
+      "title": "Introduction",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FD3B"
+      ],
+      "word_count": 95,
+      "text": "This Statement of Work is effective as of December 5, 2026 (the \"Execution Date\") and is made by Harbor Finch Advisory Inc. (\"Service Provider\") and Accodor Inc. (\"Customer\"). This \"Statement of Work\" are incorporated into that certain Master Services Agreement dated December 1, 2026, between Service Provider and Customer (\"MSA\"). The terms and conditions that are specific to this Statement of Work are set forth herein. In the event of a conflict between the provisions of this Statement of Work and the MSA, the provisions of Section 1.(d) of the MSA shall control such conflict.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "This Statement of Work is effective as of December 5, 2026 (the \"Execution Date\") and is made by Harbor Finch Advisory Inc."
+        },
+        {
+          "id": "S2",
+          "text": "(\"Service Provider\") and Accodor Inc. (\"Customer\")."
+        },
+        {
+          "id": "S3",
+          "text": "This \"Statement of Work\" are incorporated into that certain Master Services Agreement dated December 1, 2026, between Service Provider and Customer (\"MSA\")."
+        },
+        {
+          "id": "S4",
+          "text": "The terms and conditions that are specific to this Statement of Work are set forth herein."
+        },
+        {
+          "id": "S5",
+          "text": "In the event of a conflict between the provisions of this Statement of Work and the MSA, the provisions of Section 1.(d) of the MSA shall control such conflict."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 1.(d)",
+          "label": "1.(d)",
+          "resolves_to": "this clause",
+          "note": "partly resolved: 1.(d) not found, resolved to its parent 1",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [
+          "Section 1.(d)"
+        ],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 2. Form of Statement of Work."
+    },
+    {
+      "unit_id": "Exhibit2-2",
+      "label": "2",
+      "article": "2",
+      "heading_path": [
+        "Exhibit 2. Form of Statement of Work.",
+        "Definitions",
+        "Definitions"
+      ],
+      "title": "Definitions",
+      "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+      "paragraph_ids": [
+        "5770FD3C"
+      ],
+      "word_count": 21,
+      "text": "Capitalized terms herein will have the meanings set forth in the \"Definitions\" Exhibit 1. to the MSA, unless otherwise defined herein.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Capitalized terms herein will have the meanings set forth in the \"Definitions\" Exhibit 1. to the MSA, unless otherwise defined herein."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Exhibit 1",
+          "resolves_to": null,
+          "note": "exhibit not in the document",
+          "found_by": "attachment"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [
+          "Exhibit 1"
+        ],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 2. Form of Statement of Work."
+    },
+    {
+      "unit_id": "Exhibit2-3(a)",
+      "label": "3(a)",
+      "article": "3",
+      "heading_path": [
+        "Exhibit 2. Form of Statement of Work.",
+        "Services, Charges and Service Facilities",
+        "Services"
+      ],
+      "title": "Services",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FD3E"
+      ],
+      "word_count": 58,
+      "text": "(a) Services. Service Provider will provide to the Customer the Services in accordance with the MSA (including the Exhibits thereto) and this Statement of Work. The scope and composition of the Services and the responsibilities of the Parties with respect to the Services described in this Statement of Work are defined in the MSA, this Statement of Work.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Service Provider will provide to the Customer the Services in accordance with the MSA (including the Exhibits thereto) and this Statement of Work."
+        },
+        {
+          "id": "S2",
+          "text": "The scope and composition of the Services and the responsibilities of the Parties with respect to the Services described in this Statement of Work are defined in the MSA, this Statement of Work."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 2. Form of Statement of Work."
+    },
+    {
+      "unit_id": "Exhibit2-3(b)",
+      "label": "3(b)",
+      "article": "3",
+      "heading_path": [
+        "Exhibit 2. Form of Statement of Work.",
+        "Services, Charges and Service Facilities",
+        "Charges"
+      ],
+      "title": "Charges",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FD3F"
+      ],
+      "word_count": 30,
+      "text": "(b) Charges. The pricing and charging methodologies for the Services are: Fixed fee of USD 60,000 for business process assessment, recommendations and training, invoiced monthly in arrears against accepted deliverables.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "The pricing and charging methodologies for the Services are: Fixed fee of USD 60,000 for business process assessment, recommendations and training, invoiced monthly in arrears against accepted deliverables."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 2. Form of Statement of Work."
+    },
+    {
+      "unit_id": "Exhibit2-3(c)",
+      "label": "3(c)",
+      "article": "3",
+      "heading_path": [
+        "Exhibit 2. Form of Statement of Work.",
+        "Services, Charges and Service Facilities",
+        "Service Facilities"
+      ],
+      "title": "Service Facilities",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FD40",
+        "5770FD41",
+        "5770FD42"
+      ],
+      "word_count": 34,
+      "text": "(c) Service Facilities. The Facilities from which Service Provider will perform the Services are set forth below: Remote delivery from US-based facilities; Customer workshops at its San Ramon office as agreed 4. Term/Commencement Date/Survival/Renewal.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "The Facilities from which Service Provider will perform the Services are set forth below: Remote delivery from US-based facilities;"
+        },
+        {
+          "id": "S2",
+          "text": "Customer workshops at its San Ramon office as agreed 4. Term/Commencement Date/Survival/Renewal."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 2. Form of Statement of Work."
+    },
+    {
+      "unit_id": "Exhibit2-3(a)~2",
+      "label": "3(a)",
+      "article": "3",
+      "heading_path": [
+        "Exhibit 2. Form of Statement of Work.",
+        "Services, Charges and Service Facilities",
+        "Term and Commencement Date"
+      ],
+      "title": "Term and Commencement Date",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FD43"
+      ],
+      "word_count": 38,
+      "text": "(a) Term and Commencement Date. This SOW begins on the tenth business day after SOW execution and continues until written acceptance of the final report and training deliverables, targeted within 90 days of commencement. Renewal, if any: None.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "This SOW begins on the tenth business day after SOW execution and continues until written acceptance of the final report and training deliverables, targeted within 90 days of commencement."
+        },
+        {
+          "id": "S2",
+          "text": "Renewal, if any: None."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 2. Form of Statement of Work."
+    },
+    {
+      "unit_id": "Exhibit2-3(b)~2",
+      "label": "3(b)",
+      "article": "3",
+      "heading_path": [
+        "Exhibit 2. Form of Statement of Work.",
+        "Services, Charges and Service Facilities",
+        "Survival"
+      ],
+      "title": "Survival",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FD44"
+      ],
+      "word_count": 11,
+      "text": "(b) Survival. Section 22 of the MSA applies to this SOW.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Section 22 of the MSA applies to this SOW."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 22",
+          "label": "22",
+          "resolves_to": null,
+          "note": "no such section in the document",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [
+          "Section 22"
+        ],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 2. Form of Statement of Work."
+    },
+    {
+      "unit_id": "Exhibit2-9",
+      "label": "9",
+      "article": "5",
+      "heading_path": [
+        "Exhibit 2. Form of Statement of Work.",
+        "Liability"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "5770FD45",
+        "5770FD7C",
+        "P00164",
+        "P00165"
+      ],
+      "word_count": 32,
+      "text": "Section 9 of the MSA applies unless this SOW expressly identifies a mutually signed deviation: None. The Parties agree to this Statement of Work, subject to the MSA. Accepted by: Service Provider",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "of the MSA applies unless this SOW expressly identifies a mutually signed deviation: None."
+        },
+        {
+          "id": "S2",
+          "text": "The Parties agree to this Statement of Work, subject to the MSA."
+        },
+        {
+          "id": "S3",
+          "text": "Accepted by: Service Provider"
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 9",
+          "label": "9",
+          "resolves_to": "this clause",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "Exhibit 2. Form of Statement of Work."
+    }
+  ]
+}

@@ -8,6 +8,10 @@ class TextInformation(BaseModel):
 
     text: str = Field(..., description="Text content of the paragraph")
     paraindetifier: str = Field(..., description="Identifier for the paragraph")
+    clause_type: str = Field(..., description="Type of the clause")
+    canonical_type: str = Field(..., description="Canonical type of the clause")
+    risk: str | None = Field(None, description="Risk level associated with the clause (Critical / High / Medium / Low)")
+
 
 
 class ContractAnalyzerRequest(BaseModel):

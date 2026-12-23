@@ -1,0 +1,2849 @@
+{
+  "document": {
+    "source": "IT Master Services Agreement - Negotiated Test V2.docx",
+    "paragraphs": 233,
+    "main_list": null,
+    "units": 88,
+    "clauses": 65,
+    "clauses_by_rule": {
+      "T2 typed_numbering": 65
+    },
+    "quality_gates": {
+      "all_paragraphs_assigned": true,
+      "clause_units": 85,
+      "untitled_units": 84,
+      "heading_only_units": 0,
+      "units_over_600_words": 0,
+      "median_words": 37,
+      "units_from_weak_signals_T6_T7": 20,
+      "long_units_with_a_possible_missed_boundary": [],
+      "signature_blocks_with_a_possible_missed_attachment": [],
+      "send_to_llm_segmenter": false
+    },
+    "references_found": 12,
+    "broken_references": [],
+    "partly_resolved_references": [
+      "Section 13.1"
+    ],
+    "placeholders": [],
+    "attachments": [
+      {
+        "name": "SCHEDULE 1",
+        "unit_id": "attachment-88",
+        "prefix": "Schedule1",
+        "paragraphs": 101,
+        "clauses": 1
+      }
+    ]
+  },
+  "non_clause_units": [
+    {
+      "unit_id": "front_matter-1",
+      "kind": "front_matter",
+      "paragraph_ids": [
+        "P00001",
+        "P00002",
+        "P00003",
+        "P00004",
+        "P00005",
+        "P00006",
+        "P00007"
+      ],
+      "word_count": 167,
+      "text_start": "IT MASTER SERVICES AGREEMENT This Master Services Agreement (the “Agreement”) is entered into as of "
+    },
+    {
+      "unit_id": "1.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00009"
+      ],
+      "word_count": 40,
+      "text_start": "1.1 Supplier will provide technology consulting, development, implementation, maintenance and relate"
+    },
+    {
+      "unit_id": "2.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00014"
+      ],
+      "word_count": 30,
+      "text_start": "2.1 This Agreement continues for three years from the Effective Date unless terminated earlier and m"
+    },
+    {
+      "unit_id": "3.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00017"
+      ],
+      "word_count": 44,
+      "text_start": "3.1 Supplier will perform professionally and with reasonable skill and care, meet agreed specificati"
+    },
+    {
+      "unit_id": "4.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00023"
+      ],
+      "word_count": 22,
+      "text_start": "4.1 Supplier will deliver complete Deliverables with agreed documentation, test results, source code"
+    },
+    {
+      "unit_id": "5.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00028"
+      ],
+      "word_count": 24,
+      "text_start": "5.1 Fees are in US dollars unless an SOW states otherwise. Fixed fees and time-and-materials rates a"
+    },
+    {
+      "unit_id": "6.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00035"
+      ],
+      "word_count": 27,
+      "text_start": "6.1 Customer will provide agreed access, information, decisions and cooperation within SOW timeframe"
+    },
+    {
+      "unit_id": "7.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00038"
+      ],
+      "word_count": 31,
+      "text_start": "7.1 Customer and its licensors retain rights in supplied data, software, systems, brands and materia"
+    },
+    {
+      "unit_id": "8.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00045"
+      ],
+      "word_count": 12,
+      "text_start": "8.1 Each Party warrants authority to enter into and perform this Agreement."
+    },
+    {
+      "unit_id": "9.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00051"
+      ],
+      "word_count": 25,
+      "text_start": "9.1 Confidential Information is nonpublic information marked confidential or reasonably understood a"
+    },
+    {
+      "unit_id": "10.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00058"
+      ],
+      "word_count": 72,
+      "text_start": "10.1 Customer Data means data supplied by or for Customer or processed on its behalf in connection w"
+    },
+    {
+      "unit_id": "12.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00065"
+      ],
+      "word_count": 71,
+      "text_start": "12.1 Supplier will defend, indemnify and hold Customer harmless against third-party claims and resul"
+    },
+    {
+      "unit_id": "13.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00070"
+      ],
+      "word_count": 72,
+      "text_start": "13.1 Except as stated below, Supplier aggregate liability arising from an affected SOW will not exce"
+    },
+    {
+      "unit_id": "14.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00076"
+      ],
+      "word_count": 31,
+      "text_start": "14.1 Supplier maintains and tests at least annually continuity and disaster recovery plans proportio"
+    },
+    {
+      "unit_id": "15.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00080"
+      ],
+      "word_count": 37,
+      "text_start": "15.1 Customer may terminate this Agreement or any SOW in whole or part on 60 days notice, paying onl"
+    },
+    {
+      "unit_id": "16.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00086"
+      ],
+      "word_count": 48,
+      "text_start": "16.1 On expiry or termination Supplier will stop affected work, return Customer property, deliver co"
+    },
+    {
+      "unit_id": "17.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00091"
+      ],
+      "word_count": 20,
+      "text_start": "17.1 This Agreement is governed by the laws of the State of Delaware, United States, without regard "
+    },
+    {
+      "unit_id": "18.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00096",
+        "P00097",
+        "P00098",
+        "P00099",
+        "P00100",
+        "P00101",
+        "P00102",
+        "P00103",
+        "P00104",
+        "P00105"
+      ],
+      "word_count": 57,
+      "text_start": "18.1 Formal notices must be sent by email with a copy by recognized courier or hand delivery to the "
+    },
+    {
+      "unit_id": "19.u1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00109"
+      ],
+      "word_count": 20,
+      "text_start": "19.1 Supplier is an independent contractor. Neither Party may bind the other; no partnership, agency"
+    },
+    {
+      "unit_id": "20.1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00119"
+      ],
+      "word_count": 46,
+      "text_start": "Supplier is not responsible for interruptions, defects or discontinuation of third-party platforms o"
+    },
+    {
+      "unit_id": "21.1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00121"
+      ],
+      "word_count": 42,
+      "text_start": "Supplier may modify service features, technical specifications and support procedures on 30 days’ wr"
+    },
+    {
+      "unit_id": "signature-87",
+      "kind": "signature",
+      "paragraph_ids": [
+        "P00125",
+        "P00126",
+        "P00127",
+        "P00128",
+        "P00129",
+        "P00130",
+        "P00131",
+        "P00132"
+      ],
+      "word_count": 24,
+      "text_start": "By: ____________________ By: ____________________ Name: Jordan Mitchell Name: Morgan Ellis Title: Ge"
+    },
+    {
+      "unit_id": "attachment-88",
+      "kind": "attachment",
+      "paragraph_ids": [
+        "P00133",
+        "P00134",
+        "P00135",
+        "P00136",
+        "P00137",
+        "P00138",
+        "P00139",
+        "P00140",
+        "P00141",
+        "P00142",
+        "P00143",
+        "P00144",
+        "P00145",
+        "P00146",
+        "P00147",
+        "P00148",
+        "P00149",
+        "P00150",
+        "P00151",
+        "P00152",
+        "P00153",
+        "P00154",
+        "P00155",
+        "P00156",
+        "P00157",
+        "P00158",
+        "P00159",
+        "P00160",
+        "P00161",
+        "P00162",
+        "P00163",
+        "P00164",
+        "P00165",
+        "P00166",
+        "P00167",
+        "P00168",
+        "P00169",
+        "P00170",
+        "P00171",
+        "P00172",
+        "P00173",
+        "P00174",
+        "P00175",
+        "P00176",
+        "P00177",
+        "P00178",
+        "P00179",
+        "P00180",
+        "P00181",
+        "P00182",
+        "P00183",
+        "P00184",
+        "P00185",
+        "P00186",
+        "P00187",
+        "P00188",
+        "P00189",
+        "P00190",
+        "P00191",
+        "P00192",
+        "P00193",
+        "P00194",
+        "P00195",
+        "P00196",
+        "P00197",
+        "P00198",
+        "P00199",
+        "P00200",
+        "P00201",
+        "P00202",
+        "P00203",
+        "P00204",
+        "P00205",
+        "P00206",
+        "P00207",
+        "P00208",
+        "P00209",
+        "P00210",
+        "P00211",
+        "P00212",
+        "P00213",
+        "P00214",
+        "P00215",
+        "P00216",
+        "P00217",
+        "P00218",
+        "P00219",
+        "P00220",
+        "P00221",
+        "P00222",
+        "P00223",
+        "P00224",
+        "P00225",
+        "P00226",
+        "P00227",
+        "P00228",
+        "P00229",
+        "P00230",
+        "P00231",
+        "P00232",
+        "P00233"
+      ],
+      "word_count": 648,
+      "text_start": "SCHEDULE 1 FORM OF STATEMENT OF WORK This Statement of Work (SOW) is entered into under the IT Maste"
+    },
+    {
+      "unit_id": "Schedule1-A1.1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00135"
+      ],
+      "word_count": 34,
+      "text_start": "This Statement of Work (SOW) is entered into under the IT Master Services Agreement dated December 1",
+      "attachment": "SCHEDULE 1"
+    },
+    {
+      "unit_id": "Schedule1-1.1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00139",
+        "P00140",
+        "P00141",
+        "P00142",
+        "P00143",
+        "P00144",
+        "P00145",
+        "P00146"
+      ],
+      "word_count": 58,
+      "text_start": "SOW number / project IT-001 / Internal workflow platform implementation Start / target completion Wi",
+      "attachment": "SCHEDULE 1"
+    },
+    {
+      "unit_id": "Schedule1-2.1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00152",
+        "P00153",
+        "P00154",
+        "P00155",
+        "P00156",
+        "P00157",
+        "P00158",
+        "P00159",
+        "P00160",
+        "P00161",
+        "P00162",
+        "P00163",
+        "P00164",
+        "P00165",
+        "P00166",
+        "P00167",
+        "P00168",
+        "P00169",
+        "P00170",
+        "P00171"
+      ],
+      "word_count": 41,
+      "text_start": "1 Requirements and approved design Day 20 20,000 2 Configured platform and integrations Day 70 60,00",
+      "attachment": "SCHEDULE 1"
+    },
+    {
+      "unit_id": "Schedule1-2.2",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00172"
+      ],
+      "word_count": 32,
+      "text_start": "Total fees: 180,000. Pricing model: Fixed fees for implementation and recurring fees for support. Ap",
+      "attachment": "SCHEDULE 1"
+    },
+    {
+      "unit_id": "Schedule1-3.1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00174"
+      ],
+      "word_count": 56,
+      "text_start": "Specify material functional requirements, test cases, performance thresholds, security testing, docu",
+      "attachment": "SCHEDULE 1"
+    },
+    {
+      "unit_id": "Schedule1-4.1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00178",
+        "P00179",
+        "P00180",
+        "P00181",
+        "P00182",
+        "P00183",
+        "P00184",
+        "P00185",
+        "P00186",
+        "P00187",
+        "P00188",
+        "P00189"
+      ],
+      "word_count": 92,
+      "text_start": "Customer dependencies and dates Access and test data by Day 10; design approval by Day 20 Project ma",
+      "attachment": "SCHEDULE 1"
+    },
+    {
+      "unit_id": "Schedule1-5.1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00191",
+        "P00192",
+        "P00193",
+        "P00194",
+        "P00195",
+        "P00196",
+        "P00197",
+        "P00198",
+        "P00199",
+        "P00200",
+        "P00201",
+        "P00202",
+        "P00203",
+        "P00204",
+        "P00205",
+        "P00206",
+        "P00207",
+        "P00208",
+        "P00209",
+        "P00210",
+        "P00211"
+      ],
+      "word_count": 88,
+      "text_start": "Support hours and time zone: 24/7 for Severity 1 and 2; 9 a.m.–5 p.m. Eastern Time on business days ",
+      "attachment": "SCHEDULE 1"
+    },
+    {
+      "unit_id": "Schedule1-5.2",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00212",
+        "P00213",
+        "P00214",
+        "P00215",
+        "P00216",
+        "P00217",
+        "P00218",
+        "P00219",
+        "P00220"
+      ],
+      "word_count": 83,
+      "text_start": "Monthly availability target: 99.95%. Availability = (eligible minutes minus unavailable eligible min",
+      "attachment": "SCHEDULE 1"
+    },
+    {
+      "unit_id": "Schedule1-6.1",
+      "kind": "untitled",
+      "paragraph_ids": [
+        "P00223",
+        "P00224",
+        "P00225"
+      ],
+      "word_count": 17,
+      "text_start": "Express variations to identified Agreement clauses: None. No other amendments are made by this SOW. ",
+      "attachment": "SCHEDULE 1"
+    },
+    {
+      "unit_id": "Schedule1-signature-11",
+      "kind": "signature",
+      "paragraph_ids": [
+        "P00226",
+        "P00227",
+        "P00228",
+        "P00229",
+        "P00230",
+        "P00231",
+        "P00232",
+        "P00233"
+      ],
+      "word_count": 24,
+      "text_start": "By: ____________________ By: ____________________ Name: Jordan Mitchell Name: Morgan Ellis Title: Ge",
+      "attachment": "SCHEDULE 1"
+    }
+  ],
+  "clauses": [
+    {
+      "unit_id": "1.2",
+      "label": "1.2",
+      "article": "1",
+      "heading_path": [
+        "Structure and Scope"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00010"
+      ],
+      "word_count": 38,
+      "text": "1.2 Each SOW will identify scope, deliverables, milestones, acceptance criteria, timetable, dependencies, personnel, fees, expenses, service levels and approved background materials. Schedule 1 provides the form of SOW. No SOW binds either Party until signed by authorized representatives.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Each SOW will identify scope, deliverables, milestones, acceptance criteria, timetable, dependencies, personnel, fees, expenses, service levels and approved background materials."
+        },
+        {
+          "id": "S2",
+          "text": "Schedule 1 provides the form of SOW."
+        },
+        {
+          "id": "S3",
+          "text": "No SOW binds either Party until signed by authorized representatives."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Schedule 1",
+          "resolves_to": "Schedule 1 (in the document)",
+          "found_by": "attachment"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "1.3",
+      "label": "1.3",
+      "article": "1",
+      "heading_path": [
+        "Structure and Scope"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00011"
+      ],
+      "word_count": 43,
+      "text": "1.3 This Agreement prevails over an SOW unless the SOW expressly identifies and varies a specific clause. A signed data processing addendum controls conflicts concerning personal data processing. Purchase orders are administrative only; proposals, invoices and online terms do not amend this Agreement.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "This Agreement prevails over an SOW unless the SOW expressly identifies and varies a specific clause."
+        },
+        {
+          "id": "S2",
+          "text": "A signed data processing addendum controls conflicts concerning personal data processing."
+        },
+        {
+          "id": "S3",
+          "text": "Purchase orders are administrative only; proposals, invoices and online terms do not amend this Agreement."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "1.4",
+      "label": "1.4",
+      "article": "1",
+      "heading_path": [
+        "Structure and Scope"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00012"
+      ],
+      "word_count": 29,
+      "text": "1.4 Changes require a signed change order describing scope, timing, fees and other impacts. Supplier continues unaffected Services and may not charge for estimates, defect correction or unauthorized work.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Changes require a signed change order describing scope, timing, fees and other impacts."
+        },
+        {
+          "id": "S2",
+          "text": "Supplier continues unaffected Services and may not charge for estimates, defect correction or unauthorized work."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "2.2",
+      "label": "2.2",
+      "article": "2",
+      "heading_path": [
+        "Term"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00015"
+      ],
+      "word_count": 13,
+      "text": "2.2 Neither Party may suspend or terminate Services except as expressly permitted herein.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Neither Party may suspend or terminate Services except as expressly permitted herein."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "3.2",
+      "label": "3.2",
+      "article": "3",
+      "heading_path": [
+        "Performance and Personnel"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00018"
+      ],
+      "word_count": 36,
+      "text": "3.2 Time is of the essence for milestones expressly designated critical. Relief is limited to demonstrated direct impact of an expressly identified Customer dependency, with prompt notice and mitigation; no extra fees without signed change order.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Time is of the essence for milestones expressly designated critical."
+        },
+        {
+          "id": "S2",
+          "text": "Relief is limited to demonstrated direct impact of an expressly identified Customer dependency, with prompt notice and mitigation; no extra fees without signed change order."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "3.3",
+      "label": "3.3",
+      "article": "3",
+      "heading_path": [
+        "Performance and Personnel"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00019"
+      ],
+      "word_count": 34,
+      "text": "3.3 Supplier is responsible for supervision, compensation, payroll taxes, employment eligibility, benefits and other applicable employment obligations of its personnel, and will ensure appropriate qualifications, lawful background checks where required, confidentiality and IP assignments.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Supplier is responsible for supervision, compensation, payroll taxes, employment eligibility, benefits and other applicable employment obligations of its personnel, and will ensure appropriate qualifications, lawful background checks where required, confidentiality and IP assignments."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "3.4",
+      "label": "3.4",
+      "article": "3",
+      "heading_path": [
+        "Performance and Personnel"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00020"
+      ],
+      "word_count": 36,
+      "text": "3.4 Named key personnel may not be replaced without prior written consent except unavoidable departures; equivalent or better replacements and handover are at Supplier expense. Customer may request removal for reasonable performance, conduct or security concerns.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Named key personnel may not be replaced without prior written consent except unavoidable departures; equivalent or better replacements and handover are at Supplier expense."
+        },
+        {
+          "id": "S2",
+          "text": "Customer may request removal for reasonable performance, conduct or security concerns."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "3.5",
+      "label": "3.5",
+      "article": "3",
+      "heading_path": [
+        "Performance and Personnel"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00021"
+      ],
+      "word_count": 29,
+      "text": "3.5 Material subcontracting or subcontractor access to Customer Data requires prior written Customer consent. Supplier remains responsible for subcontractors and binds them to applicable confidentiality, IP and security obligations.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Material subcontracting or subcontractor access to Customer Data requires prior written Customer consent."
+        },
+        {
+          "id": "S2",
+          "text": "Supplier remains responsible for subcontractors and binds them to applicable confidentiality, IP and security obligations."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "4.2",
+      "label": "4.2",
+      "article": "4",
+      "heading_path": [
+        "Delivery and Acceptance"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00024"
+      ],
+      "word_count": 60,
+      "text": "4.2 Customer has 20 business days after complete delivery to test against agreed material acceptance criteria and provide written acceptance or a rejection describing material nonconformities. If Customer does not reject within that period, Supplier may issue a reminder; acceptance is deemed five business days after the reminder absent a written rejection. Payment or testing alone does not constitute acceptance.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Customer has 20 business days after complete delivery to test against agreed material acceptance criteria and provide written acceptance or a rejection describing material nonconformities."
+        },
+        {
+          "id": "S2",
+          "text": "If Customer does not reject within that period, Supplier may issue a reminder; acceptance is deemed five business days after the reminder absent a written rejection."
+        },
+        {
+          "id": "S3",
+          "text": "Payment or testing alone does not constitute acceptance."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "4.3",
+      "label": "4.3",
+      "article": "4",
+      "heading_path": [
+        "Delivery and Acceptance"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00025"
+      ],
+      "word_count": 58,
+      "text": "4.3 Supplier will correct material nonconformities at no charge within 10 business days or another agreed period and resubmit for testing. After two unsuccessful cycles or a missed remediation deadline, Customer may require further correction, accept with agreed fee reduction, or terminate the affected SOW and receive refunds for rejected and dependent unusable work, without limiting other remedies.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Supplier will correct material nonconformities at no charge within 10 business days or another agreed period and resubmit for testing."
+        },
+        {
+          "id": "S2",
+          "text": "After two unsuccessful cycles or a missed remediation deadline, Customer may require further correction, accept with agreed fee reduction, or terminate the affected SOW and receive refunds for rejected and dependent unusable work, without limiting other remedies."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "4.4",
+      "label": "4.4",
+      "article": "4",
+      "heading_path": [
+        "Delivery and Acceptance"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00026"
+      ],
+      "word_count": 30,
+      "text": "4.4 Acceptance does not waive latent defects, express warranties or security obligations. Minor defects not materially impairing agreed use do not justify rejection and will be corrected under Section 8.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Acceptance does not waive latent defects, express warranties or security obligations."
+        },
+        {
+          "id": "S2",
+          "text": "Minor defects not materially impairing agreed use do not justify rejection and will be corrected under Section 8."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 8.",
+          "label": "8",
+          "resolves_to": "Article 8 Warranties",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "5.2",
+      "label": "5.2",
+      "article": "5",
+      "heading_path": [
+        "Fees, Invoicing and Taxes"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00029"
+      ],
+      "word_count": 25,
+      "text": "5.2 Milestone fees are invoiced only after written acceptance and recurring fees after satisfactory monthly performance. Invoices identify the SOW and include reasonable supporting records.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Milestone fees are invoiced only after written acceptance and recurring fees after satisfactory monthly performance."
+        },
+        {
+          "id": "S2",
+          "text": "Invoices identify the SOW and include reasonable supporting records."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "5.3",
+      "label": "5.3",
+      "article": "5",
+      "heading_path": [
+        "Fees, Invoicing and Taxes"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00030"
+      ],
+      "word_count": 63,
+      "text": "5.3 Customer will pay undisputed amounts within 30 days after receipt of a correct invoice. Customer will promptly identify disputed amounts and reasons, pay undisputed balances, and cooperate in resolution. Resolved amounts are due within 15 days or the original due date, whichever is later. No interest accrues on good-faith disputed amounts; mandatory interest rights are preserved. Suspension is governed by Section 15.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Customer will pay undisputed amounts within 30 days after receipt of a correct invoice."
+        },
+        {
+          "id": "S2",
+          "text": "Customer will promptly identify disputed amounts and reasons, pay undisputed balances, and cooperate in resolution."
+        },
+        {
+          "id": "S3",
+          "text": "Resolved amounts are due within 15 days or the original due date, whichever is later."
+        },
+        {
+          "id": "S4",
+          "text": "No interest accrues on good-faith disputed amounts; mandatory interest rights are preserved."
+        },
+        {
+          "id": "S5",
+          "text": "Suspension is governed by Section 15."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 15.",
+          "label": "15",
+          "resolves_to": "Article 15 Suspension and Termination",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "5.4",
+      "label": "5.4",
+      "article": "5",
+      "heading_path": [
+        "Fees, Invoicing and Taxes"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00031"
+      ],
+      "word_count": 44,
+      "text": "5.4 Customer pays applicable transaction, sales and use taxes separately stated on valid invoices, excluding taxes on Supplier net income, payroll or property. Customer may withhold amounts required by law and will provide available evidence of withholding. The Parties cooperate on valid exemption certificates.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Customer pays applicable transaction, sales and use taxes separately stated on valid invoices, excluding taxes on Supplier net income, payroll or property."
+        },
+        {
+          "id": "S2",
+          "text": "Customer may withhold amounts required by law and will provide available evidence of withholding."
+        },
+        {
+          "id": "S3",
+          "text": "The Parties cooperate on valid exemption certificates."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "5.5",
+      "label": "5.5",
+      "article": "5",
+      "heading_path": [
+        "Fees, Invoicing and Taxes"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00032"
+      ],
+      "word_count": 22,
+      "text": "5.5 Reasonable expenses expressly authorized in the SOW or approved in writing are reimbursed at actual cost against receipts unless otherwise agreed.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Reasonable expenses expressly authorized in the SOW or approved in writing are reimbursed at actual cost against receipts unless otherwise agreed."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "5.6",
+      "label": "5.6",
+      "article": "5",
+      "heading_path": [
+        "Fees, Invoicing and Taxes"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00033"
+      ],
+      "word_count": 17,
+      "text": "5.6 Customer may set off amounts admitted by Supplier or finally determined to be payable after notice.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Customer may set off amounts admitted by Supplier or finally determined to be payable after notice."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "6.2",
+      "label": "6.2",
+      "article": "6",
+      "heading_path": [
+        "Customer Responsibilities"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00036"
+      ],
+      "word_count": 51,
+      "text": "6.2 Customer is responsible for the lawfulness of its materials and instructions and its business decisions. Supplier will flag reasonably apparent unlawful or unsafe instructions and seek clarification. Customer approvals do not excuse Supplier obligations, except to the extent a failure is caused by Customer instructions or dependencies under Section 3.2.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Customer is responsible for the lawfulness of its materials and instructions and its business decisions."
+        },
+        {
+          "id": "S2",
+          "text": "Supplier will flag reasonably apparent unlawful or unsafe instructions and seek clarification."
+        },
+        {
+          "id": "S3",
+          "text": "Customer approvals do not excuse Supplier obligations, except to the extent a failure is caused by Customer instructions or dependencies under Section 3.2."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 3.2.",
+          "label": "3.2",
+          "resolves_to": "3.2",
+          "first_sentence": "3.2 Time is of the essence for milestones expressly designated critical.",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "7.2",
+      "label": "7.2",
+      "article": "7",
+      "heading_path": [
+        "Intellectual Property and Customer Materials"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00039"
+      ],
+      "word_count": 73,
+      "text": "7.2 Deliverables specifically created for Customer under an SOW (Developed Work), excluding Background Materials and approved third-party materials, are owned by Customer from creation. To the extent legally eligible and consistent with that transfer timing, Developed Work is work made for hire. Otherwise Supplier hereby assigns all worldwide intellectual property rights effective at the stated transfer time. Before transfer, Customer may use delivered work for agreed testing and operational purposes under the SOW.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Deliverables specifically created for Customer under an SOW (Developed Work), excluding Background Materials and approved third-party materials, are owned by Customer from creation."
+        },
+        {
+          "id": "S2",
+          "text": "To the extent legally eligible and consistent with that transfer timing, Developed Work is work made for hire."
+        },
+        {
+          "id": "S3",
+          "text": "Otherwise Supplier hereby assigns all worldwide intellectual property rights effective at the stated transfer time."
+        },
+        {
+          "id": "S4",
+          "text": "Before transfer, Customer may use delivered work for agreed testing and operational purposes under the SOW."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "7.3",
+      "label": "7.3",
+      "article": "7",
+      "heading_path": [
+        "Intellectual Property and Customer Materials"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00040"
+      ],
+      "word_count": 33,
+      "text": "7.3 Supplier will obtain necessary written assignments from personnel and subcontractors, deliver Developed Work and execute reasonable further assurances. Moral rights consents or nonassertion agreements apply only to the extent permitted by law.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Supplier will obtain necessary written assignments from personnel and subcontractors, deliver Developed Work and execute reasonable further assurances."
+        },
+        {
+          "id": "S2",
+          "text": "Moral rights consents or nonassertion agreements apply only to the extent permitted by law."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "7.4",
+      "label": "7.4",
+      "article": "7",
+      "heading_path": [
+        "Intellectual Property and Customer Materials"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00041"
+      ],
+      "word_count": 71,
+      "text": "7.4 Supplier retains independently developed tools, libraries, know-how and pre-existing materials (Background Materials). Supplier will identify material embedded Background Materials in the SOW. Upon payment for the applicable Deliverable, Supplier grants Customer a perpetual, worldwide, royalty-free, nonexclusive license to use, reproduce, modify, distribute, maintain and support embedded Background Materials in connection with Deliverables, transferable and sublicensable to affiliates, successors and service providers. No standalone commercialization of Supplier Background Materials is authorized.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Supplier retains independently developed tools, libraries, know-how and pre-existing materials (Background Materials)."
+        },
+        {
+          "id": "S2",
+          "text": "Supplier will identify material embedded Background Materials in the SOW."
+        },
+        {
+          "id": "S3",
+          "text": "Upon payment for the applicable Deliverable, Supplier grants Customer a perpetual, worldwide, royalty-free, nonexclusive license to use, reproduce, modify, distribute, maintain and support embedded Background Materials in connection with Deliverables, transferable and sublicensable to affiliates, successors and service providers."
+        },
+        {
+          "id": "S4",
+          "text": "No standalone commercialization of Supplier Background Materials is authorized."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "7.5",
+      "label": "7.5",
+      "article": "7",
+      "heading_path": [
+        "Intellectual Property and Customer Materials"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00042"
+      ],
+      "word_count": 39,
+      "text": "7.5 Supplier will comply with third-party and open-source licenses, provide a software bill of materials and notices for software Deliverables, and obtain prior written approval before incorporating components requiring disclosure of Customer proprietary code or materially restricting agreed use.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Supplier will comply with third-party and open-source licenses, provide a software bill of materials and notices for software Deliverables, and obtain prior written approval before incorporating components requiring disclosure of Customer proprietary code or materially restricting agreed use."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "7.6",
+      "label": "7.6",
+      "article": "7",
+      "heading_path": [
+        "Intellectual Property and Customer Materials"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00043"
+      ],
+      "word_count": 15,
+      "text": "7.6 Supplier will not withhold source code, credentials, documentation or Customer Materials as payment security.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Supplier will not withhold source code, credentials, documentation or Customer Materials as payment security."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "8.2",
+      "label": "8.2",
+      "article": "8",
+      "heading_path": [
+        "Warranties"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00046"
+      ],
+      "word_count": 51,
+      "text": "8.2 Supplier warrants professional performance, material conformity to agreed specifications, necessary rights to grant promised licenses and assignments, and that Deliverables will not contain intentionally introduced malicious code or undisclosed disabling mechanisms. Supplier warrants noninfringement of third-party rights and fitness for expressly agreed purposes, and compliance with agreed secure development requirements.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Supplier warrants professional performance, material conformity to agreed specifications, necessary rights to grant promised licenses and assignments, and that Deliverables will not contain intentionally introduced malicious code or undisclosed disabling mechanisms."
+        },
+        {
+          "id": "S2",
+          "text": "Supplier warrants noninfringement of third-party rights and fitness for expressly agreed purposes, and compliance with agreed secure development requirements."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "8.3",
+      "label": "8.3",
+      "article": "8",
+      "heading_path": [
+        "Warranties"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00047"
+      ],
+      "word_count": 47,
+      "text": "8.3 For 12 months after acceptance, Supplier will correct covered defects at no charge. Defects caused by unauthorized modifications, misuse or external systems outside Supplier responsibility are excluded to the extent caused thereby. Corrected components remain warranted for the longer of the remaining period or six months.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "For 12 months after acceptance, Supplier will correct covered defects at no charge."
+        },
+        {
+          "id": "S2",
+          "text": "Defects caused by unauthorized modifications, misuse or external systems outside Supplier responsibility are excluded to the extent caused thereby."
+        },
+        {
+          "id": "S3",
+          "text": "Corrected components remain warranted for the longer of the remaining period or six months."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "8.4",
+      "label": "8.4",
+      "article": "8",
+      "heading_path": [
+        "Warranties"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00048"
+      ],
+      "word_count": 40,
+      "text": "8.4 If Supplier fails to correct a material breach within 15 days or an agreed critical deadline, Customer may procure reasonable substitute correction at Supplier cost or terminate affected work and recover fees for unusable work, subject to Section 13.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "If Supplier fails to correct a material breach within 15 days or an agreed critical deadline, Customer may procure reasonable substitute correction at Supplier cost or terminate affected work and recover fees for unusable work, subject to Section 13."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 13.",
+          "label": "13",
+          "resolves_to": "Article 13 Limitation of Liability",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "8.5",
+      "label": "8.5",
+      "article": "8",
+      "heading_path": [
+        "Warranties"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00049"
+      ],
+      "word_count": 24,
+      "text": "8.5 EXCEPT AS EXPRESSLY PROVIDED, EACH PARTY DISCLAIMS IMPLIED WARRANTIES, INCLUDING MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE, TO THE EXTENT PERMITTED BY LAW.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "EXCEPT AS EXPRESSLY PROVIDED, EACH PARTY DISCLAIMS IMPLIED WARRANTIES, INCLUDING MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE, TO THE EXTENT PERMITTED BY LAW."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "9.2",
+      "label": "9.2",
+      "article": "9",
+      "heading_path": [
+        "Confidentiality"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00052"
+      ],
+      "word_count": 45,
+      "text": "9.2 The recipient will use Confidential Information only to perform or exercise rights under this Agreement, protect it with at least reasonable care, and disclose it only to representatives with a need to know and protective confidentiality obligations. The recipient is responsible for their compliance.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "The recipient will use Confidential Information only to perform or exercise rights under this Agreement, protect it with at least reasonable care, and disclose it only to representatives with a need to know and protective confidentiality obligations."
+        },
+        {
+          "id": "S2",
+          "text": "The recipient is responsible for their compliance."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "9.3",
+      "label": "9.3",
+      "article": "9",
+      "heading_path": [
+        "Confidentiality"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00053"
+      ],
+      "word_count": 22,
+      "text": "9.3 Exclusions apply to information demonstrably public without breach, lawfully known without restriction, independently developed without use, or lawfully received without restriction.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Exclusions apply to information demonstrably public without breach, lawfully known without restriction, independently developed without use, or lawfully received without restriction."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "9.4",
+      "label": "9.4",
+      "article": "9",
+      "heading_path": [
+        "Confidentiality"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00054"
+      ],
+      "word_count": 25,
+      "text": "9.4 For legally compelled disclosure, the recipient will disclose only what is required and, unless prohibited, give prompt notice and reasonable assistance with protective measures.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "For legally compelled disclosure, the recipient will disclose only what is required and, unless prohibited, give prompt notice and reasonable assistance with protective measures."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "9.5",
+      "label": "9.5",
+      "article": "9",
+      "heading_path": [
+        "Confidentiality"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00055"
+      ],
+      "word_count": 24,
+      "text": "9.5 On request or termination, return or securely delete information subject to Section 16, legal retention and isolated routine backups protected against further use.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "On request or termination, return or securely delete information subject to Section 16, legal retention and isolated routine backups protected against further use."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 16",
+          "label": "16",
+          "resolves_to": "Article 16 Exit Assistance and Consequences",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "9.6",
+      "label": "9.6",
+      "article": "9",
+      "heading_path": [
+        "Confidentiality"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00056"
+      ],
+      "word_count": 30,
+      "text": "9.6 Obligations survive for 7 years after termination, and for trade secrets while legally protected and personal data while retained. Either Party may seek equitable relief subject to court discretion.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Obligations survive for 7 years after termination, and for trade secrets while legally protected and personal data while retained."
+        },
+        {
+          "id": "S2",
+          "text": "Either Party may seek equitable relief subject to court discretion."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "10.2",
+      "label": "10.2",
+      "article": "10",
+      "heading_path": [
+        "Data Protection and Security"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00059"
+      ],
+      "word_count": 45,
+      "text": "10.2 Each Party complies with applicable US federal and state privacy and cybersecurity laws. Where Supplier processes personal data on Customer behalf, the Parties will execute a legally compliant data processing addendum before processing, addressing roles, instructions, assistance, subprocessors, security, deletion and applicable statutory restrictions.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Each Party complies with applicable US federal and state privacy and cybersecurity laws."
+        },
+        {
+          "id": "S2",
+          "text": "Where Supplier processes personal data on Customer behalf, the Parties will execute a legally compliant data processing addendum before processing, addressing roles, instructions, assistance, subprocessors, security, deletion and applicable statutory restrictions."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "10.3",
+      "label": "10.3",
+      "article": "10",
+      "heading_path": [
+        "Data Protection and Security"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00060"
+      ],
+      "word_count": 35,
+      "text": "10.3 The SOW or data processing addendum identifies processing purposes, duration, data categories, individuals, locations and permitted subprocessors. Sensitive or regulated data is excluded unless expressly authorized with appropriate safeguards and any required sector-specific agreement.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "The SOW or data processing addendum identifies processing purposes, duration, data categories, individuals, locations and permitted subprocessors."
+        },
+        {
+          "id": "S2",
+          "text": "Sensitive or regulated data is excluded unless expressly authorized with appropriate safeguards and any required sector-specific agreement."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "10.4",
+      "label": "10.4",
+      "article": "10",
+      "heading_path": [
+        "Data Protection and Security"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00061"
+      ],
+      "word_count": 60,
+      "text": "10.4 Supplier maintains a documented security program proportionate to risk, including encryption in transit and at rest where applicable, privileged MFA, least privilege, secure development, segregation, vulnerability scanning, logging, malware protection, tested backups and incident response. Critical vulnerabilities are remediated or effectively mitigated within 72 hours and high-risk vulnerabilities within 15 days, or sooner where law or agreed risk requires.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Supplier maintains a documented security program proportionate to risk, including encryption in transit and at rest where applicable, privileged MFA, least privilege, secure development, segregation, vulnerability scanning, logging, malware protection, tested backups and incident response."
+        },
+        {
+          "id": "S2",
+          "text": "Critical vulnerabilities are remediated or effectively mitigated within 72 hours and high-risk vulnerabilities within 15 days, or sooner where law or agreed risk requires."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "10.5",
+      "label": "10.5",
+      "article": "10",
+      "heading_path": [
+        "Data Protection and Security"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00062"
+      ],
+      "word_count": 38,
+      "text": "10.5 Processing locations and subprocessors must comply with the SOW and applicable law. Supplier obtains prior written approval for new processing locations and subprocessors and offers a compliant alternative or penalty-free affected-service termination if objections cannot be resolved.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Processing locations and subprocessors must comply with the SOW and applicable law."
+        },
+        {
+          "id": "S2",
+          "text": "Supplier obtains prior written approval for new processing locations and subprocessors and offers a compliant alternative or penalty-free affected-service termination if objections cannot be resolved."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "10.6",
+      "label": "10.6",
+      "article": "10",
+      "heading_path": [
+        "Data Protection and Security"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00063"
+      ],
+      "word_count": 65,
+      "text": "10.6 Supplier will notify Customer without undue delay and no later than 48 hours after discovery of an actual or reasonably suspected material compromise of Customer Data or systems (Security Incident), or sooner if required by law. Supplier will investigate, contain, remediate, provide updates and cooperate with legally required notifications. Each Party bears costs to the extent attributable to its breach, subject to Section 13.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Supplier will notify Customer without undue delay and no later than 48 hours after discovery of an actual or reasonably suspected material compromise of Customer Data or systems (Security Incident), or sooner if required by law."
+        },
+        {
+          "id": "S2",
+          "text": "Supplier will investigate, contain, remediate, provide updates and cooperate with legally required notifications."
+        },
+        {
+          "id": "S3",
+          "text": "Each Party bears costs to the extent attributable to its breach, subject to Section 13."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 13.",
+          "label": "13",
+          "resolves_to": "Article 13 Limitation of Liability",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "12.2",
+      "label": "12.2",
+      "article": "12",
+      "heading_path": [
+        "Indemnification"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00066"
+      ],
+      "word_count": 47,
+      "text": "12.2 Customer will defend and indemnify Supplier against third-party claims arising from Customer Materials infringing third-party rights, unlawful Customer instructions, or bodily injury or tangible property damage caused by Customer negligence or willful misconduct. Indemnity applies only to the extent caused by Customer and not Supplier breach.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Customer will defend and indemnify Supplier against third-party claims arising from Customer Materials infringing third-party rights, unlawful Customer instructions, or bodily injury or tangible property damage caused by Customer negligence or willful misconduct."
+        },
+        {
+          "id": "S2",
+          "text": "Indemnity applies only to the extent caused by Customer and not Supplier breach."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "12.3",
+      "label": "12.3",
+      "article": "12",
+      "heading_path": [
+        "Indemnification"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00067"
+      ],
+      "word_count": 54,
+      "text": "12.3 IP indemnity excludes claims to the extent caused by unauthorized modifications, combinations not contemplated by the SOW, or continued use after a reasonable noninfringing alternative is made available. Supplier will procure continued use, modify or replace with materially equivalent functionality, or if commercially infeasible terminate affected rights and refund fees for unusable work.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "IP indemnity excludes claims to the extent caused by unauthorized modifications, combinations not contemplated by the SOW, or continued use after a reasonable noninfringing alternative is made available."
+        },
+        {
+          "id": "S2",
+          "text": "Supplier will procure continued use, modify or replace with materially equivalent functionality, or if commercially infeasible terminate affected rights and refund fees for unusable work."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "12.4",
+      "label": "12.4",
+      "article": "12",
+      "heading_path": [
+        "Indemnification"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00068"
+      ],
+      "word_count": 46,
+      "text": "12.4 The indemnified Party gives prompt notice (delay excuses performance only to the extent prejudiced), reasonable cooperation at indemnifier expense and control of defense. No settlement admitting fault, imposing nonmonetary obligations or failing to fully release the indemnified Party may be entered without its reasonable consent.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "The indemnified Party gives prompt notice (delay excuses performance only to the extent prejudiced), reasonable cooperation at indemnifier expense and control of defense."
+        },
+        {
+          "id": "S2",
+          "text": "No settlement admitting fault, imposing nonmonetary obligations or failing to fully release the indemnified Party may be entered without its reasonable consent."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "13.2",
+      "label": "13.2",
+      "article": "13",
+      "heading_path": [
+        "Limitation of Liability"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00071"
+      ],
+      "word_count": 41,
+      "text": "13.2 Supplier liability for confidentiality, data protection, security breaches and IP infringement indemnities is subject to an enhanced aggregate cap of 200% of the fee base in Section 13.1, replacing rather than adding to the general cap. Employment indemnities remain uncapped.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Supplier liability for confidentiality, data protection, security breaches and IP infringement indemnities is subject to an enhanced aggregate cap of 200% of the fee base in Section 13.1, replacing rather than adding to the general cap."
+        },
+        {
+          "id": "S2",
+          "text": "Employment indemnities remain uncapped."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 13.1",
+          "label": "13.1",
+          "resolves_to": "Article 13 Limitation of Liability",
+          "note": "partly resolved: 13.1 not found, resolved to its parent 13",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [
+          "Section 13.1"
+        ],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "13.3",
+      "label": "13.3",
+      "article": "13",
+      "heading_path": [
+        "Limitation of Liability"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00072"
+      ],
+      "word_count": 43,
+      "text": "13.3 Neither Party limits liability for fraud, willful misconduct, death or personal injury to the extent legally nonlimitable, or other liability that cannot lawfully be limited. Supplier gross negligence and its obligations to return Customer property or refund unearned fees are not capped.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Neither Party limits liability for fraud, willful misconduct, death or personal injury to the extent legally nonlimitable, or other liability that cannot lawfully be limited."
+        },
+        {
+          "id": "S2",
+          "text": "Supplier gross negligence and its obligations to return Customer property or refund unearned fees are not capped."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "13.4",
+      "label": "13.4",
+      "article": "13",
+      "heading_path": [
+        "Limitation of Liability"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00073"
+      ],
+      "word_count": 33,
+      "text": "13.4 Customer aggregate liability is subject to the fee base in Section 13.1 at 100%, except undisputed payment obligations and Section 13.3. Customer indemnity and confidentiality liability remain subject to its general cap.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Customer aggregate liability is subject to the fee base in Section 13.1 at 100%, except undisputed payment obligations and Section 13.3."
+        },
+        {
+          "id": "S2",
+          "text": "Customer indemnity and confidentiality liability remain subject to its general cap."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 13.1",
+          "label": "13.1",
+          "resolves_to": "Article 13 Limitation of Liability",
+          "note": "partly resolved: 13.1 not found, resolved to its parent 13",
+          "found_by": "keyword"
+        },
+        {
+          "text": "Section 13.3.",
+          "label": "13.3",
+          "resolves_to": "13.3",
+          "first_sentence": "13.3 Neither Party limits liability for fraud, willful misconduct, death or personal injury to the extent legally nonlimitable, or other liability that cannot lawfully be limited.",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [
+          "Section 13.1"
+        ],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "13.5",
+      "label": "13.5",
+      "article": "13",
+      "heading_path": [
+        "Limitation of Liability"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00074"
+      ],
+      "word_count": 60,
+      "text": "13.5 Neither Party is liable for indirect, special, punitive or consequential damages or lost profits, except amounts payable to third parties under covered indemnities and liabilities expressly uncapped under Section 13.3. Reasonable data restoration, incident response, reprocurement and transition costs caused by Supplier breach are direct damages subject to applicable caps. Each Party mitigates loss; no double recovery is permitted.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Neither Party is liable for indirect, special, punitive or consequential damages or lost profits, except amounts payable to third parties under covered indemnities and liabilities expressly uncapped under Section 13.3."
+        },
+        {
+          "id": "S2",
+          "text": "Reasonable data restoration, incident response, reprocurement and transition costs caused by Supplier breach are direct damages subject to applicable caps."
+        },
+        {
+          "id": "S3",
+          "text": "Each Party mitigates loss; no double recovery is permitted."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 13.3.",
+          "label": "13.3",
+          "resolves_to": "13.3",
+          "first_sentence": "13.3 Neither Party limits liability for fraud, willful misconduct, death or personal injury to the extent legally nonlimitable, or other liability that cannot lawfully be limited.",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "14.2",
+      "label": "14.2",
+      "article": "14",
+      "heading_path": [
+        "Business Continuity and Force Majeure"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00077"
+      ],
+      "word_count": 56,
+      "text": "14.2 A Party is excused for delay caused by events beyond reasonable control that could not reasonably be prevented or overcome, subject to prompt notice, mitigation and resumption. Lack of funds and ordinary staffing shortages do not qualify. Cyber incidents and subcontractor failures qualify only to the extent not preventable by agreed safeguards and reasonable diligence.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "A Party is excused for delay caused by events beyond reasonable control that could not reasonably be prevented or overcome, subject to prompt notice, mitigation and resumption."
+        },
+        {
+          "id": "S2",
+          "text": "Lack of funds and ordinary staffing shortages do not qualify."
+        },
+        {
+          "id": "S3",
+          "text": "Cyber incidents and subcontractor failures qualify only to the extent not preventable by agreed safeguards and reasonable diligence."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "14.3",
+      "label": "14.3",
+      "article": "14",
+      "heading_path": [
+        "Business Continuity and Force Majeure"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00078"
+      ],
+      "word_count": 38,
+      "text": "14.3 Accrued payment obligations remain due; fees for unavailable Services are not payable to the extent not delivered. Either Party may terminate materially affected Services after 15 consecutive days of qualifying disruption and Customer receives unused prepaid fees.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Accrued payment obligations remain due; fees for unavailable Services are not payable to the extent not delivered."
+        },
+        {
+          "id": "S2",
+          "text": "Either Party may terminate materially affected Services after 15 consecutive days of qualifying disruption and Customer receives unused prepaid fees."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "15.2",
+      "label": "15.2",
+      "article": "15",
+      "heading_path": [
+        "Suspension and Termination"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00081"
+      ],
+      "word_count": 45,
+      "text": "15.2 Either Party may terminate affected Services for material breach not cured within 30 days after written notice, or immediately if incapable of cure. Customer may terminate immediately for material security breach caused by Supplier or repeated material SLA failures as stated in the SOW.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Either Party may terminate affected Services for material breach not cured within 30 days after written notice, or immediately if incapable of cure."
+        },
+        {
+          "id": "S2",
+          "text": "Customer may terminate immediately for material security breach caused by Supplier or repeated material SLA failures as stated in the SOW."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "15.3",
+      "label": "15.3",
+      "article": "15",
+      "heading_path": [
+        "Suspension and Termination"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00082"
+      ],
+      "word_count": 59,
+      "text": "15.3 Supplier may terminate an affected SOW for undisputed material payment default continuing 30 days after notice and a further 10 business days final notice; no suspension for payment is permitted. No suspension for good-faith disputed amounts; emergency security restrictions must be proportionate, promptly notified and lifted when safe. Supplier will not withhold Customer Data or disable Customer-owned systems.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Supplier may terminate an affected SOW for undisputed material payment default continuing 30 days after notice and a further 10 business days final notice; no suspension for payment is permitted."
+        },
+        {
+          "id": "S2",
+          "text": "No suspension for good-faith disputed amounts; emergency security restrictions must be proportionate, promptly notified and lifted when safe."
+        },
+        {
+          "id": "S3",
+          "text": "Supplier will not withhold Customer Data or disable Customer-owned systems."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "15.4",
+      "label": "15.4",
+      "article": "15",
+      "heading_path": [
+        "Suspension and Termination"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00083"
+      ],
+      "word_count": 36,
+      "text": "15.4 Either Party may terminate for cessation of business or insolvency only to the extent permitted by applicable bankruptcy law, including applicable restrictions on insolvency-triggered termination. Rights under 11 U.S.C. § 365(n) are preserved where applicable.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Either Party may terminate for cessation of business or insolvency only to the extent permitted by applicable bankruptcy law, including applicable restrictions on insolvency-triggered termination."
+        },
+        {
+          "id": "S2",
+          "text": "Rights under 11 U.S.C. § 365(n) are preserved where applicable."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "15.5",
+      "label": "15.5",
+      "article": "15",
+      "heading_path": [
+        "Suspension and Termination"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00084"
+      ],
+      "word_count": 31,
+      "text": "15.5 Termination of one SOW does not terminate others unless materially affected by the same breach. Existing SOWs continue after termination of the master Agreement unless expressly terminated under this Section.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Termination of one SOW does not terminate others unless materially affected by the same breach."
+        },
+        {
+          "id": "S2",
+          "text": "Existing SOWs continue after termination of the master Agreement unless expressly terminated under this Section."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "16.2",
+      "label": "16.2",
+      "article": "16",
+      "heading_path": [
+        "Exit Assistance and Consequences"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00087"
+      ],
+      "word_count": 40,
+      "text": "16.2 At Customer request Supplier will provide up to 45 days of reasonable transition assistance, including knowledge transfer, migration, credentials and documentation. Existing rates apply and incremental assistance attributable to Supplier breach is at Supplier cost; no mandatory purchase applies.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "At Customer request Supplier will provide up to 45 days of reasonable transition assistance, including knowledge transfer, migration, credentials and documentation."
+        },
+        {
+          "id": "S2",
+          "text": "Existing rates apply and incremental assistance attributable to Supplier breach is at Supplier cost; no mandatory purchase applies."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "16.3",
+      "label": "16.3",
+      "article": "16",
+      "heading_path": [
+        "Exit Assistance and Consequences"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00088"
+      ],
+      "word_count": 43,
+      "text": "16.3 After return or migration Supplier will delete remaining Customer Data within 30 days and certify deletion on request, except legally required retention and isolated backups overwritten within 90 days. Retained data remains protected and unused except for legal compliance or necessary recovery.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "After return or migration Supplier will delete remaining Customer Data within 30 days and certify deletion on request, except legally required retention and isolated backups overwritten within 90 days."
+        },
+        {
+          "id": "S2",
+          "text": "Retained data remains protected and unused except for legal compliance or necessary recovery."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "16.4",
+      "label": "16.4",
+      "article": "16",
+      "heading_path": [
+        "Exit Assistance and Consequences"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00089"
+      ],
+      "word_count": 22,
+      "text": "16.4 Accrued rights, payment, ownership and licenses, confidentiality, data protection while retained, indemnities, liability, dispute resolution and exit obligations survive as applicable.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Accrued rights, payment, ownership and licenses, confidentiality, data protection while retained, indemnities, liability, dispute resolution and exit obligations survive as applicable."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "17.2",
+      "label": "17.2",
+      "article": "17",
+      "heading_path": [
+        "Disputes and Governing Law"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00092"
+      ],
+      "word_count": 31,
+      "text": "17.2 Project managers will attempt resolution for 10 business days after notice, followed by senior executive escalation for 15 business days. Urgent relief and actions to preserve limitation periods are permitted.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Project managers will attempt resolution for 10 business days after notice, followed by senior executive escalation for 15 business days."
+        },
+        {
+          "id": "S2",
+          "text": "Urgent relief and actions to preserve limitation periods are permitted."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "17.3",
+      "label": "17.3",
+      "article": "17",
+      "heading_path": [
+        "Disputes and Governing Law"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00093"
+      ],
+      "word_count": 37,
+      "text": "17.3 The Parties consent to exclusive jurisdiction and venue in the state and federal courts located in New Castle County, Delaware, subject to mandatory jurisdictional rules. Either Party may seek interim equitable relief from a competent court.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "The Parties consent to exclusive jurisdiction and venue in the state and federal courts located in New Castle County, Delaware, subject to mandatory jurisdictional rules."
+        },
+        {
+          "id": "S2",
+          "text": "Either Party may seek interim equitable relief from a competent court."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "17.4",
+      "label": "17.4",
+      "article": "17",
+      "heading_path": [
+        "Disputes and Governing Law"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00094"
+      ],
+      "word_count": 13,
+      "text": "17.4 Unaffected Services and undisputed payments continue during disputes, subject to Section 15.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Unaffected Services and undisputed payments continue during disputes, subject to Section 15."
+        }
+      ],
+      "definitions_used": [],
+      "references": [
+        {
+          "text": "Section 15.",
+          "label": "15",
+          "resolves_to": "Article 15 Suspension and Termination",
+          "found_by": "keyword"
+        }
+      ],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "18.2",
+      "label": "18.2",
+      "article": "18",
+      "heading_path": [
+        "Notices"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00106"
+      ],
+      "word_count": 49,
+      "text": "18.2 Notice is effective on acknowledged hand delivery, recorded courier delivery or email transmission without delivery failure before 5 p.m. recipient local time on a business day (otherwise next business day), provided physical copy is dispatched by the next business day. Security notices may be sent immediately to security@accodor.example.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Notice is effective on acknowledged hand delivery, recorded courier delivery or email transmission without delivery failure before 5 p.m. recipient local time on a business day (otherwise next business day), provided physical copy is dispatched by the next business day."
+        },
+        {
+          "id": "S2",
+          "text": "Security notices may be sent immediately to security@accodor.example."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "18.3",
+      "label": "18.3",
+      "article": "18",
+      "heading_path": [
+        "Notices"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00107"
+      ],
+      "word_count": 21,
+      "text": "18.3 Business day means a day other than Saturday, Sunday or a US federal holiday, unless the SOW specifies another calendar.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Business day means a day other than Saturday, Sunday or a US federal holiday, unless the SOW specifies another calendar."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "19.2",
+      "label": "19.2",
+      "article": "19",
+      "heading_path": [
+        "General"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00110"
+      ],
+      "word_count": 31,
+      "text": "19.2 Supplier requires prior consent; Customer may assign to an affiliate or business successor assuming obligations on notice. Other Customer assignments require reasonable consent. Accrued obligations are not released without agreement.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Supplier requires prior consent;"
+        },
+        {
+          "id": "S2",
+          "text": "Customer may assign to an affiliate or business successor assuming obligations on notice."
+        },
+        {
+          "id": "S3",
+          "text": "Other Customer assignments require reasonable consent."
+        },
+        {
+          "id": "S4",
+          "text": "Accrued obligations are not released without agreement."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "19.4",
+      "label": "19.4",
+      "article": "19",
+      "heading_path": [
+        "General"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00111"
+      ],
+      "word_count": 26,
+      "text": "19.4 This Agreement and signed SOWs constitute the entire agreement and supersede prior communications on their subject matter. Amendments require signed writing. Nothing excludes fraud liability.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "This Agreement and signed SOWs constitute the entire agreement and supersede prior communications on their subject matter."
+        },
+        {
+          "id": "S2",
+          "text": "Amendments require signed writing."
+        },
+        {
+          "id": "S3",
+          "text": "Nothing excludes fraud liability."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "19.5",
+      "label": "19.5",
+      "article": "19",
+      "heading_path": [
+        "General"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00112"
+      ],
+      "word_count": 26,
+      "text": "19.5 Failure to enforce is not waiver. Written waivers apply only to the stated instance. Invalid provisions are severed to the extent necessary; remaining provisions continue.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Failure to enforce is not waiver."
+        },
+        {
+          "id": "S2",
+          "text": "Written waivers apply only to the stated instance."
+        },
+        {
+          "id": "S3",
+          "text": "Invalid provisions are severed to the extent necessary; remaining provisions continue."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "19.6",
+      "label": "19.6",
+      "article": "19",
+      "heading_path": [
+        "General"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00113"
+      ],
+      "word_count": 13,
+      "text": "19.6 Remedies are cumulative except where expressly exclusive; no double recovery is permitted.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Remedies are cumulative except where expressly exclusive; no double recovery is permitted."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "19.7",
+      "label": "19.7",
+      "article": "19",
+      "heading_path": [
+        "General"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00114"
+      ],
+      "word_count": 14,
+      "text": "19.7 Counterparts and electronic signatures are effective to the extent permitted by applicable law.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Counterparts and electronic signatures are effective to the extent permitted by applicable law."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "19.8",
+      "label": "19.8",
+      "article": "19",
+      "heading_path": [
+        "General"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00115"
+      ],
+      "word_count": 24,
+      "text": "19.8 No third-party enforcement rights are created except expressly identified indemnified persons. The Parties will comply with applicable export controls, sanctions and anti-bribery laws.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "No third-party enforcement rights are created except expressly identified indemnified persons."
+        },
+        {
+          "id": "S2",
+          "text": "The Parties will comply with applicable export controls, sanctions and anti-bribery laws."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "19.9",
+      "label": "19.9",
+      "article": "19",
+      "heading_path": [
+        "General"
+      ],
+      "title": null,
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00116"
+      ],
+      "word_count": 38,
+      "text": "19.9 Supplier will maintain commercially reasonable insurance, including commercial general liability, workers’ compensation as required by law, technology errors and omissions and cyber coverage where applicable, with limits specified in the SOW. Insurance does not expand contractual liability.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Supplier will maintain commercially reasonable insurance, including commercial general liability, workers’ compensation as required by law, technology errors and omissions and cyber coverage where applicable, with limits specified in the SOW."
+        },
+        {
+          "id": "S2",
+          "text": "Insurance does not expand contractual liability."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    },
+    {
+      "unit_id": "19.10",
+      "label": "19.10",
+      "article": "19",
+      "heading_path": [
+        "General",
+        "Usage Analytics"
+      ],
+      "title": "Usage Analytics",
+      "started_by_rule": "T2 typed_numbering",
+      "paragraph_ids": [
+        "P00117"
+      ],
+      "word_count": 34,
+      "text": "19.10 Usage Analytics. Supplier may retain de-identified usage statistics derived from the Services for internal product improvement, including model development, provided Supplier does not intentionally identify Customer or its users. This permission survives termination.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Supplier may retain de-identified usage statistics derived from the Services for internal product improvement, including model development, provided Supplier does not intentionally identify Customer or its users."
+        },
+        {
+          "id": "S2",
+          "text": "This permission survives termination."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      }
+    }
+  ],
+  "attachment_clauses": [
+    {
+      "unit_id": "Schedule1-5.3",
+      "label": null,
+      "article": "5",
+      "heading_path": [
+        "SCHEDULE 1",
+        "Support and Service Levels (if applicable)",
+        "Only highest availability band applies"
+      ],
+      "title": "Only highest availability band applies",
+      "started_by_rule": "T5 run_in_title",
+      "paragraph_ids": [
+        "P00221"
+      ],
+      "word_count": 79,
+      "text": "Only highest availability band applies. Credits are automatic; each missed Severity 1 or 2 restoration target adds 5%, subject to total monthly cap of 50%. Credits are the sole monetary remedy for availability failures, except for willful misconduct. Customer may terminate affected support if availability falls below 99% in two months in a rolling six-month period or three Severity 1 restoration targets are missed in a rolling three-month period. Supplier provides monthly reports and root-cause analysis for material incidents.",
+      "sentences": [
+        {
+          "id": "S1",
+          "text": "Credits are automatic; each missed Severity 1 or 2 restoration target adds 5%, subject to total monthly cap of 50%."
+        },
+        {
+          "id": "S2",
+          "text": "Credits are the sole monetary remedy for availability failures, except for willful misconduct."
+        },
+        {
+          "id": "S3",
+          "text": "Customer may terminate affected support if availability falls below 99% in two months in a rolling six-month period or three Severity 1 restoration targets are missed in a rolling three-month period."
+        },
+        {
+          "id": "S4",
+          "text": "Supplier provides monthly reports and root-cause analysis for material incidents."
+        }
+      ],
+      "definitions_used": [],
+      "references": [],
+      "rule_checks": {
+        "placeholders": [],
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "unverifiable_references": []
+      },
+      "attachment": "SCHEDULE 1"
+    }
+  ]
+}

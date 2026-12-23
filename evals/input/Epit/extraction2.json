@@ -1,0 +1,2118 @@
+{
+    "document": {
+        "source": "EPIT API Agreement - Testing Doc 2 for Playbook Agent.docx",
+        "paragraphs": 94,
+        "main_list": "2",
+        "units": 52,
+        "clauses": 48,
+        "clauses_by_rule": {
+            "T1 word_numbering": 39,
+            "T1 Article body (text under a numbered Article heading)": 4,
+            "T1 word_numbering (per-Article list)": 4,
+            "T2 typed_numbering": 1
+        },
+        "quality_gates": {
+            "all_paragraphs_assigned": true,
+            "clause_units": 50,
+            "untitled_units": 13,
+            "heading_only_units": 2,
+            "units_over_600_words": 0,
+            "median_words": 79,
+            "units_from_weak_signals_T6_T7": 0,
+            "long_units_with_a_possible_missed_boundary": [],
+            "signature_blocks_with_a_possible_missed_attachment": [],
+            "send_to_llm_segmenter": false
+        },
+        "references_found": 22,
+        "broken_references": [
+            "Exhibit A",
+            "Section 227.7202"
+        ],
+        "partly_resolved_references": [
+            "Section 12.212"
+        ],
+        "placeholders": [],
+        "attachments": []
+    },
+    "non_clause_units": [
+        {
+            "unit_id": "front_matter-1",
+            "kind": "front_matter",
+            "paragraph_ids": [
+                "7054EFAE",
+                "79C26A9A"
+            ],
+            "word_count": 121,
+            "text_start": "API AND DATA LICENSE AGREEMENT This API and Data License Agreement (“Agreement”) is entered into on "
+        },
+        {
+            "unit_id": "7",
+            "kind": "lead_in",
+            "paragraph_ids": [
+                "6CB12EBF"
+            ],
+            "word_count": 6,
+            "text_start": "YOU EXPRESSLY UNDERSTAND AND AGREE THAT:"
+        },
+        {
+            "unit_id": "11.1",
+            "kind": "clause",
+            "paragraph_ids": [
+                "39148925"
+            ],
+            "word_count": 5,
+            "text_start": "Refer to Exhibit B herein."
+        },
+        {
+            "unit_id": "signature-52",
+            "kind": "signature",
+            "paragraph_ids": [
+                "735BDBC0",
+                "P00085",
+                "P00086",
+                "P00087",
+                "P00088",
+                "P00089",
+                "P00090",
+                "P00091",
+                "P00092",
+                "P00093",
+                "P00094"
+            ],
+            "word_count": 52,
+            "text_start": "IN WITNESS WHEREOF, the parties hereto have executed this Agreement on and as of the day and year be"
+        }
+    ],
+    "clauses": [
+        {
+            "unit_id": "1.1",
+            "label": "1.1",
+            "article": "1",
+            "heading_path": [
+                "Description, Licenses, and Restrictions",
+                "Epit Services and API"
+            ],
+            "title": "Epit Services and API",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "1ADE3D7B"
+            ],
+            "word_count": 116,
+            "text": "Epit Services and API. Epit has created, owns and maintains proprietary tools and technology, negotiated third- party integrations, and has operational processes to provide certain back-end tools, technology, and compliance management services to persons conducting, managing and/or advising technology-driven capital raises via offerings of debt and/or equity securities (the “Service” or “Services”). The Epit API consists of programmatic web APIs, interface definitions, generated code libraries and associated tools and documentation that allow you to create software application(s) or website(s) (“Ap p lication”), which will create, read, update or delete certain content from the online platform of Epit (“Platform”), including but not limited to activities as it relates to the act of creating a shareholder (the “Content”).",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit has created, owns and maintains proprietary tools and technology, negotiated third- party integrations, and has operational processes to provide certain back-end tools, technology, and compliance management services to persons conducting, managing and/or advising technology-driven capital raises via offerings of debt and/or equity securities (the “Service” or “Services”)."
+                },
+                {
+                    "id": "S2",
+                    "text": "The Epit API consists of programmatic web APIs, interface definitions, generated code libraries and associated tools and documentation that allow you to create software application(s) or website(s) (“Ap p lication”), which will create, read, update or delete certain content from the online platform of Epit (“Platform”), including but not limited to activities as it relates to the act of creating a shareholder (the “Content”)."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "1.2",
+            "label": "1.2",
+            "article": "1",
+            "heading_path": [
+                "Description, Licenses, and Restrictions",
+                "Developer API Keys"
+            ],
+            "title": "Developer API Keys",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "457078FC"
+            ],
+            "word_count": 190,
+            "text": "Developer API Keys. In order to utilize the API, you must be granted a unique API key from Epit that associates an offering to a unique clickinvest key. You will be issued one or more unique security keys, tokens, passwords and/or other credentials (collectively, “Keys”), for accessing the Platform and managing your account. You may only access the Platform with the Keys issued to you by Epit. Access may not always be available. You may not sell, transfer, sublicense or otherwise disclose your Keys to any other party or use them with any other Application other than that for which you initially applied for it. You are responsible for maintaining the secrecy and security of your Keys. You are fully responsible for all activities that occur using your Keys, regardless of whether such activities are undertaken by you or a third party. You are responsible for maintaining up-to-date and accurate information (including a current email address and other required contact information) for your account. Epit may discontinue your access to the API if such contact information is not up-to-date and/or you do not respond to communications directed to such coordinates.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "In order to utilize the API, you must be granted a unique API key from Epit that associates an offering to a unique clickinvest key."
+                },
+                {
+                    "id": "S2",
+                    "text": "You will be issued one or more unique security keys, tokens, passwords and/or other credentials (collectively, “Keys”), for accessing the Platform and managing your account."
+                },
+                {
+                    "id": "S3",
+                    "text": "You may only access the Platform with the Keys issued to you by Epit."
+                },
+                {
+                    "id": "S4",
+                    "text": "Access may not always be available."
+                },
+                {
+                    "id": "S5",
+                    "text": "You may not sell, transfer, sublicense or otherwise disclose your Keys to any other party or use them with any other Application other than that for which you initially applied for it."
+                },
+                {
+                    "id": "S6",
+                    "text": "You are responsible for maintaining the secrecy and security of your Keys."
+                },
+                {
+                    "id": "S7",
+                    "text": "You are fully responsible for all activities that occur using your Keys, regardless of whether such activities are undertaken by you or a third party."
+                },
+                {
+                    "id": "S8",
+                    "text": "You are responsible for maintaining up-to-date and accurate information (including a current email address and other required contact information) for your account."
+                },
+                {
+                    "id": "S9",
+                    "text": "Epit may discontinue your access to the API if such contact information is not up-to-date and/or you do not respond to communications directed to such coordinates."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "1.3",
+            "label": "1.3",
+            "article": "1",
+            "heading_path": [
+                "Description, Licenses, and Restrictions",
+                "API Modifications"
+            ],
+            "title": "API Modifications",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "171FF837"
+            ],
+            "word_count": 80,
+            "text": "API Modifications. Epit reserves the right to modify the Service and the API, and to release subsequent versions of the API. You may be required to obtain and use the most recent version of the API in order to obtain functionality of your Application with the Service. The API is provided for a mutually agreed fee schedule herein attached, but Epit reserves the right to change fees associated with the API (or additional features or functionality therefor) in the future.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit reserves the right to modify the Service and the API, and to release subsequent versions of the API."
+                },
+                {
+                    "id": "S2",
+                    "text": "You may be required to obtain and use the most recent version of the API in order to obtain functionality of your Application with the Service."
+                },
+                {
+                    "id": "S3",
+                    "text": "The API is provided for a mutually agreed fee schedule herein attached, but Epit reserves the right to change fees associated with the API (or additional features or functionality therefor) in the future."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "1.4",
+            "label": "1.4",
+            "article": "1",
+            "heading_path": [
+                "Description, Licenses, and Restrictions",
+                "Prohibited Uses"
+            ],
+            "title": "Prohibited Uses",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "59AE6849"
+            ],
+            "word_count": 114,
+            "text": "Prohibited Uses. The Epit API is made available to issuers in order to permit them to link to the Epit Platform for the purposes of processing investment information to the general public. Without limiting other restrictions in this Agreement, you agree that: (i) the API may not be used to create Applications that offer or promote services that may be damaging to, disparaging of or otherwise detrimental to Epit or its licensors, licensees, affiliates and partners; and (ii) the API may not be used for or to create Applications that transfer, display or use Content from Epit without the Application creating an additional or distinct benefit for Epit’s end users’ use of the Service.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "The Epit API is made available to issuers in order to permit them to link to the Epit Platform for the purposes of processing investment information to the general public."
+                },
+                {
+                    "id": "S2",
+                    "text": "Without limiting other restrictions in this Agreement, you agree that: (i) the API may not be used to create Applications that offer or promote services that may be damaging to, disparaging of or otherwise detrimental to Epit or its licensors, licensees, affiliates and partners; and (ii) the API may not be used for or to create Applications that transfer, display or use Content from Epit without the Application creating an additional or distinct benefit for Epit’s end users’ use of the Service."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "1.5",
+            "label": "1.5",
+            "article": "1",
+            "heading_path": [
+                "Description, Licenses, and Restrictions",
+                "Monitoring Use of the Epit API"
+            ],
+            "title": "Monitoring Use of the Epit API",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "3F4D46C6"
+            ],
+            "word_count": 63,
+            "text": "Monitoring Use of the Epit API. You agree to provide us with access to your platform and/or other materials related to your use of the API as reasonably requested by us to verify your compliance with this Agreement. You agree that we may crawl or otherwise monitor your online platforms and you agree not to block or interfere with such efforts by Epit.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You agree to provide us with access to your platform and/or other materials related to your use of the API as reasonably requested by us to verify your compliance with this Agreement."
+                },
+                {
+                    "id": "S2",
+                    "text": "You agree that we may crawl or otherwise monitor your online platforms and you agree not to block or interfere with such efforts by Epit."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "1.6",
+            "label": "1.6",
+            "article": "1",
+            "heading_path": [
+                "Description, Licenses, and Restrictions",
+                "Usage Limitations"
+            ],
+            "title": "Usage Limitations",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "45EAE4C3"
+            ],
+            "word_count": 113,
+            "text": "Usage Limitations. Epit may limit the number of network calls that your platform may make via the API, and/or the maximum file size, and/or the maximum Content that may be accessed, or anything else about the API and the Content it accesses as Epit deems appropriate, in its sole discretion; these limitations may on occasion be without notice. In addition, Epit may post usage limitations at the developer’s area of its web site, and change such usage limits at any time. In addition to its other rights under this Agreement, Epit may utilize technical measures to prevent over-usage and/or stop usage of the API by an Application after any usage limitations are exceeded.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit may limit the number of network calls that your platform may make via the API, and/or the maximum file size, and/or the maximum Content that may be accessed, or anything else about the API and the Content it accesses as Epit deems appropriate, in its sole discretion; these limitations may on occasion be without notice."
+                },
+                {
+                    "id": "S2",
+                    "text": "In addition, Epit may post usage limitations at the developer’s area of its web site, and change such usage limits at any time."
+                },
+                {
+                    "id": "S3",
+                    "text": "In addition to its other rights under this Agreement, Epit may utilize technical measures to prevent over-usage and/or stop usage of the API by an Application after any usage limitations are exceeded."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "1.7",
+            "label": "1.7",
+            "article": "1",
+            "heading_path": [
+                "Description, Licenses, and Restrictions"
+            ],
+            "title": null,
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "3EEE096B"
+            ],
+            "word_count": 274,
+            "text": "Your Display of Content; Attribution and Goodwill You must clearly and conspicuously attribute the source of all Content as received from the Epit Service. Without limiting the foregoing, if your Application or the use of the Service requests a user to input a Epit username and password, your Application must clearly identify the Service (as more specifically provided in the Epit Branding and Trademark Usage Guidelines in order to use any Epit trademarks or service marks (“Trademark Guidelines”). You may not modify, obscure, delete or otherwise disable the functioning of links to the Service or Epit or third-party applications or websites, or change the resource associated with any link provided within any Content. Similarly, you may not modify, obscure or delete the text, images, artwork, logos, copyrights or similar proprietary notices or other aspects of any Content that you receive from the API, except that, with respect to graphic images, you may re-size such images while maintaining the same relative proportions of such image. If you display the Content in a way that Epit or, where applicable, a third-party provider of such Content to Epit, finds unacceptable for any reason, including if your display violates this Agreement or it disparages, damages, tarnishes or impairs the value, integrity or goodwill of the Content or its subjects or brands therein, Epit may require that you immediately change or cease your display of such Content. All Content transmitted by Epit in connection with your Application remains the property of the proper owners or licensors thereof. You acknowledge and agree that Epit has no obligation to, and does not, monitor the Content created by users of the Service.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Your Display of Content;"
+                },
+                {
+                    "id": "S2",
+                    "text": "Attribution and Goodwill You must clearly and conspicuously attribute the source of all Content as received from the Epit Service."
+                },
+                {
+                    "id": "S3",
+                    "text": "Without limiting the foregoing, if your Application or the use of the Service requests a user to input a Epit username and password, your Application must clearly identify the Service (as more specifically provided in the Epit Branding and Trademark Usage Guidelines in order to use any Epit trademarks or service marks (“Trademark Guidelines”)."
+                },
+                {
+                    "id": "S4",
+                    "text": "You may not modify, obscure, delete or otherwise disable the functioning of links to the Service or Epit or third-party applications or websites, or change the resource associated with any link provided within any Content."
+                },
+                {
+                    "id": "S5",
+                    "text": "Similarly, you may not modify, obscure or delete the text, images, artwork, logos, copyrights or similar proprietary notices or other aspects of any Content that you receive from the API, except that, with respect to graphic images, you may re-size such images while maintaining the same relative proportions of such image."
+                },
+                {
+                    "id": "S6",
+                    "text": "If you display the Content in a way that Epit or, where applicable, a third-party provider of such Content to Epit, finds unacceptable for any reason, including if your display violates this Agreement or it disparages, damages, tarnishes or impairs the value, integrity or goodwill of the Content or its subjects or brands therein, Epit may require that you immediately change or cease your display of such Content."
+                },
+                {
+                    "id": "S7",
+                    "text": "All Content transmitted by Epit in connection with your Application remains the property of the proper owners or licensors thereof."
+                },
+                {
+                    "id": "S8",
+                    "text": "You acknowledge and agree that Epit has no obligation to, and does not, monitor the Content created by users of the Service."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "1.8",
+            "label": "1.8",
+            "article": "1",
+            "heading_path": [
+                "Description, Licenses, and Restrictions",
+                "Ap p ropriate Conduct and Usage Restrictions"
+            ],
+            "title": "Ap p ropriate Conduct and Usage Restrictions",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "19CDAD87",
+                "07143154",
+                "3BB2C642",
+                "652413DC",
+                "0364FD87",
+                "5705C966",
+                "3390F4C6",
+                "5728B269",
+                "7A0DC3DB",
+                "40A02959",
+                "6A2F057B"
+            ],
+            "word_count": 322,
+            "text": "Ap p ropriate Conduct and Usage Restrictions. You agree that you are responsible for your own conduct while using the API and for any consequences thereof. You agree to use the API only for purposes that are legal, proper and in accordance with this Agreement, any Separate Agreement (as defined below) and any applicable policies or guidelines provided by Epit from time to time. In addition to the other restrictions contained in this Agreement, in particular those concerning appropriate use contained in Section 1.4 and the Epit Brands in Section 3.5, you agree that when using the API you will not, directly or indirectly, take or enable another to take any of the following actions: interfere with or disrupt services or servers or networks connected to the Service, or disobey any requirements, procedures, policies or regulations of networks connected to the Service; restrict or inhibit any user from using and enjoying the Service; use the Service for any illegal or unauthorized purpose; circumvent or modify any Keys or other security mechanism employed by Epit or the API; request, collect, solicit or otherwise obtain access to sign-in names, passwords or other authentication credentials for Epit, other than by directing users to Epit in the mechanism specifically provided by the Epit API; imply inaccurate creation, affiliation, sponsorship or endorsement of you or your Application as by Epit or of the Content as your own; use any robot, spider, site search/retrieval application or other device to retrieve or index any portion of the Service or collect information about users for any unauthorized purpose; create user accounts by automated means or under false or fraudulent pretenses; transmit any viruses, worms, defects, Trojan horses or any items of a destructive nature; or utilize the optical character recognition results or data obtained by submitting Content with images or PDF files to the Service for any independent purpose besides locating such Content among the notes within a Epit account.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You agree that you are responsible for your own conduct while using the API and for any consequences thereof."
+                },
+                {
+                    "id": "S2",
+                    "text": "You agree to use the API only for purposes that are legal, proper and in accordance with this Agreement, any Separate Agreement (as defined below) and any applicable policies or guidelines provided by Epit from time to time."
+                },
+                {
+                    "id": "S3",
+                    "text": "In addition to the other restrictions contained in this Agreement, in particular those concerning appropriate use contained in Section 1.4 and the Epit Brands in Section 3.5, you agree that when using the API you will not, directly or indirectly, take or enable another to take any of the following actions:"
+                },
+                {
+                    "id": "S4",
+                    "text": "interfere with or disrupt services or servers or networks connected to the Service, or disobey any requirements, procedures, policies or regulations of networks connected to the Service;",
+                    "item": "1.8.1"
+                },
+                {
+                    "id": "S5",
+                    "text": "restrict or inhibit any user from using and enjoying the Service;",
+                    "item": "1.8.2"
+                },
+                {
+                    "id": "S6",
+                    "text": "use the Service for any illegal or unauthorized purpose;",
+                    "item": "1.8.3"
+                },
+                {
+                    "id": "S7",
+                    "text": "circumvent or modify any Keys or other security mechanism employed by Epit or the API;",
+                    "item": "1.8.4"
+                },
+                {
+                    "id": "S8",
+                    "text": "request, collect, solicit or otherwise obtain access to sign-in names, passwords or other authentication credentials for Epit, other than by directing users to Epit in the mechanism specifically provided by the Epit API;",
+                    "item": "1.8.5"
+                },
+                {
+                    "id": "S9",
+                    "text": "imply inaccurate creation, affiliation, sponsorship or endorsement of you or your Application as by Epit or of the Content as your own;",
+                    "item": "1.8.6"
+                },
+                {
+                    "id": "S10",
+                    "text": "use any robot, spider, site search/retrieval application or other device to retrieve or index any portion of the Service or collect information about users for any unauthorized purpose;",
+                    "item": "1.8.7"
+                },
+                {
+                    "id": "S11",
+                    "text": "create user accounts by automated means or under false or fraudulent pretenses;",
+                    "item": "1.8.8"
+                },
+                {
+                    "id": "S12",
+                    "text": "transmit any viruses, worms, defects, Trojan horses or any items of a destructive nature; or",
+                    "item": "1.8.9"
+                },
+                {
+                    "id": "S13",
+                    "text": "utilize the optical character recognition results or data obtained by submitting Content with images or PDF files to the Service for any independent purpose besides locating such Content among the notes within a Epit account.",
+                    "item": "1.8.10"
+                }
+            ],
+            "definitions_used": [],
+            "references": [
+                {
+                    "text": "Section 1.4",
+                    "label": "1.4",
+                    "resolves_to": "1.4 Prohibited Uses",
+                    "first_sentence": "The Epit API is made available to issuers in order to permit them to link to the Epit Platform for the purposes of processing investment information to the general public.",
+                    "found_by": "keyword"
+                },
+                {
+                    "text": "Section 3.5",
+                    "label": "3.5",
+                    "resolves_to": "3.5 Brand License",
+                    "first_sentence": "Subject to the terms and conditions in, and during the term of, this Agreement, Epit grants you a limited, nonexclusive, revocable, non-sublicensable and non-transferable license to display the trade ",
+                    "found_by": "keyword"
+                }
+            ],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "1.9",
+            "label": "1.9",
+            "article": "1",
+            "heading_path": [
+                "Description, Licenses, and Restrictions",
+                "Sup p ort"
+            ],
+            "title": "Sup p ort",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "6EC38D91"
+            ],
+            "word_count": 114,
+            "text": "Sup p ort. Epit has no obligation to provide you or your users with support, software upgrades, enhancements or modifications to the API (“Sup p ort”). You understand and agree that you are solely responsible for providing user support and any other technical assistance for your Application. Epit may redirect users and potential users of your Application to your email address on your account for purposes of answering general Application inquiries and support questions. If Epit elects at any time to provide Support, it shall be considered part of the Service for purposes of Section 7, and Epit may terminate the Support at any time without notice to you for any or no reason.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit has no obligation to provide you or your users with support, software upgrades, enhancements or modifications to the API (“Sup p ort”)."
+                },
+                {
+                    "id": "S2",
+                    "text": "You understand and agree that you are solely responsible for providing user support and any other technical assistance for your Application."
+                },
+                {
+                    "id": "S3",
+                    "text": "Epit may redirect users and potential users of your Application to your email address on your account for purposes of answering general Application inquiries and support questions."
+                },
+                {
+                    "id": "S4",
+                    "text": "If Epit elects at any time to provide Support, it shall be considered part of the Service for purposes of Section 7, and Epit may terminate the Support at any time without notice to you for any or no reason."
+                }
+            ],
+            "definitions_used": [],
+            "references": [
+                {
+                    "text": "Section 7",
+                    "label": "7",
+                    "resolves_to": "7 Disclaimer of Warranties",
+                    "first_sentence": "YOU EXPRESSLY UNDERSTAND AND AGREE THAT:",
+                    "found_by": "keyword"
+                }
+            ],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "1.10",
+            "label": "1.10",
+            "article": "1",
+            "heading_path": [
+                "Description, Licenses, and Restrictions",
+                "Escrow Agent"
+            ],
+            "title": "Escrow Agent",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "76FA958B"
+            ],
+            "word_count": 102,
+            "text": "Escrow Agent. Epit shall not act as escrow for any funds raised by you. In the event you determine an escrow account is required for any activities undertaken by you under this Agreement pursuant to Securities and Exchange Commission Rule 15c2-4 or otherwise, Epit has established relationships with certain “banks” (as defined by Section 3(a)(6) of the Securities Exchange Act of 1934, as amended) set forth on Exhibit A hereto. Epit has provided each such “bank” a form of this Agreement and notified it you may be contacting it to enter into a separate agreement regarding an escrow account (a “Separate Agreement”).",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit shall not act as escrow for any funds raised by you."
+                },
+                {
+                    "id": "S2",
+                    "text": "In the event you determine an escrow account is required for any activities undertaken by you under this Agreement pursuant to Securities and Exchange Commission Rule 15c2-4 or otherwise, Epit has established relationships with certain “banks” (as defined by Section 3(a)(6) of the Securities Exchange Act of 1934, as amended) set forth on Exhibit A hereto."
+                },
+                {
+                    "id": "S3",
+                    "text": "Epit has provided each such “bank” a form of this Agreement and notified it you may be contacting it to enter into a separate agreement regarding an escrow account (a “Separate Agreement”)."
+                }
+            ],
+            "definitions_used": [],
+            "references": [
+                {
+                    "text": "Section 3(a)(6)",
+                    "resolves_to": null,
+                    "note": "external law, not a section of this document"
+                },
+                {
+                    "text": "Exhibit A",
+                    "resolves_to": null,
+                    "note": "exhibit not in the document",
+                    "found_by": "attachment"
+                }
+            ],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [
+                    "Exhibit A"
+                ],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "2.1",
+            "label": "2.1",
+            "article": "2",
+            "heading_path": [
+                "Directory",
+                "Establishment"
+            ],
+            "title": "Establishment",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "433DC19C"
+            ],
+            "word_count": 42,
+            "text": "Establishment. Epit may establish a directory of customers using the API and/or the platform resulting from issuers use of the API (a “Directory”). Whether or not you or your platform is included in such a Directory would be within Epit’s sole discretion.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit may establish a directory of customers using the API and/or the platform resulting from issuers use of the API (a “Directory”)."
+                },
+                {
+                    "id": "S2",
+                    "text": "Whether or not you or your platform is included in such a Directory would be within Epit’s sole discretion."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "2.2",
+            "label": "2.2",
+            "article": "2",
+            "heading_path": [
+                "Directory",
+                "Submission Requirements"
+            ],
+            "title": "Submission Requirements",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "3AD36345"
+            ],
+            "word_count": 48,
+            "text": "Submission Requirements. Epit may establish a submission process with certain requirements in order to be included within such Directory, including additional information about and possibly an evaluation version of your Application (which would be provided to Epit free of any fees or subscriptions usually associated with the Application).",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit may establish a submission process with certain requirements in order to be included within such Directory, including additional information about and possibly an evaluation version of your Application (which would be provided to Epit free of any fees or subscriptions usually associated with the Application)."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "2.3",
+            "label": "2.3",
+            "article": "2",
+            "heading_path": [
+                "Directory",
+                "Trademark License"
+            ],
+            "title": "Trademark License",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "7FF9EA64"
+            ],
+            "word_count": 70,
+            "text": "Trademark License. You hereby grant Epit a non-exclusive license to display the trade names, trademarks, service marks, logos, copyright notices, domain names and other distinctive brands associated with you and your Platform (the “Licensee Brands”) in accordance with this Agreement for the sole purposes of identifying your Application in the Directory and promoting or advertising your use of the API. Epit shall not intentionally modify or distort any Licensee Brands.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You hereby grant Epit a non-exclusive license to display the trade names, trademarks, service marks, logos, copyright notices, domain names and other distinctive brands associated with you and your Platform (the “Licensee Brands”) in accordance with this Agreement for the sole purposes of identifying your Application in the Directory and promoting or advertising your use of the API."
+                },
+                {
+                    "id": "S2",
+                    "text": "Epit shall not intentionally modify or distort any Licensee Brands."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "3.1",
+            "label": "3.1",
+            "article": "3",
+            "heading_path": [
+                "Proprietary Rights",
+                "Epit Property"
+            ],
+            "title": "Epit Property",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "685A329D"
+            ],
+            "word_count": 91,
+            "text": "Epit Property. As between you and Epit, Epit retains all right, title and interest, including without limitation all intellectual property rights, in and to, (i) the API and any and all elements and components thereof, including content, technology, software, code, user interfaces and any derivative works and/or compilations thereof; (ii) the Epit Brands, as defined in this Agreement and (iii) any feedback (including suggestions comments, improvements, ideas, etc.), about the Service, the Content, the API, or any applications Epit may be developing as discussed in Section 3.9 (collectively, the “Epit Property”).",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "As between you and Epit, Epit retains all right, title and interest, including without limitation all intellectual property rights, in and to, (i) the API and any and all elements and components thereof, including content, technology, software, code, user interfaces and any derivative works and/or compilations thereof;"
+                },
+                {
+                    "id": "S2",
+                    "text": "(ii) the Epit Brands, as defined in this Agreement and (iii) any feedback (including suggestions comments, improvements, ideas, etc.), about the Service, the Content, the API, or any applications Epit may be developing as discussed in Section 3.9 (collectively, the “Epit Property”)."
+                }
+            ],
+            "definitions_used": [],
+            "references": [
+                {
+                    "text": "Section 3.9",
+                    "label": "3.9",
+                    "resolves_to": "3.9 Epit Ap p lication Development",
+                    "first_sentence": "You acknowledge and agree that Epit may be independently creating platforms, content and other products or services that may be similar to or competitive with your platform and its content, and nothin",
+                    "found_by": "keyword"
+                }
+            ],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "3.2",
+            "label": "3.2",
+            "article": "3",
+            "heading_path": [
+                "Proprietary Rights",
+                "License Grant"
+            ],
+            "title": "License Grant",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "34F29BEC"
+            ],
+            "word_count": 164,
+            "text": "License Grant. Subject to the terms and conditions in, and only during the term of, this Agreement, Epit grants you the limited, nonexclusive, revocable, non-sublicensable and non-transferable (except as provided in Section 12.7) license to access and use the API solely to develop, test, display, distribute and execute your Application; to access and display in your Application the Content obtained through the Service; and to allow others to access your Application. You will not, and will not permit any person, directly or indirectly, to (i) reverse engineer, disassemble, reconstruct, decompile, translate, modify, copy or, other than as explicitly permitted hereunder (except to the extent the foregoing restriction is expressly prohibited by applicable law notwithstanding this limitation), or (ii) create derivative works of the API or the Service, or any aspect or portion thereof, including without limitation, source code and algorithms. You shall not distribute or otherwise disseminate the API by any means or in any form, except as an integral part of your Application.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Subject to the terms and conditions in, and only during the term of, this Agreement, Epit grants you the limited, nonexclusive, revocable, non-sublicensable and non-transferable (except as provided in Section 12.7) license to access and use the API solely to develop, test, display, distribute and execute your Application; to access and display in your Application the Content obtained through the Service; and to allow others to access your Application."
+                },
+                {
+                    "id": "S2",
+                    "text": "You will not, and will not permit any person, directly or indirectly, to (i) reverse engineer, disassemble, reconstruct, decompile, translate, modify, copy or, other than as explicitly permitted hereunder (except to the extent the foregoing restriction is expressly prohibited by applicable law notwithstanding this limitation), or (ii) create derivative works of the API or the Service, or any aspect or portion thereof, including without limitation, source code and algorithms."
+                },
+                {
+                    "id": "S3",
+                    "text": "You shall not distribute or otherwise disseminate the API by any means or in any form, except as an integral part of your Application."
+                }
+            ],
+            "definitions_used": [],
+            "references": [
+                {
+                    "text": "Section 12.7",
+                    "label": "12.7",
+                    "resolves_to": "12.7",
+                    "first_sentence": "You may not assign or transfer your rights or obligations under this Agreement, except that both you and Epit may assign this Agreement to a third party into which it has merged or which has otherwise",
+                    "found_by": "keyword"
+                }
+            ],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "3.3",
+            "label": "3.3",
+            "article": "3",
+            "heading_path": [
+                "Proprietary Rights",
+                "Government Restrictions"
+            ],
+            "title": "Government Restrictions",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "76BE9274"
+            ],
+            "word_count": 70,
+            "text": "Government Restrictions. The API is “commercial computer software” and any associated documentation is “commercial computer software documentation,” pursuant to DFAR Section 227.7202 and FAR Section 12.212, as applicable. Any use, modification, reproduction, release, performance, display or disclosure of the API or such documentation by the United States Government shall be governed solely by the terms of this Agreement, except to the extent expressly permitted by the terms of this Agreement.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "The API is “commercial computer software” and any associated documentation is “commercial computer software documentation,” pursuant to DFAR Section 227.7202 and FAR Section 12.212, as applicable."
+                },
+                {
+                    "id": "S2",
+                    "text": "Any use, modification, reproduction, release, performance, display or disclosure of the API or such documentation by the United States Government shall be governed solely by the terms of this Agreement, except to the extent expressly permitted by the terms of this Agreement."
+                }
+            ],
+            "definitions_used": [],
+            "references": [
+                {
+                    "text": "Section 227.7202",
+                    "label": "227.7202",
+                    "resolves_to": null,
+                    "note": "no such section in the document",
+                    "found_by": "keyword"
+                },
+                {
+                    "text": "Section 12.212",
+                    "label": "12.212",
+                    "resolves_to": "Article 12 Miscellaneous",
+                    "note": "partly resolved: 12.212 not found, resolved to its parent 12",
+                    "found_by": "keyword"
+                }
+            ],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [
+                    "Section 227.7202"
+                ],
+                "partly_resolved_references": [
+                    "Section 12.212"
+                ],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "3.4",
+            "label": "3.4",
+            "article": "3",
+            "heading_path": [
+                "Proprietary Rights",
+                "Export Controls"
+            ],
+            "title": "Export Controls",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "6626DA78"
+            ],
+            "word_count": 47,
+            "text": "Export Controls. You shall comply with all applicable export and re-export control laws and regulations, including the Export Administration Regulations, the International Traffic in Arms Regulations and country-specific economic sanctions programs implemented by the Office of Foreign Assets Control in connection with your use of the API.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You shall comply with all applicable export and re-export control laws and regulations, including the Export Administration Regulations, the International Traffic in Arms Regulations and country-specific economic sanctions programs implemented by the Office of Foreign Assets Control in connection with your use of the API."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "3.5",
+            "label": "3.5",
+            "article": "3",
+            "heading_path": [
+                "Proprietary Rights",
+                "Brand License"
+            ],
+            "title": "Brand License",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "15B4D8B8"
+            ],
+            "word_count": 110,
+            "text": "Brand License. Subject to the terms and conditions in, and during the term of, this Agreement, Epit grants you a limited, nonexclusive, revocable, non-sublicensable and non-transferable license to display the trade names, trademarks, service marks, logos, copyright notices, domain names and other distinctive brands of Epit (cumulatively, the “Epit Brands”) in accordance with this Agreement and the Trademark Guidelines and solely for attributing the source of the API and the Epit Service, and for the purpose of promoting or advertising that you use the API and in your resulting Application. All use by you of the Epit Brands (including any goodwill associated therewith) shall inure to the benefit of Epit.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Subject to the terms and conditions in, and during the term of, this Agreement, Epit grants you a limited, nonexclusive, revocable, non-sublicensable and non-transferable license to display the trade names, trademarks, service marks, logos, copyright notices, domain names and other distinctive brands of Epit (cumulatively, the “Epit Brands”) in accordance with this Agreement and the Trademark Guidelines and solely for attributing the source of the API and the Epit Service, and for the purpose of promoting or advertising that you use the API and in your resulting Application."
+                },
+                {
+                    "id": "S2",
+                    "text": "All use by you of the Epit Brands (including any goodwill associated therewith) shall inure to the benefit of Epit."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "3.6",
+            "label": "3.6",
+            "article": "3",
+            "heading_path": [
+                "Proprietary Rights",
+                "Brand Protection"
+            ],
+            "title": "Brand Protection",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "2AB39488"
+            ],
+            "word_count": 77,
+            "text": "Brand Protection. At no time during or after the term of this Agreement shall you challenge or assist others to challenge the Epit Brands (except to the extent such restriction is prohibited by law) or the registration thereof by Epit, nor shall you attempt to register any Epit Brands or brand identifiers (including domain names) that are confusingly similar in any way (including but not limited to, sound, appearance and spelling) to any of the Epit Brands.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "At no time during or after the term of this Agreement shall you challenge or assist others to challenge the Epit Brands (except to the extent such restriction is prohibited by law) or the registration thereof by Epit, nor shall you attempt to register any Epit Brands or brand identifiers (including domain names) that are confusingly similar in any way (including but not limited to, sound, appearance and spelling) to any of the Epit Brands."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "3.7",
+            "label": "3.7",
+            "article": "3",
+            "heading_path": [
+                "Proprietary Rights",
+                "Prohibitions"
+            ],
+            "title": "Prohibitions",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "67D8577A",
+                "41208190",
+                "7412642E",
+                "383872BD",
+                "71470A18",
+                "3E74D28D",
+                "7A6ED155",
+                "24652936",
+                "629A6D11"
+            ],
+            "word_count": 180,
+            "text": "Prohibitions. In using the Epit Brands pursuant to Section 3.5, you may not do the following (and for purposes of this Section “use” shall include any use or display of a Epit Brand): use a Epit Brand in any manner that implies a relationship or affiliation with, sponsorship or endorsement by Epit, other than your licensed right to use the API; use a Epit Brand in any manner that can be reasonably interpreted to suggest Content has been authored by or represents the views or opinions of Epit or Epit personnel; use a Epit Brand to disparage Epit, its products or services; use a Epit Brand in a way that tarnishes, dilutes or otherwise impairs the Epit Brands; use a Epit Brand on your site if it contains or promotes illegal actions or activities; use a Epit Brand as the largest or most prominent brand in your Application; use a Epit Brand in a manner that is misleading, defamatory, infringing, libelous, disparaging, obscene or otherwise objectionable to Epit; or remove, obscure, distort or alter any element of a Epit Brand.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "In using the Epit Brands pursuant to Section 3.5, you may not do the following (and for purposes of this Section “use” shall include any use or display of a Epit Brand):"
+                },
+                {
+                    "id": "S2",
+                    "text": "use a Epit Brand in any manner that implies a relationship or affiliation with, sponsorship or endorsement by Epit, other than your licensed right to use the API;",
+                    "item": "3.7.1"
+                },
+                {
+                    "id": "S3",
+                    "text": "use a Epit Brand in any manner that can be reasonably interpreted to suggest Content has been authored by or represents the views or opinions of Epit or Epit personnel;",
+                    "item": "3.7.2"
+                },
+                {
+                    "id": "S4",
+                    "text": "use a Epit Brand to disparage Epit, its products or services;",
+                    "item": "3.7.3"
+                },
+                {
+                    "id": "S5",
+                    "text": "use a Epit Brand in a way that tarnishes, dilutes or otherwise impairs the Epit Brands;",
+                    "item": "3.7.4"
+                },
+                {
+                    "id": "S6",
+                    "text": "use a Epit Brand on your site if it contains or promotes illegal actions or activities;",
+                    "item": "3.7.5"
+                },
+                {
+                    "id": "S7",
+                    "text": "use a Epit Brand as the largest or most prominent brand in your Application;",
+                    "item": "3.7.6"
+                },
+                {
+                    "id": "S8",
+                    "text": "use a Epit Brand in a manner that is misleading, defamatory, infringing, libelous, disparaging, obscene or otherwise objectionable to Epit; or",
+                    "item": "3.7.7"
+                },
+                {
+                    "id": "S9",
+                    "text": "remove, obscure, distort or alter any element of a Epit Brand.",
+                    "item": "3.7.8"
+                }
+            ],
+            "definitions_used": [],
+            "references": [
+                {
+                    "text": "Section 3.5",
+                    "label": "3.5",
+                    "resolves_to": "3.5 Brand License",
+                    "first_sentence": "Subject to the terms and conditions in, and during the term of, this Agreement, Epit grants you a limited, nonexclusive, revocable, non-sublicensable and non-transferable license to display the trade ",
+                    "found_by": "keyword"
+                }
+            ],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "3.8",
+            "label": "3.8",
+            "article": "3",
+            "heading_path": [
+                "Proprietary Rights",
+                "Your Warranty , Ownership and License Grants"
+            ],
+            "title": "Your Warranty , Ownership and License Grants",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "7ED1B0F3"
+            ],
+            "word_count": 251,
+            "text": "Your Warranty , Ownership and License Grants. You represent and warrant that: (i) your Application and the Licensee Brands is your original work or was legally obtained; and (ii) our and our sublicensees’ and affiliates’ use of your Application and the Licensee Brands as permitted by the licenses granted herein will not violate any third party’s rights. Except to the extent your Application and its content contains Epit Property, Epit claims no ownership or control over your Application or the content sent, posted or displayed through your Application, or any of the Licensee Brands. During the term of this Agreement you hereby grant to us a paid-up, royalty-free, nonexclusive, worldwide, irrevocable right and license, under all of your intellectual property rights, to: (i) use, perform and display your Application (to the extent you have provided us the means to do so) and Licensee Brands; (ii) link to and direct users to your Application and (iii) sublicense the foregoing rights to our affiliates or any third parties that are working with us as development partners, hosting facilities and in similar capacities in order to enable them to perform their services for us. Following the termination of this Agreement and upon written request from you, Epit shall make commercially reasonable efforts, as determined in its sole discretion, to remove all references and links to your Application and any Licensee Brands from the Epit website and service. Epit shall have no other obligation to delete copies of, or references or links to, your Application.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You represent and warrant that: (i) your Application and the Licensee Brands is your original work or was legally obtained; and (ii) our and our sublicensees’ and affiliates’ use of your Application and the Licensee Brands as permitted by the licenses granted herein will not violate any third party’s rights."
+                },
+                {
+                    "id": "S2",
+                    "text": "Except to the extent your Application and its content contains Epit Property, Epit claims no ownership or control over your Application or the content sent, posted or displayed through your Application, or any of the Licensee Brands."
+                },
+                {
+                    "id": "S3",
+                    "text": "During the term of this Agreement you hereby grant to us a paid-up, royalty-free, nonexclusive, worldwide, irrevocable right and license, under all of your intellectual property rights, to: (i) use, perform and display your Application (to the extent you have provided us the means to do so) and Licensee Brands;"
+                },
+                {
+                    "id": "S4",
+                    "text": "(ii) link to and direct users to your Application and (iii) sublicense the foregoing rights to our affiliates or any third parties that are working with us as development partners, hosting facilities and in similar capacities in order to enable them to perform their services for us."
+                },
+                {
+                    "id": "S5",
+                    "text": "Following the termination of this Agreement and upon written request from you, Epit shall make commercially reasonable efforts, as determined in its sole discretion, to remove all references and links to your Application and any Licensee Brands from the Epit website and service."
+                },
+                {
+                    "id": "S6",
+                    "text": "Epit shall have no other obligation to delete copies of, or references or links to, your Application."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "3.9",
+            "label": "3.9",
+            "article": "3",
+            "heading_path": [
+                "Proprietary Rights",
+                "Epit Ap p lication Development"
+            ],
+            "title": "Epit Ap p lication Development",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "69FD8419"
+            ],
+            "word_count": 122,
+            "text": "Epit Ap p lication Development. You acknowledge and agree that Epit may be independently creating platforms, content and other products or services that may be similar to or competitive with your platform and its content, and nothing in this Agreement will be construed as restricting or preventing Epit from creating and fully exploiting such platforms, content and other items, without any obligation to you. If you elect to provide us with any Feedback you assign all right, title and interest in and to such Feedback to us, and acknowledge that we will be entitled to use, implement and exploit any such feedback in any manner without restriction, and without any obligation of confidentiality, attribution, accounting or compensation or other duty to account.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You acknowledge and agree that Epit may be independently creating platforms, content and other products or services that may be similar to or competitive with your platform and its content, and nothing in this Agreement will be construed as restricting or preventing Epit from creating and fully exploiting such platforms, content and other items, without any obligation to you."
+                },
+                {
+                    "id": "S2",
+                    "text": "If you elect to provide us with any Feedback you assign all right, title and interest in and to such Feedback to us, and acknowledge that we will be entitled to use, implement and exploit any such feedback in any manner without restriction, and without any obligation of confidentiality, attribution, accounting or compensation or other duty to account."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "4.1",
+            "label": "4.1",
+            "article": "4",
+            "heading_path": [
+                "Privacy and Legal Compliance",
+                "Epit Privacy Policy"
+            ],
+            "title": "Epit Privacy Policy",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "1CEE0598"
+            ],
+            "word_count": 116,
+            "text": "Epit Privacy Policy. EPIT’S collection and use of personal information from its customers, their visitors and is governed by EPIT’S Privacy Policy, with the exception that Epit may reveal personal information about you as noted in this Agreement (e.g., for attribution purposes and handling inquiries from users or potential users). You understand and agree that Epit may access, preserve and disclose your contact information and your platform details if required to do so by law or in a good faith belief that such access, preservation or disclosure is reasonably necessary to comply with legal process or protect the rights, property and/or safety of Epit, its affiliates or partners, the Epit Service users or the general public.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "EPIT’S collection and use of personal information from its customers, their visitors and is governed by EPIT’S Privacy Policy, with the exception that Epit may reveal personal information about you as noted in this Agreement (e.g., for attribution purposes and handling inquiries from users or potential users)."
+                },
+                {
+                    "id": "S2",
+                    "text": "You understand and agree that Epit may access, preserve and disclose your contact information and your platform details if required to do so by law or in a good faith belief that such access, preservation or disclosure is reasonably necessary to comply with legal process or protect the rights, property and/or safety of Epit, its affiliates or partners, the Epit Service users or the general public."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "4.2",
+            "label": "4.2",
+            "article": "4",
+            "heading_path": [
+                "Privacy and Legal Compliance",
+                "Your Privacy Policy"
+            ],
+            "title": "Your Privacy Policy",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "6A7CB202"
+            ],
+            "word_count": 63,
+            "text": "Your Privacy Policy. For information you obtain from users of your Application, you will, at all times, maintain a high standard privacy policy reasonably consistent with Epit’s Privacy Policy. You must clearly post a link to your privacy policy at the point such information is collected. You agree to comply with your privacy policy in the collection, use and storage of such information.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "For information you obtain from users of your Application, you will, at all times, maintain a high standard privacy policy reasonably consistent with Epit’s Privacy Policy."
+                },
+                {
+                    "id": "S2",
+                    "text": "You must clearly post a link to your privacy policy at the point such information is collected."
+                },
+                {
+                    "id": "S3",
+                    "text": "You agree to comply with your privacy policy in the collection, use and storage of such information."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "4.3",
+            "label": "4.3",
+            "article": "4",
+            "heading_path": [
+                "Privacy and Legal Compliance",
+                "User Passwords"
+            ],
+            "title": "User Passwords",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "61A499DF"
+            ],
+            "word_count": 148,
+            "text": "User Passwords. If your Application runs as a “client” on a computer or mobile device owned by a Epit user, you: (i) may not store the user’s password on that device without consent from the user; (ii) may not transmit or store that password to any system other than the Epit service; (iii) must protect the password using the standard protection mechanism for the platform (the password MUST NOT be stored in cleartext); and (iv) must provide a mechanism for the user to log out, which must completely remove the username and password from your application and its persistent storage. If your Application runs as an Internet service on a multi-user server, you must not ask for, view, store or cache the sign-in name or password of Epit user accounts. Authorization to access the user’s account is only permitted via the “web service” authentication scheme in the API.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "If your Application runs as a “client” on a computer or mobile device owned by a Epit user, you: (i) may not store the user’s password on that device without consent from the user;"
+                },
+                {
+                    "id": "S2",
+                    "text": "(ii) may not transmit or store that password to any system other than the Epit service;"
+                },
+                {
+                    "id": "S3",
+                    "text": "(iii) must protect the password using the standard protection mechanism for the platform (the password MUST NOT be stored in cleartext); and (iv) must provide a mechanism for the user to log out, which must completely remove the username and password from your application and its persistent storage."
+                },
+                {
+                    "id": "S4",
+                    "text": "If your Application runs as an Internet service on a multi-user server, you must not ask for, view, store or cache the sign-in name or password of Epit user accounts."
+                },
+                {
+                    "id": "S5",
+                    "text": "Authorization to access the user’s account is only permitted via the “web service” authentication scheme in the API."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "5",
+            "label": "5",
+            "article": "5",
+            "heading_path": [
+                "Publicity",
+                "Publicity"
+            ],
+            "title": "Publicity",
+            "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+            "paragraph_ids": [
+                "2688F429"
+            ],
+            "word_count": 132,
+            "text": "You are free to promote your platform, including advertising in traditional and online media and communicating with your users about your offering, so long as you do so truthfully and without implying that your platform is created or endorsed in any manner by Epit (or otherwise embellishing your relationship with Epit). For example, you may factually state that your platform is “used with the Service” (during the term of this Agreement), provided that your use of any Epit Brands is in compliance with our guidelines. In addition, you must submit to us a copy or image of any media release or advertising you create including any Epit Brands, and we request that you provided us a copy of any other media release concerning your Application; these should be submitted via our website.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You are free to promote your platform, including advertising in traditional and online media and communicating with your users about your offering, so long as you do so truthfully and without implying that your platform is created or endorsed in any manner by Epit (or otherwise embellishing your relationship with Epit)."
+                },
+                {
+                    "id": "S2",
+                    "text": "For example, you may factually state that your platform is “used with the Service” (during the term of this Agreement), provided that your use of any Epit Brands is in compliance with our guidelines."
+                },
+                {
+                    "id": "S3",
+                    "text": "In addition, you must submit to us a copy or image of any media release or advertising you create including any Epit Brands, and we request that you provided us a copy of any other media release concerning your Application; these should be submitted via our website."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "6",
+            "label": "6",
+            "article": "6",
+            "heading_path": [
+                "Indemnity",
+                "Indemnity"
+            ],
+            "title": "Indemnity",
+            "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+            "paragraph_ids": [
+                "3CBBF5FE"
+            ],
+            "word_count": 131,
+            "text": "You agree to indemnify and hold Epit, its subsidiaries, affiliates, directors, officers, agents, employees, advertisers and partners harmless from and against any and all claims, liabilities, damages (actual and consequential), losses and expenses (including legal and other professional fees) arising from or in any way related to any third party claims relating to your use of the API, your Application, any violation of this Agreement or any other actions connected with your use of or interaction with, or the Application’s use of or interaction with, the Epit Service. In the event of such claim, we will provide notice of the claim, suit or action to the contact information we have for you, provided that any failure to deliver such notice to you shall not eliminate or reduce your indemnification obligation hereunder.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You agree to indemnify and hold Epit, its subsidiaries, affiliates, directors, officers, agents, employees, advertisers and partners harmless from and against any and all claims, liabilities, damages (actual and consequential), losses and expenses (including legal and other professional fees) arising from or in any way related to any third party claims relating to your use of the API, your Application, any violation of this Agreement or any other actions connected with your use of or interaction with, or the Application’s use of or interaction with, the Epit Service."
+                },
+                {
+                    "id": "S2",
+                    "text": "In the event of such claim, we will provide notice of the claim, suit or action to the contact information we have for you, provided that any failure to deliver such notice to you shall not eliminate or reduce your indemnification obligation hereunder."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "7(a)",
+            "label": "7(a)",
+            "article": "7",
+            "heading_path": [
+                "Disclaimer of Warranties"
+            ],
+            "title": null,
+            "started_by_rule": "T1 word_numbering (per-Article list)",
+            "paragraph_ids": [
+                "1A210AF5"
+            ],
+            "word_count": 67,
+            "text": "YOUR USE OF THE API AND THE SERVICE IS AT YOUR SOLE RISK. THE API AND THE SERVICE ARE EACH PROVIDED ON AN “AS IS” AND “AS AVAILABLE” BASIS. TO THE MAXIMUM EXTENT PERMITTED BY LAW, Epit EXPRESSLY DISCLAIMS ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "YOUR USE OF THE API AND THE SERVICE IS AT YOUR SOLE RISK."
+                },
+                {
+                    "id": "S2",
+                    "text": "THE API AND THE SERVICE ARE EACH PROVIDED ON AN “AS IS” AND “AS AVAILABLE” BASIS."
+                },
+                {
+                    "id": "S3",
+                    "text": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, Epit EXPRESSLY DISCLAIMS ALL WARRANTIES AND CONDITIONS OF ANY KIND, WHETHER EXPRESS OR IMPLIED, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES AND CONDITIONS OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "7(b)",
+            "label": "7(b)",
+            "article": "7",
+            "heading_path": [
+                "Disclaimer of Warranties"
+            ],
+            "title": null,
+            "started_by_rule": "T1 word_numbering (per-Article list)",
+            "paragraph_ids": [
+                "30F932A8"
+            ],
+            "word_count": 58,
+            "text": "Epit DOES NOT WARRANT THAT (i) THE API OR THE SERVICE WILL MEET ALL OF YOUR REQUIREMENTS; (ii) THE OPERATION OF THE API OR THE SERVICE WILL BE UNINTERRUPTED, TIMELY, SECURE OR ERROR-FREE, OR THAT KNOWN OR DISCOVERED ERRORS WILL BE CORRECTED; OR (iii) WILL PROVIDE RESULTS THAT ARE ACCURATE OR RELIABLE OR (iv) WILL MEET YOUR EXPECTATIONS.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit DOES NOT WARRANT THAT (i) THE API OR THE SERVICE WILL MEET ALL OF YOUR REQUIREMENTS;"
+                },
+                {
+                    "id": "S2",
+                    "text": "(ii) THE OPERATION OF THE API OR THE SERVICE WILL BE UNINTERRUPTED, TIMELY, SECURE OR ERROR-FREE, OR THAT KNOWN OR DISCOVERED ERRORS WILL BE CORRECTED;"
+                },
+                {
+                    "id": "S3",
+                    "text": "OR (iii) WILL PROVIDE RESULTS THAT ARE ACCURATE OR RELIABLE OR (iv) WILL MEET YOUR EXPECTATIONS."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "7(c)",
+            "label": "7(c)",
+            "article": "7",
+            "heading_path": [
+                "Disclaimer of Warranties"
+            ],
+            "title": null,
+            "started_by_rule": "T1 word_numbering (per-Article list)",
+            "paragraph_ids": [
+                "58101CB6"
+            ],
+            "word_count": 69,
+            "text": "Epit IS NOT RESPONSIBLE FOR ANY CONTENT OR OTHER MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE API OR THE SERVICE, ALL OF WHICH IS OBTAINED AT YOUR OWN DISCRETION AND RISK, AND YOU ACKNOWLEDGE AND AGREE THAT YOU WILL BE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER OR OTHER DEVICE OR LOSS OF DATA THAT RESULTS FROM THE DOWNLOAD AND/OR USE OF ANY SUCH MATERIAL.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit IS NOT RESPONSIBLE FOR ANY CONTENT OR OTHER MATERIAL DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE API OR THE SERVICE, ALL OF WHICH IS OBTAINED AT YOUR OWN DISCRETION AND RISK, AND YOU ACKNOWLEDGE AND AGREE THAT YOU WILL BE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER OR OTHER DEVICE OR LOSS OF DATA THAT RESULTS FROM THE DOWNLOAD AND/OR USE OF ANY SUCH MATERIAL."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "7(d)",
+            "label": "7(d)",
+            "article": "7",
+            "heading_path": [
+                "Disclaimer of Warranties"
+            ],
+            "title": null,
+            "started_by_rule": "T1 word_numbering (per-Article list)",
+            "paragraph_ids": [
+                "5B715F02"
+            ],
+            "word_count": 37,
+            "text": "NO ADVICE OR INFORMATION, WHETHER ORAL OR WRITTEN, OBTAINED BY YOU FROM EPIT’S EMPLOYEES OR AGENTS, OR THROUGH OR FROM THE USE OF THE API OR SERVICE, SHALL CREATE ANY WARRANTY NOT EXPRESSLY STATED IN THIS AGREEMENT.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "NO ADVICE OR INFORMATION, WHETHER ORAL OR WRITTEN, OBTAINED BY YOU FROM EPIT’S EMPLOYEES OR AGENTS, OR THROUGH OR FROM THE USE OF THE API OR SERVICE, SHALL CREATE ANY WARRANTY NOT EXPRESSLY STATED IN THIS AGREEMENT."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "8",
+            "label": "8",
+            "article": "8",
+            "heading_path": [
+                "Limitation of Liability",
+                "Limitation of Liability"
+            ],
+            "title": "Limitation of Liability",
+            "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+            "paragraph_ids": [
+                "18E205C2"
+            ],
+            "word_count": 193,
+            "text": "YOU EXPRESSLY UNDERSTAND AND AGREE THAT Epit, ITS SUBSIDIARIES, AFFILIATES AND LICENSORS, AND OUR AND THEIR RESPECTIVE DIRECTORS, OFFICERS, EMPLOYEES AND AGENTS, SHALL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, COVER OR OTHER INTANGIBLE LOSSES (EVEN IF Epit HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES) RESULTING FROM: (i) THE USE OF OR THE INABILITY TO USE THE API; (ii) UNAUTHORIZED ACCESS TO, OR THE LOSS, CORRUPTION OR ALTERATION OF, YOUR APPLICATION, TRANSMISSIONS, CONTENT OR DATA; (iii) STATEMENTS OR CONDUCT OF ANY THIRD PARTY USING THE APPLICATION OR THE SERVICE; (iv) EPIT’S ACTIONS OR OMISSIONS IN RELIANCE UPON YOUR ACCOUNT INFORMATION AND ANY CHANGES THERETO OR NOTICES RECEIVED THEREFROM; (v) YOUR FAILURE TO PROTECT THE CONFIDENTIALITY OF ANY PASSWORDS OR ACCESS RIGHTS TO YOUR ACCOUNT INFORMATION OR THE ACCOUNT INFORMATION OF ANY USER OF YOUR APPLICATION; (vi) THE ACTS OR OMISSIONS OF ANY THIRD PARTY USING THE APPLICATION OR THE SERVICE; (vii) THE TERMINATION OF AVAILABILITY OF THE API OR THIS AGREEMENT; OR (viii) ANY OTHER MATTER RELATING TO THE API.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "YOU EXPRESSLY UNDERSTAND AND AGREE THAT Epit, ITS SUBSIDIARIES, AFFILIATES AND LICENSORS, AND OUR AND THEIR RESPECTIVE DIRECTORS, OFFICERS, EMPLOYEES AND AGENTS, SHALL NOT BE LIABLE TO YOU FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES, INCLUDING BUT NOT LIMITED TO, DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, COVER OR OTHER INTANGIBLE LOSSES (EVEN IF Epit HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES) RESULTING FROM: (i) THE USE OF OR THE INABILITY TO USE THE API;"
+                },
+                {
+                    "id": "S2",
+                    "text": "(ii) UNAUTHORIZED ACCESS TO, OR THE LOSS, CORRUPTION OR ALTERATION OF, YOUR APPLICATION, TRANSMISSIONS, CONTENT OR DATA;"
+                },
+                {
+                    "id": "S3",
+                    "text": "(iii) STATEMENTS OR CONDUCT OF ANY THIRD PARTY USING THE APPLICATION OR THE SERVICE;"
+                },
+                {
+                    "id": "S4",
+                    "text": "(iv) EPIT’S ACTIONS OR OMISSIONS IN RELIANCE UPON YOUR ACCOUNT INFORMATION AND ANY CHANGES THERETO OR NOTICES RECEIVED THEREFROM;"
+                },
+                {
+                    "id": "S5",
+                    "text": "(v) YOUR FAILURE TO PROTECT THE CONFIDENTIALITY OF ANY PASSWORDS OR ACCESS RIGHTS TO YOUR ACCOUNT INFORMATION OR THE ACCOUNT INFORMATION OF ANY USER OF YOUR APPLICATION;"
+                },
+                {
+                    "id": "S6",
+                    "text": "(vi) THE ACTS OR OMISSIONS OF ANY THIRD PARTY USING THE APPLICATION OR THE SERVICE;"
+                },
+                {
+                    "id": "S7",
+                    "text": "(vii) THE TERMINATION OF AVAILABILITY OF THE API OR THIS AGREEMENT;"
+                },
+                {
+                    "id": "S8",
+                    "text": "OR (viii) ANY OTHER MATTER RELATING TO THE API."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "9",
+            "label": "9",
+            "article": "9",
+            "heading_path": [
+                "Confidential Information",
+                "Confidential Information"
+            ],
+            "title": "Confidential Information",
+            "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+            "paragraph_ids": [
+                "6554B47C"
+            ],
+            "word_count": 243,
+            "text": "The term “Epit Confidential Information” means any information of or relating to Epit that becomes known to you through disclosure, observation or otherwise, and that either is designated as confidential by Epit or that is not generally known or readily ascertainable to the public, including, without limitation, nonpublic information regarding EPIT’S API and EPIT’S products, services, programs, features, data, techniques, technology, code, ideas, inventions, research, testing, methods, procedures, know-how, trade secrets, business and financial information and other activities. All Epit Confidential Information remains the property of Epit, and no license or other right in any Epit Confidential Information is granted hereby. You will not disclose any Epit Confidential Information to any third party, and will take all reasonable precautions to prevent its unauthorized dissemination, both during and after the term of this Agreement. If you are an organization, you will limit your internal distribution of Epit Confidential Information to your personnel and agents who have a need to know, and will take steps to ensure that dissemination is so limited. You will not use any Epit Confidential Information for the benefit of anyone other tha Epit. Upon EPIT’S written request, you will destroy or return to Epit all Epit Confidential Information in your custody or control. In addition to the terms of this provision, you and Epit will continue to be subject to any nondisclosure agreement that you and Epit have entered into separately. This provision will survive any termination of this Agreement.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "The term “Epit Confidential Information” means any information of or relating to Epit that becomes known to you through disclosure, observation or otherwise, and that either is designated as confidential by Epit or that is not generally known or readily ascertainable to the public, including, without limitation, nonpublic information regarding EPIT’S API and EPIT’S products, services, programs, features, data, techniques, technology, code, ideas, inventions, research, testing, methods, procedures, know-how, trade secrets, business and financial information and other activities."
+                },
+                {
+                    "id": "S2",
+                    "text": "All Epit Confidential Information remains the property of Epit, and no license or other right in any Epit Confidential Information is granted hereby."
+                },
+                {
+                    "id": "S3",
+                    "text": "You will not disclose any Epit Confidential Information to any third party, and will take all reasonable precautions to prevent its unauthorized dissemination, both during and after the term of this Agreement."
+                },
+                {
+                    "id": "S4",
+                    "text": "If you are an organization, you will limit your internal distribution of Epit Confidential Information to your personnel and agents who have a need to know, and will take steps to ensure that dissemination is so limited."
+                },
+                {
+                    "id": "S5",
+                    "text": "You will not use any Epit Confidential Information for the benefit of anyone other tha Epit."
+                },
+                {
+                    "id": "S6",
+                    "text": "Upon EPIT’S written request, you will destroy or return to Epit all Epit Confidential Information in your custody or control."
+                },
+                {
+                    "id": "S7",
+                    "text": "In addition to the terms of this provision, you and Epit will continue to be subject to any nondisclosure agreement that you and Epit have entered into separately."
+                },
+                {
+                    "id": "S8",
+                    "text": "This provision will survive any termination of this Agreement."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "10.1",
+            "label": "10.1",
+            "article": "10",
+            "heading_path": [
+                "Term and Termination",
+                "Term"
+            ],
+            "title": "Term",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "35EFBE14"
+            ],
+            "word_count": 39,
+            "text": "Term. You agree that this Agreement shall be deemed to be in effect upon the date on which you connect to the API, link your key, or successfully login to active your platform, for a period of 1 year.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You agree that this Agreement shall be deemed to be in effect upon the date on which you connect to the API, link your key, or successfully login to active your platform, for a period of 1 year."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "10.2",
+            "label": "10.2",
+            "article": "10",
+            "heading_path": [
+                "Term and Termination",
+                "Epit Termination"
+            ],
+            "title": "Epit Termination",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "60E1CAA4"
+            ],
+            "word_count": 72,
+            "text": "Epit Termination. Epit may change, suspend or discontinue the availability of the API, or the functioning of the API with the Service, at any time and without advance notice. Furthermore, Epit may limit, suspend or terminate your use of the API (and your rights under this Agreement) at any time. In addition, this Agreement shall terminate automatically and without notice immediately upon any breach of the terms of this Agreement by you.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit may change, suspend or discontinue the availability of the API, or the functioning of the API with the Service, at any time and without advance notice."
+                },
+                {
+                    "id": "S2",
+                    "text": "Furthermore, Epit may limit, suspend or terminate your use of the API (and your rights under this Agreement) at any time."
+                },
+                {
+                    "id": "S3",
+                    "text": "In addition, this Agreement shall terminate automatically and without notice immediately upon any breach of the terms of this Agreement by you."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "10.3",
+            "label": "10.3",
+            "article": "10",
+            "heading_path": [
+                "Term and Termination",
+                "Your Termination"
+            ],
+            "title": "Your Termination",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "7F588D06"
+            ],
+            "word_count": 29,
+            "text": "Your Termination. You may terminate this Agreement (subject to Section 10.6) for any reason or no reason at all, at your convenience, by ceasing your use of the API.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You may terminate this Agreement (subject to Section 10.6) for any reason or no reason at all, at your convenience, by ceasing your use of the API."
+                }
+            ],
+            "definitions_used": [],
+            "references": [
+                {
+                    "text": "Section 10.6",
+                    "label": "10.6",
+                    "resolves_to": "10.6 Survival",
+                    "first_sentence": "Notwithstanding any termination of this Agreement, Sections 3.1, 3.6, 3.9, 4.1, 5 and 6, 7, 8, 9, 10.5, 10.6,",
+                    "found_by": "keyword"
+                }
+            ],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "10.4",
+            "label": "10.4",
+            "article": "10",
+            "heading_path": [
+                "Term and Termination",
+                "Refusal of Certain Ap p lications"
+            ],
+            "title": "Refusal of Certain Ap p lications",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "0C622194"
+            ],
+            "word_count": 55,
+            "text": "Refusal of Certain Ap p lications. Epit shall have the right, in its sole discretion, to refuse to permit your use of the API with a particular Platform. Unless Epit states otherwise, such rejection will not terminate this Agreement with respect to any other Application. Epit shall have no liability to you for such refusal.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit shall have the right, in its sole discretion, to refuse to permit your use of the API with a particular Platform."
+                },
+                {
+                    "id": "S2",
+                    "text": "Unless Epit states otherwise, such rejection will not terminate this Agreement with respect to any other Application."
+                },
+                {
+                    "id": "S3",
+                    "text": "Epit shall have no liability to you for such refusal."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "10.5",
+            "label": "10.5",
+            "article": "10",
+            "heading_path": [
+                "Term and Termination",
+                "Effect of Termination"
+            ],
+            "title": "Effect of Termination",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "71231B92"
+            ],
+            "word_count": 51,
+            "text": "Effect of Termination. Upon the termination of this Agreement for any reason the rights granted to you herein, including all licenses to the API and Epit brands shall terminate. Neither party shall be liable to the other party for damages of any sort resulting solely from the termination of this Agreement.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Upon the termination of this Agreement for any reason the rights granted to you herein, including all licenses to the API and Epit brands shall terminate."
+                },
+                {
+                    "id": "S2",
+                    "text": "Neither party shall be liable to the other party for damages of any sort resulting solely from the termination of this Agreement."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "10.6",
+            "label": "10.6",
+            "article": "10",
+            "heading_path": [
+                "Term and Termination",
+                "Survival"
+            ],
+            "title": "Survival",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "073E4C78"
+            ],
+            "word_count": 20,
+            "text": "Survival. Notwithstanding any termination of this Agreement, Sections 3.1, 3.6, 3.9, 4.1, 5 and 6, 7, 8, 9, 10.5, 10.6,",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Notwithstanding any termination of this Agreement, Sections 3.1, 3.6, 3.9, 4.1, 5 and 6, 7, 8, 9, 10.5, 10.6,"
+                }
+            ],
+            "definitions_used": [],
+            "references": [
+                {
+                    "text": "Sections 3.1",
+                    "label": "3.1",
+                    "resolves_to": "3.1 Epit Property",
+                    "first_sentence": "As between you and Epit, Epit retains all right, title and interest, including without limitation all intellectual property rights, in and to, (i) the API and any and all elements and components there",
+                    "found_by": "keyword"
+                },
+                {
+                    "text": "Sections 3.6",
+                    "label": "3.6",
+                    "resolves_to": "3.6 Brand Protection",
+                    "first_sentence": "At no time during or after the term of this Agreement shall you challenge or assist others to challenge the Epit Brands (except to the extent such restriction is prohibited by law) or the registration",
+                    "found_by": "keyword"
+                },
+                {
+                    "text": "Sections 3.9",
+                    "label": "3.9",
+                    "resolves_to": "3.9 Epit Ap p lication Development",
+                    "first_sentence": "You acknowledge and agree that Epit may be independently creating platforms, content and other products or services that may be similar to or competitive with your platform and its content, and nothin",
+                    "found_by": "keyword"
+                },
+                {
+                    "text": "Sections 4.1",
+                    "label": "4.1",
+                    "resolves_to": "4.1 Epit Privacy Policy",
+                    "first_sentence": "EPIT’S collection and use of personal information from its customers, their visitors and is governed by EPIT’S Privacy Policy, with the exception that Epit may reveal personal information about you as",
+                    "found_by": "keyword"
+                },
+                {
+                    "text": "Sections 5",
+                    "label": "5",
+                    "resolves_to": "5 Publicity",
+                    "first_sentence": "You are free to promote your platform, including advertising in traditional and online media and communicating with your users about your offering, so long as you do so truthfully and without implying",
+                    "found_by": "keyword"
+                },
+                {
+                    "text": "Sections 6",
+                    "label": "6",
+                    "resolves_to": "6 Indemnity",
+                    "first_sentence": "You agree to indemnify and hold Epit, its subsidiaries, affiliates, directors, officers, agents, employees, advertisers and partners harmless from and against any and all claims, liabilities, damages ",
+                    "found_by": "keyword"
+                },
+                {
+                    "text": "Sections 7",
+                    "label": "7",
+                    "resolves_to": "7 Disclaimer of Warranties",
+                    "first_sentence": "YOU EXPRESSLY UNDERSTAND AND AGREE THAT:",
+                    "found_by": "keyword"
+                },
+                {
+                    "text": "Sections 8",
+                    "label": "8",
+                    "resolves_to": "8 Limitation of Liability",
+                    "first_sentence": "YOU EXPRESSLY UNDERSTAND AND AGREE THAT Epit, ITS SUBSIDIARIES, AFFILIATES AND LICENSORS, AND OUR AND THEIR RESPECTIVE DIRECTORS, OFFICERS, EMPLOYEES AND AGENTS, SHALL NOT BE LIABLE TO YOU FOR ANY DIR",
+                    "found_by": "keyword"
+                },
+                {
+                    "text": "Sections 9",
+                    "label": "9",
+                    "resolves_to": "9 Confidential Information",
+                    "first_sentence": "The term “Epit Confidential Information” means any information of or relating to Epit that becomes known to you through disclosure, observation or otherwise, and that either is designated as confident",
+                    "found_by": "keyword"
+                },
+                {
+                    "text": "Sections 10.5",
+                    "label": "10.5",
+                    "resolves_to": "10.5 Effect of Termination",
+                    "first_sentence": "Upon the termination of this Agreement for any reason the rights granted to you herein, including all licenses to the API and Epit brands shall terminate.",
+                    "found_by": "keyword"
+                },
+                {
+                    "text": "Sections 10.6",
+                    "label": "10.6",
+                    "resolves_to": "this clause",
+                    "found_by": "keyword"
+                }
+            ],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "10.7",
+            "label": "10.7",
+            "article": "10",
+            "heading_path": [
+                "Term and Termination"
+            ],
+            "title": null,
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "7C083A48"
+            ],
+            "word_count": 9,
+            "text": "and 11 shall continue to apply and survive termination.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "and 11 shall continue to apply and survive termination."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "10.7~2",
+            "label": "10.7",
+            "article": "10",
+            "heading_path": [
+                "Term and Termination",
+                "Remedies"
+            ],
+            "title": "Remedies",
+            "started_by_rule": "T2 typed_numbering",
+            "paragraph_ids": [
+                "369520A6"
+            ],
+            "word_count": 73,
+            "text": "10.7 Remedies. You acknowledge that your breach of this Agreement may cause irreparable harm to Epit, the extent of which would be difficult to ascertain. Accordingly, you agree that, in addition to any other remedies to which Epit may be legally entitled, Epit shall have the right to seek immediate injunctive relief in the event of a breach of this Agreement by you or any of your officers, employees, consultants or other agents.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You acknowledge that your breach of this Agreement may cause irreparable harm to Epit, the extent of which would be difficult to ascertain."
+                },
+                {
+                    "id": "S2",
+                    "text": "Accordingly, you agree that, in addition to any other remedies to which Epit may be legally entitled, Epit shall have the right to seek immediate injunctive relief in the event of a breach of this Agreement by you or any of your officers, employees, consultants or other agents."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "12.1",
+            "label": "12.1",
+            "article": "12",
+            "heading_path": [
+                "Miscellaneous"
+            ],
+            "title": null,
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "6FC81570"
+            ],
+            "word_count": 81,
+            "text": "This Agreement constitutes the entire agreement between you and Epit and governs your use of the API, except and then only to the extent that you have entered into a Separate Agreement. If, through accessing or using the API or the Service, you utilize or obtain any product or service from a third party, you may additionally be subject to such third party’s terms and conditions applicable thereto, and this Agreement shall not affect your legal relationship with such third party.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "This Agreement constitutes the entire agreement between you and Epit and governs your use of the API, except and then only to the extent that you have entered into a Separate Agreement."
+                },
+                {
+                    "id": "S2",
+                    "text": "If, through accessing or using the API or the Service, you utilize or obtain any product or service from a third party, you may additionally be subject to such third party’s terms and conditions applicable thereto, and this Agreement shall not affect your legal relationship with such third party."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "12.2",
+            "label": "12.2",
+            "article": "12",
+            "heading_path": [
+                "Miscellaneous"
+            ],
+            "title": null,
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "042265FF"
+            ],
+            "word_count": 64,
+            "text": "You acknowledge and agree that each affiliate of Epit shall be a third-party beneficiary to this Agreement and that such other parties shall be entitled to directly enforce, and rely upon, any provision of this Agreement which confers a benefit on (or provides rights in favor of) them. Other than this, no other person or company shall be a third-party beneficiary to this Agreement.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You acknowledge and agree that each affiliate of Epit shall be a third-party beneficiary to this Agreement and that such other parties shall be entitled to directly enforce, and rely upon, any provision of this Agreement which confers a benefit on (or provides rights in favor of) them."
+                },
+                {
+                    "id": "S2",
+                    "text": "Other than this, no other person or company shall be a third-party beneficiary to this Agreement."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "12.3",
+            "label": "12.3",
+            "article": "12",
+            "heading_path": [
+                "Miscellaneous"
+            ],
+            "title": null,
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "37E1EA07"
+            ],
+            "word_count": 79,
+            "text": "This Agreement and the relationship between you and Epit shall be governed by the laws of the State of North Carolina without regard to its conflict of law provisions. You and Epit agree to submit to the personal and exclusive jurisdiction of the courts located within the county of Wake, North Carolina. Notwithstanding this, you agree that Epit shall still be allowed to apply for injunctive remedies (or an equivalent type of urgent legal relief) in any applicable jurisdiction.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "This Agreement and the relationship between you and Epit shall be governed by the laws of the State of North Carolina without regard to its conflict of law provisions."
+                },
+                {
+                    "id": "S2",
+                    "text": "You and Epit agree to submit to the personal and exclusive jurisdiction of the courts located within the county of Wake, North Carolina."
+                },
+                {
+                    "id": "S3",
+                    "text": "Notwithstanding this, you agree that Epit shall still be allowed to apply for injunctive remedies (or an equivalent type of urgent legal relief) in any applicable jurisdiction."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "12.4",
+            "label": "12.4",
+            "article": "12",
+            "heading_path": [
+                "Miscellaneous"
+            ],
+            "title": null,
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "3D35A2E1"
+            ],
+            "word_count": 84,
+            "text": "The failure or delay by Epit to exercise or enforce any right or provision of this Agreement or rights under applicable law shall not constitute a waiver of any such provisions or rights. If any provision of this Agreement is found by a court of competent jurisdiction to be invalid, the parties nevertheless agree that the court should endeavor to give effect to the parties’ intentions as reflected in the provision, and the other provisions of the Agreement remain in full force and effect.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "The failure or delay by Epit to exercise or enforce any right or provision of this Agreement or rights under applicable law shall not constitute a waiver of any such provisions or rights."
+                },
+                {
+                    "id": "S2",
+                    "text": "If any provision of this Agreement is found by a court of competent jurisdiction to be invalid, the parties nevertheless agree that the court should endeavor to give effect to the parties’ intentions as reflected in the provision, and the other provisions of the Agreement remain in full force and effect."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "12.5",
+            "label": "12.5",
+            "article": "12",
+            "heading_path": [
+                "Miscellaneous"
+            ],
+            "title": null,
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "6BC54D5D"
+            ],
+            "word_count": 63,
+            "text": "You agree that regardless of any statute or law to the contrary, any claim or cause of action you may have arising out of or related to use of the Service or otherwise under this Agreement must be filed within one (1) year after such claim or cause of action arose or you hereby agree to be forever barred from bringing such claim.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You agree that regardless of any statute or law to the contrary, any claim or cause of action you may have arising out of or related to use of the Service or otherwise under this Agreement must be filed within one (1) year after such claim or cause of action arose or you hereby agree to be forever barred from bringing such claim."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "12.6",
+            "label": "12.6",
+            "article": "12",
+            "heading_path": [
+                "Miscellaneous"
+            ],
+            "title": null,
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "2D1E5055"
+            ],
+            "word_count": 17,
+            "text": "The section headings in this Agreement are for convenience only and have no legal or contractual effect.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "The section headings in this Agreement are for convenience only and have no legal or contractual effect."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "12.7",
+            "label": "12.7",
+            "article": "12",
+            "heading_path": [
+                "Miscellaneous"
+            ],
+            "title": null,
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "3BD72690",
+                "3DD28DA3"
+            ],
+            "word_count": 81,
+            "text": "You may not assign or transfer your rights or obligations under this Agreement, except that both you and Epit may assign this Agreement to a third party into which it has merged or which has otherwise succeeded to all or substantially all of its business and assets to which this Agreement pertains, by purchase of stock, assets, merger, reorganization or otherwise, and which has assumed in writing or by operation of law its obligations under this Agreement. Signature Page to follow",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You may not assign or transfer your rights or obligations under this Agreement, except that both you and Epit may assign this Agreement to a third party into which it has merged or which has otherwise succeeded to all or substantially all of its business and assets to which this Agreement pertains, by purchase of stock, assets, merger, reorganization or otherwise, and which has assumed in writing or by operation of law its obligations under this Agreement."
+                },
+                {
+                    "id": "S2",
+                    "text": "Signature Page to follow"
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        }
+    ],
+    "attachment_clauses": []
+}

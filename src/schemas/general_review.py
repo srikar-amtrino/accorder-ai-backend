@@ -1,8 +1,8 @@
-import json
 from typing import Any, List, Literal, Optional
 
 from pydantic import BaseModel, Field, field_validator
 
+from src.schemas.json_utils import loads_with_quote_repair
 
 def _escape_inner_quotes(malformed: str) -> str:
     """Escape unescaped double quotes inside JSON string values.
@@ -24,11 +24,11 @@ def _escape_inner_quotes(malformed: str) -> str:
                 in_string = True
             out.append(char)
         elif char == "\\":
-            out.append(malformed[i:i + 2])
+            out.append(malformed[i : i + 2])
             i += 2
             continue
         elif char == '"':
-            tail = malformed[i + 1:].lstrip()
+            tail = malformed[i + 1 :].lstrip()
             if not tail or tail[0] in ",:]}":
                 in_string = False
                 out.append(char)
@@ -38,6 +38,26 @@ def _escape_inner_quotes(malformed: str) -> str:
             out.append(char)
         i += 1
     return "".join(out)
+
+
+def parse_json_string(value: Any) -> Any:
+    """A JSON array or object the model sent as a string, parsed; any other value unchanged.
+
+    Bedrock tool-use intermittently serializes long arrays as a JSON string
+    instead of a real array. Document quotes copied into the embedded JSON
+    arrive unescaped and break parsing; they are repaired before giving up. If
+    the repaired text still fails, the error propagates into the retry path.
+    """
+
+    if not isinstance(value, str):
+        return value
+    stripped = value.strip()
+    if stripped.startswith("```"):
+        stripped = stripped.strip("`").removeprefix("json").strip()
+    try:
+        return json.loads(stripped)
+    except json.JSONDecodeError:
+        return json.loads(_escape_inner_quotes(stripped))
 
 
 class TextInformation(BaseModel):
@@ -115,10 +135,5 @@ class GeneralReviewResponse(BaseModel):
         stripped = value.strip()
         if stripped.startswith("```"):
             stripped = stripped.strip("`").removeprefix("json").strip()
-        try:
-            return json.loads(stripped)
-        except json.JSONDecodeError:
-            # Document quotes copied into the embedded JSON arrive unescaped
-            # and break parsing; repair them before giving up. If the repaired
-            # text still fails, the error propagates into the retry path.
-            return json.loads(_escape_inner_quotes(stripped))
+        return loads_with_quote_repair(stripped)
+        return parse_json_string(value)

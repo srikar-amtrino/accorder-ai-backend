@@ -75,6 +75,9 @@ class Settings(BaseSettings):
         default=60.0,
         description="Request timeout in seconds when calling the Clause Extraction API.",
     )
+    # Playbook review settings
+    playbook_review_max_concurrent_calls: int = Field(default=16, ge=1, le=64, description="Playbook review model calls in flight at once. Keep within the Bedrock quota for the model.")
+    playbook_review_samples: int = Field(default=3, ge=1, le=7, description="Independent assessments taken of each playbook rule; the majority decides and the share that agree is the confidence.")
 
     class Config:
         env_file = ".env"
