@@ -9,12 +9,15 @@ from fastapi.middleware.cors import CORSMiddleware
 
 # from src.api.endpoints.admin.router import router as admin_router
 from src.api.endpoints.agents.main import router as agents_router
+from src.api.endpoints.clause_extractor.router import router as clause_extraction_router
+from src.api.endpoints.document_review.router import router as document_review_router
 
 # from src.api.endpoints.clause_extraction.router import (
 #     router as clause_extraction_router,
 # )
 # from src.api.endpoints.describe_draft.router import router as describe_draft_router
 from src.api.endpoints.ingestion.router import router as ingestion_router
+from src.api.endpoints.vector_db.router import router as vector_db_router
 from src.api.endpoints.review_portal.router import install_review_portal
 from src.config.logging import setup_logging
 from src.config.settings import get_settings
@@ -64,6 +67,9 @@ async def add_process_time_header(request: Request, call_next: typing.Callable) 
 app.include_router(ingestion_router, prefix="/ingestion")
 # app.include_router(admin_router, prefix="/admin")
 app.include_router(agents_router, prefix="/Accorder/agents")
+app.include_router(clause_extraction_router, prefix="/extract")
+app.include_router(document_review_router)
+app.include_router(vector_db_router, prefix="/vector-db")
 
 # Development only: save every agent response and serve the legal team's review page at /review.
 if settings.env == "development":

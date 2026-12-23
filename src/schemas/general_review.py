@@ -1,8 +1,8 @@
-import json
 from typing import Any, List, Literal, Optional
 
 from pydantic import BaseModel, Field, field_validator
 
+from src.schemas.json_utils import loads_with_quote_repair
 
 def _escape_inner_quotes(malformed: str) -> str:
     """Escape unescaped double quotes inside JSON string values.
@@ -130,4 +130,10 @@ class GeneralReviewResponse(BaseModel):
         instead of a real array; parse it back so validation succeeds.
         """
 
+        if not isinstance(value, str):
+            return value
+        stripped = value.strip()
+        if stripped.startswith("```"):
+            stripped = stripped.strip("`").removeprefix("json").strip()
+        return loads_with_quote_repair(stripped)
         return parse_json_string(value)
