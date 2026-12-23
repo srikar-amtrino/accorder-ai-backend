@@ -1,0 +1,679 @@
+{
+  "rulesinformation": [
+    {
+      "title": "Binding SOW and change control",
+      "instruction": "Signed SOWs only; MSA prevails unless specific clause varied; DPA controls personal data conflicts; signed changes only, no unauthorized charges.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-01",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Changes may be approved electronically by authorized representatives identifying scope, fees and affected clauses.",
+          "fallback_id": "IT-MSA-01-FB-1",
+          "description": "Allow electronic approval by authorized signatories.",
+          "order": 1
+        },
+        {
+          "instruction": "Emergency work requires written Customer approval of scope and maximum fees, followed by a signed change order.",
+          "fallback_id": "IT-MSA-01-FB-2",
+          "description": "Allow emergency work only within an approved ceiling.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check that commitments and deviations require signed documents and no minimum purchase or exclusivity is implied.",
+      "comments": "",
+      "source_clause_heading": "Structure and Scope",
+      "source_clause_number": "1.1–1.4"
+    },
+    {
+      "title": "Continuity of active SOWs",
+      "instruction": "Three-year term; renewal in writing; active SOWs remain governed until completion or termination.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-02",
+      "priority": "Medium",
+      "fallbacks": [
+        {
+          "instruction": "The master term is one year; active SOWs remain governed until completion or termination.",
+          "fallback_id": "IT-MSA-02-FB-1",
+          "description": "Allow shorter master term.",
+          "order": 1
+        },
+        {
+          "instruction": "The Agreement renews annually unless either Party gives 60 days’ notice; active SOWs remain governed.",
+          "fallback_id": "IT-MSA-02-FB-2",
+          "description": "Allow automatic renewal with opt-out.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check master expiry does not automatically end active SOWs.",
+      "comments": "",
+      "source_clause_heading": "Term",
+      "source_clause_number": "2.1"
+    },
+    {
+      "title": "Performance and dependency relief",
+      "instruction": "Professional performance, agreed milestones and security policies; critical milestones time-essential; prompt notice and mitigation; extra fees only by signed change order.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-03",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Supplier receives reasonable schedule relief solely for documented direct dependency delays after mitigation.",
+          "fallback_id": "IT-MSA-03-FB-1",
+          "description": "Allow reasonable schedule adjustment for documented delays.",
+          "order": 1
+        },
+        {
+          "instruction": "Reasonable unavoidable incremental costs require Customer’s prior written approval and supporting records.",
+          "fallback_id": "IT-MSA-03-FB-2",
+          "description": "Allow documented incremental costs with approval.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check performance standards and limit relief for Customer dependencies to demonstrated unavoidable impact.",
+      "comments": "",
+      "source_clause_heading": "Performance and Personnel; Customer Responsibilities",
+      "source_clause_number": "3.1–3.2; 6.1–6.2"
+    },
+    {
+      "title": "Personnel and subcontractor controls",
+      "instruction": "Qualified personnel with appropriate checks and IP assignments; key replacements require consent except unavoidable departures; material subcontracting or data access requires prior consent; Supplier remains responsible.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-04",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Customer consent to qualified replacements and subcontractors shall not be unreasonably withheld; Supplier remains responsible.",
+          "fallback_id": "IT-MSA-04-FB-1",
+          "description": "Allow consent not unreasonably withheld.",
+          "order": 1
+        },
+        {
+          "instruction": "Only listed subcontractors may be used; new data-access subcontractors require prior written approval.",
+          "fallback_id": "IT-MSA-04-FB-2",
+          "description": "Allow preapproved subcontractor list with change notice.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check qualifications, replacement controls and responsibility for subcontractors.",
+      "comments": "",
+      "source_clause_heading": "Performance and Personnel",
+      "source_clause_number": "3.3–3.5"
+    },
+    {
+      "title": "Express acceptance and rejection remedies",
+      "instruction": "20 business days to test; no deemed acceptance; correction within 10 business days or agreed period; after two failures or missed deadline, correction, fee reduction or termination/refunds; latent defects preserved.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-05",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Correction is due within 15 business days unless a critical deadline applies; written acceptance remains required.",
+          "fallback_id": "IT-MSA-05-FB-1",
+          "description": "Allow longer correction for complex defects.",
+          "order": 1
+        },
+        {
+          "instruction": "After two failed cycles, senior representatives have five business days to agree a remedy; Customer retains rejection and termination rights.",
+          "fallback_id": "IT-MSA-05-FB-2",
+          "description": "Allow escalation before termination, without deemed acceptance.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check complete delivery, testing period, written acceptance and remedies for failed correction.",
+      "comments": "",
+      "source_clause_heading": "Delivery and Acceptance",
+      "source_clause_number": "4.1–4.4"
+    },
+    {
+      "title": "Fixed pricing and invoice triggers",
+      "instruction": "USD unless SOW varies; fixed agreed rates; milestone billing after written acceptance, recurring fees after satisfactory monthly performance; approved expenses at actual cost.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-06",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Rates remain fixed during each term; renewal increases require written agreement.",
+          "fallback_id": "IT-MSA-06-FB-1",
+          "description": "Allow agreed annual adjustment for renewals.",
+          "order": 1
+        },
+        {
+          "instruction": "Renewal rates may increase by the lesser of CPI or 3%, with 60 days’ notice and Customer nonrenewal rights.",
+          "fallback_id": "IT-MSA-06-FB-2",
+          "description": "Allow capped index-linked renewal adjustment.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check no unilateral increases and milestone invoices follow written acceptance.",
+      "comments": "",
+      "source_clause_heading": "Fees, Invoicing and Taxes",
+      "source_clause_number": "5.1–5.2; 5.5"
+    },
+    {
+      "title": "Payment disputes and setoff",
+      "instruction": "45 days from correct invoice; disputed amounts withheld; resolved amounts due within 15 days or original due date if later; no disputed interest; setoff for admitted or finally determined amounts after notice.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-07",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Undisputed amounts are due 30 days after receipt of a correct invoice; dispute and setoff rights remain.",
+          "fallback_id": "IT-MSA-07-FB-1",
+          "description": "Allow 30-day payment of undisputed invoices.",
+          "order": 1
+        },
+        {
+          "instruction": "Undisputed overdue sums accrue interest at the lesser of 0.5% monthly or lawful maximum; disputed sums accrue none.",
+          "fallback_id": "IT-MSA-07-FB-2",
+          "description": "Allow interest on overdue undisputed amounts only.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check payment clock, dispute protection and setoff rights.",
+      "comments": "",
+      "source_clause_heading": "Fees, Invoicing and Taxes; Suspension and Termination",
+      "source_clause_number": "5.3; 5.6; 15.3"
+    },
+    {
+      "title": "Customer ownership and delivery",
+      "instruction": "Customer owns specifically created work from creation; work-for-hire where eligible, present assignment otherwise; personnel assignments; no withholding or license back.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-08",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Title transfers upon payment for the relevant deliverable; Customer has an irrevocable interim license for testing and operations.",
+          "fallback_id": "IT-MSA-08-FB-1",
+          "description": "Allow transfer upon payment with interim use rights.",
+          "order": 1
+        },
+        {
+          "instruction": "Title transfers on payment of undisputed fees; Supplier shall deliver source and credentials and shall not disable or withhold work.",
+          "fallback_id": "IT-MSA-08-FB-2",
+          "description": "Allow payment-linked transfer with continuity safeguards.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check ownership timing, assignments and prohibition on withholding or license back.",
+      "comments": "",
+      "source_clause_heading": "Intellectual Property and Customer Materials",
+      "source_clause_number": "7.1–7.3; 7.6"
+    },
+    {
+      "title": "Embedded IP and third-party components",
+      "instruction": "Perpetual worldwide royalty-free license upon payment, transferable and sublicensable to specified parties; SBOM and notices; prior approval of restrictive components.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-09",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Customer may transfer the license to affiliates and successors and sublicense to service providers for deliverable use.",
+          "fallback_id": "IT-MSA-09-FB-1",
+          "description": "Limit transfer to successors and affiliates while preserving service providers.",
+          "order": 1
+        },
+        {
+          "instruction": "Disclosed third-party restrictions apply only if approved in writing and do not materially impair agreed use.",
+          "fallback_id": "IT-MSA-09-FB-2",
+          "description": "Allow agreed third-party license restrictions only after disclosure.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check license sufficiency and approval of restrictive components.",
+      "comments": "",
+      "source_clause_heading": "Intellectual Property and Customer Materials",
+      "source_clause_number": "7.4–7.5"
+    },
+    {
+      "title": "Warranty scope and correction",
+      "instruction": "Professional performance, conformity, rights, noninfringement, agreed fitness and secure development; 12 months after acceptance; corrected items longer of remaining term or six months; substitute correction or refund/termination after 15 days or critical deadline.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-10",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Warranty lasts nine months after acceptance; corrected components remain covered for at least six months.",
+          "fallback_id": "IT-MSA-10-FB-1",
+          "description": "Allow nine-month warranty with corrected-item protection.",
+          "order": 1
+        },
+        {
+          "instruction": "For expressly designated low-risk deliverables, warranty lasts six months; material defect remedies and security obligations remain.",
+          "fallback_id": "IT-MSA-10-FB-2",
+          "description": "Allow six months for low-risk deliverables only.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check express warranties, 12-month coverage and remedies.",
+      "comments": "",
+      "source_clause_heading": "Warranties",
+      "source_clause_number": "8.2–8.5"
+    },
+    {
+      "title": "Confidentiality scope and survival",
+      "instruction": "Reasonable care, need-to-know access, recipient responsibility, narrow exclusions and compelled disclosure safeguards; seven years, trade secrets while protected and personal data while retained.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-11",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Ordinary confidentiality survives five years; trade secrets and retained personal data remain protected as stated.",
+          "fallback_id": "IT-MSA-11-FB-1",
+          "description": "Allow five-year ordinary confidentiality.",
+          "order": 1
+        },
+        {
+          "instruction": "Ordinary confidentiality survives three years; trade secrets, security credentials and retained personal data remain protected while sensitive or retained.",
+          "fallback_id": "IT-MSA-11-FB-2",
+          "description": "Allow three years for ordinary information only.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check permitted use, disclosure controls, exceptions, return and survival.",
+      "comments": "",
+      "source_clause_heading": "Confidentiality",
+      "source_clause_number": "9.1–9.6"
+    },
+    {
+      "title": "Data use and AI restrictions",
+      "instruction": "Customer retains data rights; documented instructions only; no sale, profiling, advertising or general-purpose AI training; external AI requires approval and safeguards; DPA before processing; regulated data only with authorization.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-12",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "External AI tools may be used only with prior written approval, documented safeguards and no general-purpose training.",
+          "fallback_id": "IT-MSA-12-FB-1",
+          "description": "No concession on unauthorized use; allow approved tools.",
+          "order": 1
+        },
+        {
+          "instruction": "No fallback authorized; retain preferred position pending legal and security approval.",
+          "fallback_id": "IT-MSA-12-FB-2",
+          "description": "Escalate any request for independent data use; no approved concession.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check ownership, processing limits, DPA and AI prohibitions.",
+      "comments": "",
+      "source_clause_heading": "Data Protection and Security",
+      "source_clause_number": "10.1–10.3"
+    },
+    {
+      "title": "Security controls and processing changes",
+      "instruction": "Documented security program; critical vulnerabilities mitigated within 72 hours, high-risk within 15 days; prior written approval of changes; compliant alternative or penalty-free termination.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-13",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Customer may approve documented remediation extensions where effective interim mitigation is in place.",
+          "fallback_id": "IT-MSA-13-FB-1",
+          "description": "Allow risk-based extensions with compensating controls.",
+          "order": 1
+        },
+        {
+          "instruction": "Listed locations and subprocessors are approved; additions require notice and written approval before processing.",
+          "fallback_id": "IT-MSA-13-FB-2",
+          "description": "Allow preapproved locations and subprocessors only.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check baseline safeguards, vulnerability deadlines and approval of new locations/subprocessors.",
+      "comments": "",
+      "source_clause_heading": "Data Protection and Security",
+      "source_clause_number": "10.4–10.5"
+    },
+    {
+      "title": "Security incident notification",
+      "instruction": "Notify without undue delay and within 12 hours of discovery of actual or reasonably suspected material compromise, sooner if law requires; investigate, contain, remediate and cooperate.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-14",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Supplier shall notify without undue delay and within 24 hours of discovery, or sooner if required by law.",
+          "fallback_id": "IT-MSA-14-FB-1",
+          "description": "Allow 24-hour outer limit subject to law.",
+          "order": 1
+        },
+        {
+          "instruction": "Initial notice is due within 24 hours; verified details and remediation updates follow promptly as available.",
+          "fallback_id": "IT-MSA-14-FB-2",
+          "description": "Allow staged reporting, not delayed initial notice.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check trigger, deadline and response obligations.",
+      "comments": "",
+      "source_clause_heading": "Data Protection and Security",
+      "source_clause_number": "10.6"
+    },
+    {
+      "title": "Audit access and remediation",
+      "instruction": "Three-year post-term records; annual and incident/noncompliance audits; regulator access preserved; Supplier corrects deficiencies and pays reasonable audit costs for material noncompliance or overbilling.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-15",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Current independent audit reports may satisfy routine annual review; incident and regulator access remains.",
+          "fallback_id": "IT-MSA-15-FB-1",
+          "description": "Accept independent assurance for routine audits.",
+          "order": 1
+        },
+        {
+          "instruction": "Routine audits require 30 days’ notice; expedited incident, credible noncompliance and regulator access remain.",
+          "fallback_id": "IT-MSA-15-FB-2",
+          "description": "Allow longer routine notice.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check retention, audit triggers and cost allocation.",
+      "comments": "",
+      "source_clause_heading": "Audit and Compliance",
+      "source_clause_number": "11.1–11.3"
+    },
+    {
+      "title": "Supplier indemnity and defense",
+      "instruction": "Supplier covers IP, injury/property, employment, confidentiality, security, privacy and legal breaches as specified; prejudice-based notice; no adverse settlement without consent; IP cure or refund.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-16",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Supplier indemnifies covered claims to the extent caused by its acts, omissions or deliverables; defense and settlement protections remain.",
+          "fallback_id": "IT-MSA-16-FB-1",
+          "description": "Allow causation-based allocation.",
+          "order": 1
+        },
+        {
+          "instruction": "Supplier controls defense using qualified counsel; Customer may participate and retain separate counsel where material conflicts exist.",
+          "fallback_id": "IT-MSA-16-FB-2",
+          "description": "Allow reasonable control of defense with conflict counsel.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check covered third-party claims, exclusions, defense and settlement safeguards.",
+      "comments": "",
+      "source_clause_heading": "Indemnification",
+      "source_clause_number": "12.1–12.4"
+    },
+    {
+      "title": "Customer indemnity boundaries",
+      "instruction": "Customer covers infringing Customer Materials, unlawful instructions and Customer-caused injury/property damage only to extent caused by Customer and not Supplier breach.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-17",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Each Party indemnifies only to the extent of its own covered conduct; no indemnity for the other Party’s breach.",
+          "fallback_id": "IT-MSA-17-FB-1",
+          "description": "Clarify shared fault allocation.",
+          "order": 1
+        },
+        {
+          "instruction": "No fallback authorized for general indemnity of Supplier business risks.",
+          "fallback_id": "IT-MSA-17-FB-2",
+          "description": "Escalate broader Customer indemnity.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check Customer indemnity is limited to specified third-party claims and causation.",
+      "comments": "",
+      "source_clause_heading": "Indemnification",
+      "source_clause_number": "12.2"
+    },
+    {
+      "title": "Asymmetric caps and carve-outs",
+      "instruction": "Supplier 200% of applicable 12-month fee base; 300% replaces general cap for confidentiality/privacy/security; IP and employment indemnities uncapped; gross negligence, return/refund and statutory carve-outs preserved; Customer 100% subject to stated exceptions.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-18",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Supplier general cap is 150% of Section 13.1 fee base; enhanced cap and all carve-outs remain unchanged.",
+          "fallback_id": "IT-MSA-18-FB-1",
+          "description": "Allow 150% general cap with enhanced cap intact.",
+          "order": 1
+        },
+        {
+          "instruction": "Supplier general cap is 100% of fee base; 300% enhanced cap and uncapped categories remain; Customer cap unchanged.",
+          "fallback_id": "IT-MSA-18-FB-2",
+          "description": "Allow 100% general cap only with approved risk review.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check fee base, separate enhanced cap and uncapped categories.",
+      "comments": "",
+      "source_clause_heading": "Limitation of Liability",
+      "source_clause_number": "13.1–13.4"
+    },
+    {
+      "title": "Recoverable direct losses",
+      "instruction": "Reasonable restoration, incident response, reprocurement and transition costs are direct damages subject to applicable caps; third-party indemnities and Section 13.3 uncapped liabilities excepted.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-19",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Reasonable documented restoration, incident response, reprocurement and transition costs are direct damages subject to applicable caps.",
+          "fallback_id": "IT-MSA-19-FB-1",
+          "description": "Require reasonable documented costs.",
+          "order": 1
+        },
+        {
+          "instruction": "Such costs are recoverable to the extent reasonably incurred, caused by Supplier breach and not duplicative.",
+          "fallback_id": "IT-MSA-19-FB-2",
+          "description": "Allow mitigation and causation clarification.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check damages exclusion does not remove specified direct costs or indemnities.",
+      "comments": "",
+      "source_clause_heading": "Limitation of Liability",
+      "source_clause_number": "13.5"
+    },
+    {
+      "title": "Continuity and prolonged disruption",
+      "instruction": "Annual continuity tests; no ordinary staffing or funding excuses; cyber/subcontractor failures only if unavoidable; no fees for unavailable services; termination after 15 consecutive days with unused prepayments refunded.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-20",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Either Party may terminate affected services after 30 consecutive days of qualifying disruption; unavailable fees are not payable.",
+          "fallback_id": "IT-MSA-20-FB-1",
+          "description": "Allow 30-day disruption threshold.",
+          "order": 1
+        },
+        {
+          "instruction": "Noncritical services may have a 45-day threshold by SOW; critical services retain 15 days and fee relief.",
+          "fallback_id": "IT-MSA-20-FB-2",
+          "description": "Allow longer threshold for noncritical services only.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check annual testing, qualifying events, fee relief and termination.",
+      "comments": "",
+      "source_clause_heading": "Business Continuity and Force Majeure",
+      "source_clause_number": "14.1–14.3"
+    },
+    {
+      "title": "Customer exit and Supplier payment remedies",
+      "instruction": "Customer 30-day convenience exit without penalty; 30-day breach cure or immediate incurable/security/repeated SLA termination as stated; Supplier payment termination only after 30 days plus 10 business days final notice; no payment suspension.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-21",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Customer may terminate noncritical SOWs on 60 days’ notice; all cause and security rights remain.",
+          "fallback_id": "IT-MSA-21-FB-1",
+          "description": "Allow 60-day convenience notice for noncritical SOWs.",
+          "order": 1
+        },
+        {
+          "instruction": "Customer pays accepted work and expressly approved unavoidable noncancelable commitments after mitigation; no lost profits or penalty.",
+          "fallback_id": "IT-MSA-21-FB-2",
+          "description": "Allow approved unavoidable commitments only.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check convenience, breach, security and payment termination rights and no suspension for payment.",
+      "comments": "",
+      "source_clause_heading": "Suspension and Termination",
+      "source_clause_number": "15.1–15.5"
+    },
+    {
+      "title": "Exit, refund and data deletion",
+      "instruction": "Usable data and work returned; unused prepayments refunded in 15 days; up to 90 days transition at existing rates, breach-related incremental assistance at Supplier cost; deletion within 30 days, backups within 90 days subject to law.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-22",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Unused prepaid fees shall be refunded within 30 days; all handover and deletion obligations remain.",
+          "fallback_id": "IT-MSA-22-FB-1",
+          "description": "Allow 30-day refund deadline.",
+          "order": 1
+        },
+        {
+          "instruction": "Isolated backups may be overwritten within 180 days, protected against use except required recovery or law.",
+          "fallback_id": "IT-MSA-22-FB-2",
+          "description": "Allow longer isolated backup retention with safeguards.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check handover, refunds, transition and deletion deadlines.",
+      "comments": "",
+      "source_clause_heading": "Exit Assistance and Consequences",
+      "source_clause_number": "16.1–16.4"
+    },
+    {
+      "title": "Forum and dispute continuity",
+      "instruction": "Delaware law and New Castle County courts; 10 business days project escalation then 15 business days executive escalation; urgent relief preserved; unaffected services and undisputed payments continue.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-23",
+      "priority": "Medium",
+      "fallbacks": [
+        {
+          "instruction": "Delaware law applies; exclusive venue may be another mutually agreed US forum, with urgent relief preserved.",
+          "fallback_id": "IT-MSA-23-FB-1",
+          "description": "Allow mutually agreed US forum.",
+          "order": 1
+        },
+        {
+          "instruction": "Parties shall attempt remote mediation after escalation, without delaying urgent relief or limitation-preserving actions.",
+          "fallback_id": "IT-MSA-23-FB-2",
+          "description": "Allow remote mediation before litigation.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check Delaware law, agreed forum, escalation and ongoing performance.",
+      "comments": "",
+      "source_clause_heading": "Disputes and Governing Law",
+      "source_clause_number": "17.1–17.4"
+    },
+    {
+      "title": "Assignment and insurance",
+      "instruction": "Supplier assignment requires consent; Customer affiliate/successor assignment on notice with assumption; other assignments reasonable consent; commercially reasonable specified insurance; no expansion of liability.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-24",
+      "priority": "Medium",
+      "fallbacks": [
+        {
+          "instruction": "Supplier may assign to an affiliate on notice if obligations are assumed and performance and security are not impaired.",
+          "fallback_id": "IT-MSA-24-FB-1",
+          "description": "Allow Supplier internal reorganization with safeguards.",
+          "order": 1
+        },
+        {
+          "instruction": "Supplier may assign to a successor assuming obligations; Customer may terminate affected SOWs if material risk increases.",
+          "fallback_id": "IT-MSA-24-FB-2",
+          "description": "Allow successor assignment with Customer termination right.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check Customer transfer flexibility and Supplier insurance without liability reduction.",
+      "comments": "",
+      "source_clause_heading": "General",
+      "source_clause_number": "19.2; 19.9"
+    },
+    {
+      "title": "SLA credits and chronic failure",
+      "instruction": "99.95% availability; credits 5/10/30% by band, additional 5% per missed severity 1/2 restoration, 50% monthly cap; nonexclusive remedies; chronic failure termination as stated.",
+      "description": "",
+      "tags": [],
+      "rule_type": "Primary",
+      "rule_id": "IT-MSA-25",
+      "priority": "High",
+      "fallbacks": [
+        {
+          "instruction": "Noncritical systems may use 99.9% monthly availability; automatic credits and chronic failure rights remain.",
+          "fallback_id": "IT-MSA-25-FB-1",
+          "description": "Allow 99.9% target for noncritical systems.",
+          "order": 1
+        },
+        {
+          "instruction": "Monthly credits may be capped at 40% for noncritical support; credits remain nonexclusive and chronic failure termination remains.",
+          "fallback_id": "IT-MSA-25-FB-2",
+          "description": "Allow lower credit cap only with termination protection.",
+          "order": 2
+        }
+      ],
+      "guidance": "Check support targets, availability calculation, automatic credits and termination rights.",
+      "comments": "",
+      "source_clause_heading": "Form of Statement of Work",
+      "source_clause_number": "Schedule 1 §§5–6"
+    }
+  ]
+}

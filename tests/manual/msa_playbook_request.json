@@ -1,0 +1,1039 @@
+{
+  "playbook_id": "Master-Services-Agreement-Playbook",
+  "playbook_version": "2026-09-29",
+  "playbook_type": "Negotiation",
+  "agreement_type": "Master Services Agreement",
+  "party_represented": "Service Provider",
+  "review_scope": "all",
+  "rulesinformation": [
+    {
+      "rule_id": "MSA-SCOPE-01",
+      "title": "Scope of Services and Statements of Work",
+      "priority": "High",
+      "instruction": "Provider shall perform the Services described in each Statement of Work in accordance with this Agreement, utilizing all reasonable skill and care. Each Statement of Work shall describe the scope of Services, Deliverables (if any), Service Fees, and applicable timelines. Services are limited to those specifically identified in the applicable Statement of Work. In the event of any inconsistency between this Agreement and a Statement of Work, this Agreement shall govern unless the Statement of Work explicitly varies a specific clause of this Agreement, in which case that express variation shall take precedence solely with respect to the varied clause. Any terms or conditions appearing in any Client purchase order, acknowledgment, or other documentation that differ from or add to the terms of this Agreement or the applicable Statement of Work shall not be binding on the Parties, even if signed and returned, unless both Parties agree in a separate writing to be bound by such terms. Unless otherwise agreed in writing, any schedules or deadlines set forth in a Statement of Work are good faith estimates only.",
+      "description": "Order-of-precedence and scope-definition language directly controls change-order exposure and liability boundaries. Both MSAs establish MSA-over-SOW primacy with limited SOW override rights, and deviation could materially expand provider obligations.",
+      "guidance": "- Use this position in every initial draft to ensure the MSA controls all SOW disputes and to block client purchase-order terms from overriding the negotiated agreement. - This language matters because it prevents scope creep: only services expressly listed in an SOW are within scope, and the MSA's liability, IP, and payment terms always sit above SOW-level modifications. - Treat the MSA-over-SOW hierarchy as non-negotiable; the only permissible SOW override is a clause-specific, expressly stated variation of a named MSA provision. - Expect counterparty pushback requesting SOW-over-MSA precedence or seeking to incorporate client procurement terms by reference—reject both and redirect to the express-variation mechanism. - The \"good faith estimates\" qualifier on deadlines shields the provider from liquidated damages for timeline slippage absent a separate, negotiated commitment.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Provider shall perform the Services described in each Statement of Work in accordance with this Agreement. Each Statement of Work shall describe the scope of Services, Deliverables (if any), Service Fees, and applicable timelines. In the event of any inconsistency between this Agreement and a Statement of Work, this Agreement shall govern unless the applicable Statement of Work expressly states otherwise with respect to a specific provision. Any terms in Client purchase orders or similar documentation shall have no force or effect unless both Parties expressly agree in writing.",
+          "description": "- Move to this position only if the counterparty insists on a simpler override mechanism; the SOW can now override any specific provision if it \"expressly states otherwise,\" broadening client flexibility. - This still requires express written language in the SOW, preserving meaningful MSA primacy. - Trade this concession for a reciprocal commitment on payment terms or liability protections. - Counterparty may argue this is still too restrictive; emphasize that MSA primacy is a market-standard allocation that protects both sides from inconsistent terms."
+        },
+        {
+          "order": 2,
+          "instruction": "Provider shall perform the Services described in each Statement of Work in accordance with this Agreement. In the event of any conflict between this Agreement and a Statement of Work, the terms of the Statement of Work shall govern with respect to the Services described therein. Any terms in Client purchase orders or similar documentation shall have no force or effect unless both Parties expressly agree in writing.",
+          "description": "- This fallback flips precedence to SOW-over-MSA for each SOW's Services scope, which materially increases the risk of inconsistent obligations across multiple SOWs. - Use only when the counterparty has legitimate operational reasons for SOW-specific terms and you have secured stronger protections elsewhere (e.g., tighter liability cap, broader IP reservation). - Insist on retaining the purchase-order exclusion to prevent incorporation of unagreed third-party terms. - Counterparty may push to remove the purchase-order exclusion—decline and escalate if necessary."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-RENEW-01",
+      "title": "Term and Renewal",
+      "priority": "Medium",
+      "instruction": "The term of this Agreement begins on the Effective Date and continues for the Initial Term specified in the applicable Statement of Work. This Agreement shall automatically renew for successive terms equal to the lesser of (i) the original Initial Term or (ii) twelve (12) months (each, a \"Renewal Term\"), unless either Party delivers written notice of non-renewal at least sixty (60) days prior to the expiration of the then-current Initial Term or Renewal Term. Not less than sixty (60) days before the end of the Initial Term or any Renewal Term, Provider shall send Client written notice reminding Client of the upcoming renewal and the non-renewal notice deadline. The term of each Statement of Work shall begin on the start date specified therein and shall continue until the Agreement or Statement of Work is terminated in accordance with its terms or performance is completed, whichever occurs first. Expiration of this Agreement shall not, by itself, terminate any active Statement of Work, and this Agreement shall remain in effect notwithstanding such expiration until all Statements of Work have expired or been terminated.",
+      "description": "Auto-renewal with adequate notice periods protects provider revenue continuity, but aggressive renewal mechanics may trigger counterparty resistance. Both MSAs use auto-renewal with 60-day non-renewal notice.",
+      "guidance": "- Use in every initial draft to lock in automatic revenue continuity while demonstrating good faith through the 60-day renewal reminder obligation. - The lesser-of-initial-term-or-12-months cap on Renewal Terms prevents inadvertently long lock-ins that counterparties may challenge. - Treat the 60-day non-renewal notice window as the floor; shorter windows create uncertainty for resource planning. - Counterparties frequently request opt-in renewal instead of auto-renewal—resist this, as it shifts the administrative burden onto the provider and risks service gaps. - The SOW-survives-MSA-expiration provision ensures ongoing engagements are not prematurely disrupted.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "The term of this Agreement begins on the Effective Date and continues for the Initial Term specified in the applicable Statement of Work. This Agreement shall automatically renew for successive twelve (12) month Renewal Terms unless either Party delivers written notice of non-renewal at least sixty (60) days prior to the expiration of the then-current term. Each Statement of Work shall continue until terminated or completed in accordance with its terms.",
+          "description": "- This removes the renewal reminder obligation and the lesser-of cap, simplifying the clause but removing the client courtesy notice. - Move here if the counterparty objects to the reminder obligation as creating an affirmative provider duty. - Retain the 60-day non-renewal notice period as non-negotiable to protect provider planning. - If counterparty seeks a shorter non-renewal window (e.g., 30 days), request a reciprocal extension of the payment deadline."
+        },
+        {
+          "order": 2,
+          "instruction": "The term of this Agreement begins on the Effective Date and continues for the Initial Term specified in the applicable Statement of Work. This Agreement shall automatically renew for successive twelve (12) month Renewal Terms unless either Party delivers written notice of non-renewal at least thirty (30) days prior to the expiration of the then-current term.",
+          "description": "- This reduces the non-renewal notice period to 30 days, which compresses provider planning time and increases transition risk. - Use only when the counterparty has firmly refused 60 days and you have secured compensating protections (e.g., early termination fees, longer payment terms). - Counterparty may still push for opt-in renewal; escalate rather than concede auto-renewal entirely."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-TERM-02",
+      "title": "Termination for Cause",
+      "priority": "High",
+      "instruction": "Either Party may terminate a Statement of Work, in whole or in part, by giving written notice to the other Party, if the other Party: (a) materially breaches any of its obligations under the Agreement and fails to remedy such breach within thirty (30) days after receipt of written notice specifying the breach in reasonable detail; (b) assigns or purports to assign its rights in breach of the Agreement, or ceases to carry on business; or (c) becomes subject to an Insolvency Event. For purposes of this clause, \"Insolvency Event\" means, in relation to a party: (i) it is generally unable to pay its debts as they become due; (ii) a receiver, trustee, liquidator, or similar officer is appointed with respect to the party or any of its property; or (iii) the party enters into any voluntary arrangement, composition, or assignment for the benefit of creditors. Termination of a Statement of Work shall not affect the validity of any other Statement of Work or this Agreement.",
+      "description": "Cure-period duration and triggering events directly determine provider exposure to sudden service loss and uncured payment defaults. Both MSAs use 30-day cure periods, but the Interactive MSA adds insolvency and assignment-breach triggers with immediate termination.",
+      "guidance": "- Use this position to ensure mutual termination rights while capturing the broadest set of trigger events (material breach, assignment breach, cessation of business, insolvency). - The 30-day cure period is market standard for MSAs and provides reasonable time for operational remediation without exposing the non-breaching party to prolonged harm. - Insolvency and assignment-breach triggers should be immediate (no cure period) because these events typically cannot be cured. - Counterparties may seek to narrow insolvency triggers to only formal court proceedings—push back because voluntary arrangements and inability to pay debts as due are equally disruptive. - The clause preserves other active SOWs, preventing a single-SOW breach from cascading across the entire relationship.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Either Party may terminate a Statement of Work by giving thirty (30) days' prior written notice to the other Party in the event of a material breach of the Agreement by the other Party and the failure to cure such breach during that thirty (30) day period. Either Party may terminate the Agreement immediately upon written notice if the other Party becomes subject to an Insolvency Event.",
+          "description": "- This removes assignment-breach and cessation-of-business as standalone triggers, relying instead on the general material-breach pathway for those events. - Move here if the counterparty objects to the breadth of immediate-termination triggers. - Retain insolvency as an immediate-termination trigger—this is non-negotiable. - Counterparty may push for a longer cure period (e.g., 60 days); resist beyond 30 days unless the breach involves a complex operational integration requiring extended remediation."
+        },
+        {
+          "order": 2,
+          "instruction": "Either Party may terminate the Agreement at any time upon thirty (30) days' prior written notice to the other Party in the event of a material breach of the Agreement by the other Party and the failure to cure such breach during that thirty (30) day period.",
+          "description": "- This removes insolvency as a standalone trigger entirely, leaving only the 30-day cure-period mechanism. - Use only as a last resort before escalation, and only if the counterparty is a highly creditworthy entity where insolvency risk is remote. - Insist on retaining the right to terminate individual SOWs (not just the entire Agreement) to preserve operational flexibility. - If counterparty demands removal of insolvency triggers, consider adding a representation and warranty regarding solvency as a compensating protection."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-TERM-01",
+      "title": "Termination for Convenience",
+      "priority": "High",
+      "instruction": "Provider may terminate the Agreement or any Statement of Work for any reason or no reason upon at least ninety (90) days' prior written notice to Client.",
+      "description": "A provider-only convenience termination right is a critical flexibility mechanism but is highly contested by clients. The CDI MSA grants the provider a 90-day convenience termination right; the Interactive MSA contains no such right.",
+      "guidance": "- Use this position to preserve maximum provider flexibility to exit engagements that become commercially unviable, operationally burdensome, or strategically misaligned. - The 90-day notice period is deliberately long to demonstrate good faith and give the client adequate transition time. - This right is provider-only; do not extend mutual convenience termination unless required by the counterparty as a firm condition. - Counterparties will strongly resist a unilateral provider convenience right—emphasize the generous notice period and offer transition-assistance obligations as a counterbalance. - If the counterparty insists on mutual convenience termination, move to Fallback 1 rather than surrendering the provider's right entirely.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Either Party may terminate the Agreement or any Statement of Work for any reason upon at least ninety (90) days' prior written notice to the other Party.",
+          "description": "- This extends convenience termination to both parties, which introduces the risk of client mid-term exit without cause. - Move here only if the counterparty conditions the entire deal on mutual convenience rights. - Retain the 90-day notice period as the floor to allow adequate resource reallocation. - Counterparty may push for shorter notice (e.g., 30 or 60 days)—trade notice-period reduction only for an early-termination fee or accelerated payment of accrued fees."
+        },
+        {
+          "order": 2,
+          "instruction": "Either Party may terminate the Agreement or any Statement of Work for any reason upon at least sixty (60) days' prior written notice to the other Party. Upon any such termination, Client shall pay Provider all accrued and unpaid fees, reimbursable expenses, and amounts identified as non-cancellable in the applicable Statement of Work within ten (10) days of the effective date of termination.",
+          "description": "- This shortens the notice period to 60 days but adds explicit payment-on-termination protections to mitigate revenue loss. - Use when the counterparty rejects 90 days but is willing to accept financial protections for the provider. - The non-cancellable fee provision is critical—ensure SOWs identify specific items as non-cancellable at the time of execution. - Counterparty may resist the non-cancellable concept; explain that it covers third-party commitments the provider has already made on the client's behalf."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-TERM-03",
+      "title": "Post-Termination Obligations",
+      "priority": "High",
+      "instruction": "Upon any termination or expiration of the Agreement or a Statement of Work: (a) all fees and payments accrued and due to Provider as of the effective date of termination, including all accrued and unpaid Service Fees, reimbursable expenses, and items or fees listed as \"non-cancellable\" in a Statement of Work, shall be paid to Provider within ten (10) days after delivery of an itemized statement; (b) if Client terminates or repudiates a Statement of Work for any reason other than Provider's material breach, or if Provider terminates a Statement of Work due to Client's breach, Client shall pay Provider all Service Fees for the remainder of the Term of that Statement of Work, which the Parties agree represents a genuine pre-estimate of Provider's losses; (c) except where Provider terminates for Client's breach, Provider shall, upon Client's written request, assist Client in the orderly transition of Services to Client or a replacement provider, and Client shall pay Provider's actual costs of delivering such transition assistance at Provider's then-current standard rates; and (d) termination or expiration of a Statement of Work shall not affect the validity of any other Statement of Work or this Agreement.",
+      "description": "Post-termination payment and transition provisions directly affect provider revenue recovery and operational wind-down costs. The Interactive MSA imposes a genuine-pre-estimate early termination fee for client-initiated termination; the CDI MSA requires payment of all accrued fees and transition-assistance costs.",
+      "guidance": "- Use in every initial draft to maximize revenue protection upon early termination; the genuine-pre-estimate provision operates as a liquidated-damages mechanism. - The transition-assistance obligation is conditional on (i) termination not being for client breach and (ii) client bearing the actual cost, preventing free wind-down services. - Non-cancellable fees ensure recovery of third-party commitments the provider cannot unwind. - Counterparties will strongly contest the remainder-of-term payment as a penalty clause—be prepared to demonstrate that it reflects actual anticipated losses (resource allocation, foregone opportunities). - California courts scrutinize liquidated damages under Cal. Civ. Code § 1671; ensure the amount is reasonable in light of anticipated or actual harm at the time of contracting.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Upon any termination or expiration of the Agreement or a Statement of Work: (a) all accrued and unpaid fees, reimbursable expenses, and items listed as non-cancellable in a Statement of Work shall be paid to Provider within ten (10) days after delivery of an itemized statement; (b) upon Client's request, Provider shall assist Client in the orderly transition of Services, and Client shall pay Provider's actual costs of such assistance; and (c) termination of a Statement of Work shall not affect the validity of any other Statement of Work or this Agreement.",
+          "description": "- This removes the remainder-of-term payment provision, significantly reducing revenue protection upon early client termination. - Move here only if the counterparty raises enforceability concerns regarding the liquidated-damages provision and you cannot address them. - Retain the non-cancellable fee and transition-cost provisions as minimum protections. - Counterparty may seek free transition assistance—decline and insist on cost recovery at standard rates."
+        },
+        {
+          "order": 2,
+          "instruction": "Upon any termination or expiration of the Agreement or a Statement of Work, all accrued and unpaid fees and reimbursable expenses shall be paid to Provider within thirty (30) days of the effective date of termination. Upon Client's request, Provider shall provide reasonable transition assistance at Provider's then-current standard rates.",
+          "description": "- This extends the payment window to 30 days and removes the non-cancellable fee concept, reducing provider leverage. - Use only when counterparty firmly rejects both the liquidated-damages and non-cancellable provisions. - Insist on retaining paid transition assistance; free transition creates a moral hazard. - If the counterparty seeks to extend payment beyond 30 days, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-SUSP-01",
+      "title": "Suspension of Services",
+      "priority": "High",
+      "instruction": "If Client fails to pay any undisputed amounts when due, or fails to pay any disputed amounts where the dispute is resolved in favor of Provider, or materially breaches any of its obligations under the Agreement and fails to remedy such breach within thirty (30) days after written notice, Provider may, upon at least five (5) business days' prior written notice to Client, suspend or downgrade the provision of some or all Services under the affected Statement of Work and any other Statement of Work. During any suspension: (a) Provider's right to terminate the relevant Statement of Work is not prejudiced; (b) Client remains liable to pay all Service Fees as required by the applicable Statement of Work notwithstanding the suspension; and (c) Provider may recommence Services upon Client's cure of the breach or payment default. Provider shall not be liable for any damages resulting from suspending or downgrading Services under this clause. Provider's right to suspend Services is in addition to any other remedies available at law or in equity or under this Agreement, including Provider's right to terminate.",
+      "description": "The right to suspend services for nonpayment or breach is a critical provider self-help remedy. Both MSAs grant broad suspension rights, with the Interactive MSA extending suspension across related SOWs and preserving fee obligations during suspension.",
+      "guidance": "- Use this position to preserve the broadest self-help remedy: suspension across all SOWs upon nonpayment or material breach, with continued fee obligations during the suspension period. - The 5-business-day notice period is a market compromise—long enough for the client to cure a payment oversight, short enough to protect the provider from prolonged exposure. - Cross-SOW suspension is a powerful lever; counterparties will resist it strongly, but it incentivizes prompt payment across the entire relationship. - The no-liability-for-suspension provision is essential to prevent the client from claiming damages for service disruption caused by its own default. - Counterparties may request that only the specific SOW in default be suspendable—this is the first concession point.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "If Client fails to pay all undisputed amounts when due, or fails to give Provider notice of disputed amounts as required, Provider may, upon at least five (5) business days' prior written notice to Client, suspend or downgrade Services under the applicable Statement of Work until full payment is made. Provider shall not be liable for any damages resulting from such suspension. Provider's right to suspend is in addition to any other remedies available at law, in equity, or under this Agreement.",
+          "description": "- This limits suspension to the specific defaulting SOW and removes the continued-fee-obligation provision during suspension. - Move here if the counterparty refuses cross-SOW suspension; this is a reasonable market position. - Retain the no-liability-for-suspension carve-out and the cumulative-remedies provision as non-negotiable. - Counterparty may push for a longer cure period before suspension (e.g., 10 or 15 business days); consider trading notice length for retention of the no-liability provision."
+        },
+        {
+          "order": 2,
+          "instruction": "If Client fails to pay all undisputed amounts when due, Provider may, upon at least ten (10) business days' prior written notice to Client, suspend Services under the applicable Statement of Work until full payment is made. Provider shall not be liable for any damages resulting from such suspension.",
+          "description": "- This extends the pre-suspension notice period to 10 business days and removes breach-based suspension, limiting the trigger to nonpayment only. - Use when the counterparty is willing to accept payment-default suspension but not breach-based suspension. - Ensure the no-liability provision survives; without it, suspension becomes commercially impractical. - If counterparty demands further notice extension or removal of the no-liability carve-out, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-FEES-01",
+      "title": "Fees and Invoicing",
+      "priority": "High",
+      "instruction": "Provider shall invoice Service Fees monthly in advance and shall invoice for consumables, out-of-scope work, pass-through expenses, and other charges monthly in arrears, unless otherwise agreed in the applicable Statement of Work. Client shall pay the full undisputed amount of each invoice no later than fourteen (14) days after the invoice date (\"Payment Deadline\"), unless otherwise specified in the applicable Statement of Work. Client shall pay Provider the applicable standard rate for each hour of out-of-scope work requested by Client, plus expenses incurred by Provider in performing such work. Client shall pay Provider's reasonable out-of-pocket expenses, including travel, lodging, and meals, which shall be billed at cost and invoiced monthly. All Service Fees and other charges are exclusive of applicable taxes unless expressly stated otherwise. Client shall pay a late charge of one and one-half percent (1.5%) per month, or the maximum lawful rate, whichever is less, on all amounts not paid by the Payment Deadline. Client shall pay all such interest, as well as all costs and reasonable attorneys' fees incurred by Provider in the collection of any delinquent sums.",
+      "description": "Payment timing and late-charge provisions directly affect provider cash flow and collection costs. The Interactive MSA sets a 14-day payment window with statutory interest; the CDI MSA sets 30 days with 1.5% monthly late charge plus attorneys' fees.",
+      "guidance": "- Use the 14-day payment window to accelerate cash flow; advance invoicing for recurring fees further improves the provider's working-capital position. - The 1.5% monthly late charge (18% annualized) is a strong deterrent against slow payment and is within California usury limits for commercial obligations. - Attorneys'-fee recovery for collection is essential—without it, the cost of pursuing delinquent accounts erodes the amounts recovered. - Counterparties commonly push for 30-day or net-45 terms; concede only through the fallback sequence and secure compensating terms. - The out-of-scope work billing mechanism protects against scope creep by ensuring incremental client requests are invoiced at published rates.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Provider shall invoice Service Fees monthly in advance and other charges monthly in arrears, unless otherwise agreed in the applicable Statement of Work. Client shall pay each invoice within thirty (30) days of the invoice date. All Service Fees are exclusive of applicable taxes. Client shall pay a late charge of one and one-half percent (1.5%) per month, or the maximum lawful rate, whichever is less, on all amounts not paid when due. Client shall pay all costs and reasonable attorneys' fees incurred by Provider in the collection of delinquent sums.",
+          "description": "- This extends the payment window to 30 days, aligning with the CDI MSA standard and common market practice. - Move here when the counterparty rejects 14-day terms; 30 days is widely accepted for B2B MSAs. - Retain the late charge and attorneys'-fee provisions as non-negotiable. - Counterparty may seek to reduce the late-charge rate—resist below 1% per month."
+        },
+        {
+          "order": 2,
+          "instruction": "Provider shall invoice Service Fees in accordance with the schedule set forth in the applicable Statement of Work. Client shall pay each invoice within thirty (30) days of the invoice date. All Service Fees are exclusive of applicable taxes. Client shall pay a late charge of one percent (1.0%) per month, or the maximum lawful rate, whichever is less, on all amounts not paid when due.",
+          "description": "- This reduces the late charge to 1% per month and removes the attorneys'-fee recovery provision, weakening enforcement leverage. - Use only when the counterparty has rejected the 1.5% rate and attorneys'-fee recovery as commercially unreasonable. - If counterparty demands removal of all late charges, escalate before accepting. - Consider adding a right to suspend services for nonpayment (Clause 6) as compensating protection if late-charge rates are reduced."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-FEES-02",
+      "title": "Invoice Dispute Procedure",
+      "priority": "Medium",
+      "instruction": "Client may dispute all or any part of an invoice amount only by delivering to Provider a written notice (\"Invoice Dispute Notice\") no later than fourteen (14) days after the invoice date, identifying each disputed line item and detailing the basis for each dispute. Client may withhold only the amounts specified in a valid Invoice Dispute Notice but shall pay all undisputed amounts by the Payment Deadline. The Parties shall use reasonable efforts to resolve valid Invoice Dispute Notices within ten (10) business days after the date of the notice. If the Parties are unable to resolve the dispute within that period, either Party may refer the matter for dispute resolution under the Dispute Resolution clause of this Agreement. Once the dispute is resolved, Client shall pay, or Provider shall credit, as the case may be, amounts due within fourteen (14) days after resolution.",
+      "description": "The dispute procedure controls how long a client can withhold payment and what process must be followed, directly affecting provider cash flow predictability. Both MSAs require written dispute notice before the payment deadline, with undisputed amounts payable regardless.",
+      "guidance": "- Use the 14-day dispute-notice window to prevent stale billing challenges and force prompt client engagement. - The line-item specificity requirement prevents blanket invoice disputes used as payment-delay tactics. - Undisputed amounts must always be payable on time regardless of a dispute—this is non-negotiable. - Counterparties may push for longer dispute windows (e.g., 30 days) or the right to withhold entire invoices pending resolution; resist both. - The escalation to formal dispute resolution after 10 business days creates a predictable timeline for converting aged receivables into actionable claims.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "If Client disputes in good faith all or any portion of an invoice, Client shall notify Provider in writing prior to the Payment Deadline, identifying the nature and basis of the dispute. Client shall pay the entire undisputed portion of the invoice by the Payment Deadline. The Parties shall use reasonable best efforts to resolve the dispute. If the Parties are unable to resolve the dispute prior to the Payment Deadline, Client shall nevertheless pay the undisputed amount. If the Parties ultimately determine that the disputed amount should have been paid, Client shall pay such amount within ten (10) days following such determination.",
+          "description": "- This relaxes the dispute-notice timing to \"prior to the Payment Deadline\" (aligning with the CDI MSA standard) and removes the 10-business-day resolution timeline. - Move here when the counterparty insists that 14 days from invoice date is too short for invoice review. - Retain the undisputed-amount payment obligation and the 10-day post-resolution payment requirement. - Counterparty may seek to eliminate the good-faith qualifier; retain it to prevent pretextual disputes."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-FEES-03",
+      "title": "Price Adjustment",
+      "priority": "High",
+      "instruction": "Unless otherwise agreed in a Statement of Work, Provider may adjust the Service Fees annually by giving Client at least ninety (90) days' prior written notice. The increase applied shall be the greater of: (a) the percentage increase in the Consumer Price Index (All Urban Consumers, U.S. City Average, All Items) for the most recently published twelve (12) month period; or (b) the actual increase in Provider's operating costs, changes in applicable laws or regulations, changes in contractual arrangements or costs with third-party providers, or increases in the cost of materials, in each case to the extent such changes directly or indirectly increase the cost of supplying the Services under this Agreement.",
+      "description": "The annual price-adjustment right is essential to protecting provider margins against inflation and third-party cost increases. Only the Interactive MSA addresses this topic; the CDI MSA is silent.",
+      "guidance": "- Use this position to preserve maximum pricing flexibility; the greater-of-CPI-or-cost-increase formula ensures the provider is never locked into below-cost pricing. - The 90-day advance notice period is generous and demonstrates commercial reasonableness. - Counterparties will push for a CPI cap without the cost-increase alternative—resist, as CPI alone may not reflect IT-sector-specific inflation. - If the counterparty insists on a fixed cap, move to the fallback positions. - Ensure the SOW does not inadvertently override this clause with a fixed-fee structure unless intended.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Unless otherwise agreed in a Statement of Work, Provider may adjust the Service Fees annually upon at least ninety (90) days' prior written notice. The increase shall not exceed the greater of: (a) the percentage increase in the Consumer Price Index (All Urban Consumers, U.S. City Average, All Items) for the most recently published twelve (12) month period; or (b) five percent (5%).",
+          "description": "- This replaces the open-ended cost-increase mechanism with a 5% hard cap alternative, providing the counterparty with a ceiling while preserving provider flexibility above CPI. - Move here if the counterparty objects to the undefined cost-increase passthrough as unpredictable. - The 5% cap is a reasonable market position for IT managed services. - Counterparty may push for CPI-only; move to Fallback 2 only if CPI-only is the firm condition."
+        },
+        {
+          "order": 2,
+          "instruction": "Unless otherwise agreed in a Statement of Work, Provider may adjust the Service Fees annually upon at least ninety (90) days' prior written notice. The increase shall not exceed the percentage increase in the Consumer Price Index (All Urban Consumers, U.S. City Average, All Items) for the most recently published twelve (12) month period.",
+          "description": "- This caps annual increases at CPI only, removing any additional cost-passthrough mechanism. - Use only when the counterparty refuses any cap above CPI and you have secured compensating protections elsewhere (e.g., shorter payment terms, stronger termination rights). - If CPI is negative for the relevant period, clarify whether fees remain unchanged or decrease—the preferred position is no decrease. - If counterparty demands a fixed dollar cap or zero-increase provision, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-FEES-04",
+      "title": "Taxes",
+      "priority": "Low",
+      "instruction": "Unless otherwise stated, all charges and fees specified in any Statement of Work or Product Quote are exclusive of any applicable sales, use, excise, services, value-added, or similar taxes, duties, imposts, or levies that may be assessed on the provision of the Services or products (\"Taxes\"). Client is responsible for the payment of all such Taxes. If there is an introduction of a new, or an increase to an existing, Tax by a governmental authority (excluding income tax imposed on Provider), the Service Fees shall be adjusted by an amount equal to the new or increased Tax. Client shall pay Taxes (excluding income tax imposed on Provider) arising out of or in connection with the Agreement, in addition to any other amounts payable under the Agreement.",
+      "description": "Both MSAs consistently allocate all taxes (except provider income tax) to the client, which is a standard market position that typically generates limited counterparty resistance.",
+      "guidance": "- Use this position in every initial draft; the allocation of all non-income taxes to the client is a widely accepted commercial norm. - The new-or-increased-tax adjustment mechanism protects the provider against mid-term regulatory changes that would otherwise erode margins. - Counterparties rarely resist the basic tax-allocation principle but may push back on the automatic fee-adjustment mechanism for new taxes. - Ensure that invoices separately itemize taxes to facilitate client audit and compliance. - If the client operates in a tax-exempt jurisdiction, require the client to provide a valid exemption certificate.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Unless otherwise stated, all charges and fees are exclusive of applicable Taxes. Client is responsible for the payment of all such Taxes (excluding income tax imposed on Provider).",
+          "description": "- This removes the automatic fee-adjustment mechanism for new or increased taxes, simplifying the clause but leaving the provider exposed to mid-term tax changes. - Move here only if the counterparty objects to automatic fee adjustments and you have preserved the annual price-adjustment right in Clause 9. - Retain the exclusion of provider income tax from client responsibility as a standard carve-out."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-INS-01",
+      "title": "Insurance",
+      "priority": "Medium",
+      "instruction": "Each Party shall maintain, at its own expense, insurance reasonably required in connection with the Agreement, including but not limited to: (a) statutory workers' compensation and employer's liability insurance with a limit of $1,000,000; (b) commercial general liability insurance on an occurrence basis with a minimum combined single limit per occurrence of $1,000,000 and a general aggregate limit of $2,000,000; (c) professional indemnity (errors and omissions) insurance with a minimum limit per event of $1,000,000; (d) umbrella or excess liability insurance with a minimum limit of $2,000,000; and (e) cybersecurity insurance with a minimum limit per event of $2,000,000. Each Party shall provide copies of current certificates of currency to the other Party upon request.",
+      "description": "Insurance requirements allocate risk of loss and establish baseline coverage expectations. The CDI MSA provides detailed per-policy minimums; the Interactive MSA specifies a $20M aggregate professional indemnity and public liability limit.",
+      "guidance": "- Use the detailed per-policy schedule to ensure both parties carry adequate coverage without over-insuring. - The cybersecurity insurance requirement is increasingly important for IT managed services and should be treated as non-negotiable. - Counterparties may push to increase provider minimums (e.g., $5M E&O) or add additional insured requirements—evaluate based on deal size and risk profile. - The mutual insurance obligation ensures the client also carries adequate coverage, protecting the provider against client-caused losses. - Certificates of currency on request (rather than annual automatic delivery) reduce administrative burden.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Provider shall maintain professional indemnity and public liability insurance with aggregate coverage of not less than $10,000,000. Client shall maintain insurance covering its equipment and operations for reasonable types and amounts. Each Party shall provide copies of current certificates of currency upon request.",
+          "description": "- This simplifies the insurance schedule to a single aggregate figure and removes the detailed per-policy breakdown, reducing counterparty negotiation friction. - Move here if the counterparty objects to specifying individual policy types and limits. - The $10M aggregate is a reasonable middle ground between the Interactive MSA's $20M and the CDI MSA's detailed schedule. - Counterparty may demand higher aggregates—evaluate against actual risk exposure and available coverage before conceding."
+        },
+        {
+          "order": 2,
+          "instruction": "Each Party shall maintain insurance of the types and in the amounts reasonably required in connection with its obligations under the Agreement. Each Party shall provide copies of current certificates of currency upon request.",
+          "description": "- This removes all specific dollar amounts and relies on a \"reasonably required\" standard, which introduces ambiguity but may be necessary for deals where the counterparty refuses specific minimums. - Use only when detailed insurance negotiations threaten to delay deal closure. - Insist on retaining the certificate-on-request right to enable periodic verification. - If counterparty demands removal of all insurance requirements, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-CONF-01",
+      "title": "Confidentiality",
+      "priority": "High",
+      "instruction": "\"Confidential Information\" means non-public information provided by a Party (the \"Disclosing Party\") to the other Party (the \"Receiving Party\"), or to which the Receiving Party otherwise has access, in connection with this Agreement. Confidential Information includes, without limitation, proprietary business information and trade secrets, business plans, financial and accounting data, customer and supplier information, network information, technical information, and the terms of this Agreement. The Receiving Party shall keep confidential all Confidential Information of the Disclosing Party and shall not, without the prior written approval of the Disclosing Party, disclose or use the Disclosing Party's Confidential Information except as strictly required for the purposes of performing or exercising rights under this Agreement. The Receiving Party may disclose Confidential Information to its employees, consultants, or third-party contractors only to the extent required to perform its obligations, enforce its rights, or (if Client is the Receiving Party) fully exploit the Services and any licenses granted hereunder, provided that such persons are bound by confidentiality obligations no less restrictive than those in this Agreement. The Receiving Party shall exercise at least the same standard of care in protecting the Disclosing Party's Confidential Information as it applies to its own Confidential Information of a similar nature, and in any case no less than a reasonable standard of care. The Receiving Party shall be liable for the unauthorized use or disclosure of Confidential Information by any person to whom it discloses such information. The obligations of confidentiality under this clause shall survive for a period of two (2) years following expiration or termination of the Agreement; provided, however, that the obligations with respect to Confidential Information that constitutes a trade secret under applicable law shall continue until such information ceases to be a trade secret. No copy of this Agreement, discussions, negotiations, or any other information relating to the Agreement may be disclosed to any third party without the prior written consent of both Parties, except as required by legal, accounting, or regulatory requirements. Confidential Information does not include information that: (a) at the time of disclosure is available to the public without fault of the Receiving Party; (b) was in the Receiving Party's possession at the time of disclosure and was not acquired from the Disclosing Party; (c) is received from a third party entitled to disclose it without violation of any confidentiality obligation to the Disclosing Party; or (d) is independently developed by the Receiving Party without use of or reference to the Disclosing Party's Confidential Information.",
+      "description": "Confidentiality obligations define the scope of protected information and permitted use, directly affecting provider exposure for inadvertent disclosure. Both MSAs impose mutual obligations with standard exceptions; the CDI MSA adds a reasonable-care standard and a 2-year post-termination tail with trade-secret carve-out.",
+      "guidance": "- Use this position to establish the broadest commercially reasonable confidentiality framework with a defined post-termination tail and trade-secret carve-out. - The reasonable-standard-of-care obligation is defensible and market-standard; higher standards (e.g., \"best efforts\") should be resisted. - The 2-year post-termination tail provides certainty while the trade-secret carve-out preserves indefinite protection where warranted. - Counterparties may push for a broader independent-development exception or removal of the agreement-confidentiality provision—resist the latter, as it protects pricing and commercial terms. - Ensure the definition of Confidential Information is broad enough to capture provider technical architecture and methodologies.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Each Party shall keep confidential all Confidential Information of the other Party and shall not disclose or use such information except as required to perform the Agreement. The Receiving Party may disclose Confidential Information to personnel or professional advisors as required, provided such persons are subject to confidentiality obligations no less restrictive than those in this Agreement. The obligations of confidentiality shall survive for a period of two (2) years following expiration or termination. Standard exceptions apply for public domain information, prior possession, third-party receipt, and independent development.",
+          "description": "- This simplifies the clause by removing the trade-secret carve-out, the explicit standard-of-care provision, and the agreement-confidentiality provision. - Move here if the counterparty objects to the length and detail of the preferred position. - The 2-year tail remains; trade the trade-secret carve-out only if the counterparty offers reciprocal concessions on IP ownership. - Counterparty may push for a 1-year tail—move to Fallback 2 rather than conceding below 2 years here."
+        },
+        {
+          "order": 2,
+          "instruction": "Each Party shall keep confidential all Confidential Information of the other Party and shall not disclose or use such information except as required to perform the Agreement. Permitted disclosures to personnel and advisors are subject to equivalent confidentiality obligations. The obligations of confidentiality shall survive for a period of one (1) year following expiration or termination. Standard exceptions for public domain, prior possession, third-party receipt, and independent development apply.",
+          "description": "- This reduces the survival period to 1 year, which materially increases post-termination exposure for provider proprietary information. - Use only when the counterparty conditions the deal on a shorter tail and you have secured strong IP-ownership protections. - If the counterparty pushes for confidentiality to terminate upon agreement expiration (no survival), escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-CONF-02",
+      "title": "Compelled Disclosure",
+      "priority": "Medium",
+      "instruction": "In the event that the Receiving Party is legally compelled to disclose any of the Disclosing Party's Confidential Information by any court, governmental authority, or regulatory body, the Receiving Party shall: (a) to the extent reasonably practicable and not prohibited by law, deliver prompt written notice to the Disclosing Party so that the Disclosing Party may seek a protective order or other appropriate remedy at the Disclosing Party's sole expense; (b) furnish only that portion of Confidential Information that is legally required to be disclosed; and (c) make reasonable efforts, at the Disclosing Party's expense, to obtain or assist in obtaining a protective order or other confidential treatment for the disclosed information.",
+      "description": "Compelled-disclosure provisions define the process when a party is legally required to reveal confidential information, balancing compliance obligations against the disclosing party's right to seek protective relief. Both MSAs require notice and minimum-necessary disclosure.",
+      "guidance": "- Use this position to ensure the Disclosing Party has maximum opportunity to intervene before disclosure occurs, while allocating the cost of protective measures to the Disclosing Party. - The \"not prohibited by law\" qualifier protects the Receiving Party from violating court orders or law-enforcement directives that prohibit advance notice. - Minimum-necessary disclosure is a critical limiter—without it, a subpoena for one document could lead to broad disclosure. - Counterparties rarely contest the substance of this clause but may push for the Receiving Party to bear protective-order costs; resist, as the Disclosing Party benefits from the protective relief.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "If the Receiving Party is legally required to disclose the Disclosing Party's Confidential Information, the Receiving Party shall notify the Disclosing Party as soon as possible after becoming aware of the requirement and shall disclose only the minimum amount of information necessary to comply with the obligation.",
+          "description": "- This removes the cost-allocation and protective-order assistance provisions, simplifying the clause but reducing the Disclosing Party's practical ability to intervene. - Move here if the counterparty objects to bearing protective-order costs. - Retain the minimum-disclosure and notice obligations as non-negotiable."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-IP-01",
+      "title": "Intellectual Property Ownership",
+      "priority": "High",
+      "instruction": "Each Party retains all right, title, and interest in its intellectual property developed prior to the Effective Date or independent of this Agreement (\"Pre-Existing IP\"). All Intellectual Property comprised in the Services and any equipment, tools, methodologies, processes, or materials used by Provider to deliver the Services are, and shall remain, owned exclusively by Provider and/or its third-party providers. Nothing in this Agreement is intended to transfer or grant to Client any Intellectual Property rights in Provider's trademarks, copyrights, business names, logos, trading styles, processes, methodologies, or other Intellectual Property, except as expressly stated herein. Notwithstanding anything to the contrary, Provider and its personnel shall be free to use and employ their general skills, know-how, expertise, and any generalized ideas, concepts, methods, techniques, or skills gained or learned during the Term, so long as Provider acquires and applies such information without disclosure of Client's Confidential Information or use of Client's Pre-Existing IP.",
+      "description": "IP-ownership provisions determine whether the provider retains its core service IP, methodologies, and tools—the foundation of its business model. Both MSAs reserve pre-existing and service-delivery IP to the provider, with the CDI MSA adding an explicit general know-how carve-out.",
+      "guidance": "- Use this position in every initial draft to ensure unambiguous provider IP ownership; any erosion here threatens the provider's ability to deliver services to other clients. - The general know-how carve-out is essential for IT services providers—without it, exposure to every client engagement could constrain future service development. - Counterparties may seek to narrow the reservation to only \"pre-existing\" IP, arguing that IP created during the engagement should transfer; the preferred position explicitly includes service-delivery IP as provider-owned. - If the client insists on ownership of any engagement-created IP, negotiate that through the Deliverables Ownership clause (Clause 15) as a narrowly scoped exception. - The \"no implied license\" provision prevents arguments that the client obtained rights by implication through use of the services.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Each Party retains all right, title, and interest in its Pre-Existing IP. All Intellectual Property comprised in the Services and any tools, methodologies, or materials used by Provider to deliver the Services remain owned by Provider. Provider and its personnel shall be free to use their general skills, know-how, and expertise gained during the Term, provided they do not disclose Client's Confidential Information or use Client's Pre-Existing IP.",
+          "description": "- This removes the explicit \"no implied license\" provision and the trademark/copyright enumeration, simplifying the clause. - Move here if the counterparty finds the enumerated IP categories overly broad but does not contest the core ownership reservation. - Retain the general know-how carve-out as non-negotiable. - Counterparty may argue that simplification creates ambiguity; respond that the broad \"all Intellectual Property comprised in the Services\" language is sufficient."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-IP-02",
+      "title": "Deliverables Ownership",
+      "priority": "High",
+      "instruction": "Subject to Client's payment in full for all Services performed and all Deliverables delivered, all Deliverables created by Provider specifically for Client under a Statement of Work shall be considered \"works made for hire\" as defined in 17 U.S.C. § 101, the copyright ownership of which shall vest in Client. In the event that any Deliverables are deemed not to constitute works made for hire under applicable law, or in the event that Provider should otherwise, by operation of law, retain any rights therein, Provider hereby assigns to Client, exclusively and perpetually, all right, title, and interest in and to such Deliverables throughout the world. Notwithstanding the foregoing, Provider retains all right, title, and interest in its Pre-Existing IP, general know-how, tools, methodologies, and any reusable components incorporated into the Deliverables, and Provider grants Client a non-exclusive, non-transferable (except in connection with a permitted assignment of the Agreement), non-sublicensable, royalty-free license to use such components solely as incorporated in the Deliverables for Client's internal business purposes. All right, title, and interest in any content and data generated solely by Client as a direct result of using the Services is retained by Client.",
+      "description": "Deliverables ownership is independently negotiable from general IP ownership and determines whether custom work product vests in the client or provider. The CDI MSA assigns deliverable copyright to the client as work-made-for-hire with a backup assignment; the Interactive MSA retains customer data rights without a work-for-hire framework.",
+      "guidance": "- Use this position to give the client ownership of bespoke deliverables while expressly carving out provider pre-existing IP, tools, and reusable components—this is the critical provider protection. - The payment-in-full condition ensures IP does not transfer until the provider has been fully compensated. - The license-back for embedded provider IP prevents the client from claiming ownership over provider tools, templates, or methodologies incorporated into custom work product. - Counterparties may push to remove the license-back or claim ownership of all materials produced during the engagement—resist and refer to the IP Ownership clause (Clause 14) as the governing framework. - Under California law, designating work as \"made for hire\" may create an employment relationship for certain statutory purposes; monitor developments in Cal. Lab. Code.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Subject to Client's payment in full, all Deliverables created by Provider for Client shall be owned by Client. Provider retains all right, title, and interest in its Pre-Existing IP and any reusable components, and grants Client a non-exclusive, royalty-free license to use such components solely as incorporated in the Deliverables. Client retains all rights in its own content and data.",
+          "description": "- This removes the work-made-for-hire framework and backup assignment, relying instead on a direct ownership statement, which may require additional assignment language depending on the jurisdiction. - Move here if the counterparty objects to the work-for-hire characterization due to employment-law concerns. - Retain the license-back for embedded provider IP as non-negotiable. - If counterparty pushes for ownership of provider pre-existing IP or reusable components, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-IP-03",
+      "title": "Third-Party Products and Software",
+      "priority": "Medium",
+      "instruction": "Third-Party Products and Services may be subject to additional terms and conditions imposed by the relevant Third-Party Provider. Provider shall provide Client with a copy of, or access to, such terms along with the applicable Statement of Work or Third-Party Offering. Client's use of Software is subject to all applicable end-user license agreement terms (\"EULA\"). In the event of any conflict between this Agreement and an applicable EULA regarding Software, the EULA shall prevail. To the extent Software is provided to Client that is not subject to a EULA, Provider grants Client a non-exclusive, non-transferable (except in connection with a permitted assignment), non-sublicensable right to access and use the Software during the Term for Client's internal business purposes. Unless expressly permitted in an applicable EULA or Statement of Work, Client shall not distribute, modify, reverse-engineer, or otherwise exploit the Software. Where applicable, Provider shall deliver or provide Client with access to Third-Party Provider warranties, specifications, or similar documentation. Provider makes no representations or warranties regarding Third-Party Offerings. In cases where a Third-Party Provider does not provide a warranty directly to Client, Provider shall assign, if assignable, any Third-Party Provider warranties to Client. Unless otherwise noted, Third-Party Products shall be shipped F.O.B. shipping point, and title and risk of loss pass to Client upon delivery to the carrier. If any additional third-party software or applications are required to receive the Services and are not included in a Statement of Work, Client is responsible for procuring the rights to such items and for any configuration, interoperability, maintenance, and storage.",
+      "description": "Third-party product provisions allocate responsibility for EULA compliance, warranty pass-through, title transfer, and software restrictions. The CDI MSA provides a detailed framework for third-party terms, EULA precedence, and software restrictions; the Interactive MSA requires the client to procure third-party rights independently.",
+      "guidance": "- Use this position to ensure complete provider insulation from third-party product performance, warranty, and liability. - EULA-prevails language is essential because third-party licensors require it as a condition of distribution; without it, the provider risks being caught between conflicting obligations. - The warranty disclaimer for third-party offerings and the warranty pass-through mechanism shift risk appropriately to the third-party provider. - Counterparties may seek provider warranties on third-party products; decline and point to the warranty pass-through as the appropriate remedy. - F.O.B. shipping point allocates transit risk to the client, which is standard for product resale.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Third-Party Products and Services may be subject to terms imposed by the relevant Third-Party Provider. Provider shall provide Client with access to such terms. Client's use of Software is subject to applicable EULA terms. Provider makes no warranties regarding Third-Party Offerings. Client is responsible for procuring any third-party software required to receive the Services that is not included in a Statement of Work.",
+          "description": "- This simplifies the clause by removing the software license grant, warranty pass-through mechanism, and F.O.B. terms. - Move here if the counterparty objects to the level of detail and the EULA-prevails provision is not contested. - Retain the provider warranty disclaimer as non-negotiable. - If counterparty demands provider warranty coverage for third-party products, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-DATA-01",
+      "title": "Privacy and Data Processing",
+      "priority": "High",
+      "instruction": "Provider shall process, use, or disclose Personal Data received from Client solely for the purpose of performing Provider's obligations under this Agreement and in accordance with Provider's privacy policy and applicable data protection laws. Client shall comply with all applicable data protection and privacy laws, including obtaining all legally required consents or establishing a lawful basis to share Personal Data with Provider. If Provider's performance of the Services requires Provider to process Personal Data provided by Client, the Parties shall execute Provider's Data Processing Agreement (\"DPA\"). In the event of any conflict between this Agreement and the DPA with respect to the processing of Personal Data, the DPA shall control. Unless otherwise agreed in a Statement of Work, Personal Data and Client Data may be processed outside the originating jurisdiction, including in connection with remote support or cloud-hosted services. Client represents and warrants that it has obtained all legally required consents or otherwise has a legal basis to share Personal Data with Provider pursuant to this Agreement.",
+      "description": "Data-processing provisions allocate regulatory compliance burdens and define the legal basis for cross-border transfers. The Interactive MSA references the Australian Privacy Act and permits offshore processing; the CDI MSA requires a separate DPA for personal data processing and places consent-obtaining obligations on the client.",
+      "guidance": "- Use this position to clearly allocate the consent-obtaining and lawful-basis burden to the client, limiting provider exposure for upstream compliance failures. - The DPA-controls-on-conflict provision ensures that detailed data-processing obligations are governed by the specialized DPA rather than the general MSA. - Cross-border processing authorization is essential for global IT service delivery; without it, routine support operations may violate the agreement. - Counterparties may demand data localization requirements; evaluate feasibility before conceding and ensure any localization commitments are reflected in the SOW, not the MSA. - Under CCPA/CPRA, ensure the DPA adequately addresses \"service provider\" or \"contractor\" categorization as applicable.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Provider shall process Personal Data only as required to perform Services under this Agreement and in accordance with applicable law. If the Services require processing of Personal Data, the Parties shall execute a Data Processing Agreement. Client is responsible for obtaining all necessary consents to share Personal Data with Provider.",
+          "description": "- This simplifies the clause by removing explicit cross-border authorization, the DPA-prevails provision, and the privacy-policy reference. - Move here if the counterparty objects to blanket cross-border authorization; negotiate specific transfer mechanisms in the DPA instead. - Retain the client consent-and-lawful-basis obligation as non-negotiable. - Counterparty may demand that the MSA itself contain substantive data-processing terms rather than deferring to a DPA; resist, as the DPA provides the appropriate level of detail and flexibility."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-DATA-02",
+      "title": "Information Security",
+      "priority": "High",
+      "instruction": "Provider has implemented and shall maintain technical and organizational measures designed to protect Client Data (including Personal Data) against accidental or unlawful destruction or accidental loss, alteration, unauthorized disclosure, or access, in accordance with industry-standard practices. Client may request to review Provider's security controls documentation, which outlines the security controls implemented by Provider across Provider's environment to manage risks that threaten the confidentiality, integrity, and/or availability of Client Data. Provider shall respond to reasonable Client security review requests within a commercially reasonable timeframe.",
+      "description": "The information-security clause defines the provider's technical and organizational obligations and the client's right to review security controls. Only the Interactive MSA addresses this in detail; the CDI MSA defers to the DPA.",
+      "guidance": "- Use this position to commit to an industry-standard security obligation without locking into a specific framework (e.g., ISO 27001, SOC 2) at the MSA level. - The documentation-review right (rather than on-site audit) is a critical provider protection; on-site audits are operationally disruptive and should be addressed in the DPA or SOW if required. - \"Industry-standard practices\" provides flexibility as security standards evolve. - Counterparties may demand specific certifications or the right to conduct penetration testing; negotiate these in the SOW or DPA, not the MSA. - If the client operates under sector-specific security regulations (e.g., HIPAA, PCI-DSS), address those in the SOW with appropriate scope limitations.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Provider shall maintain reasonable technical and organizational measures to protect Client Data against unauthorized access, disclosure, alteration, or destruction. Client may request to review Provider's security controls documentation upon reasonable notice.",
+          "description": "- This replaces \"industry-standard\" with \"reasonable,\" which is a lower standard but still defensible. - Move here if the counterparty objects to \"industry-standard\" as vague or insufficiently committed. - Retain the documentation-review mechanism (rather than on-site audit) as the disclosure method. - If counterparty demands on-site audit rights at the MSA level, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-DATA-03",
+      "title": "Data Incident Notification",
+      "priority": "High",
+      "instruction": "Provider shall notify Client as soon as reasonably possible, and in any case no later than three (3) business days, after confirming that a Data Incident has occurred that materially affected Client. \"Data Incident\" means a material incident affecting Provider's IT environment relevant to the Services involving unauthorized access to, or unauthorized disclosure, alteration, destruction, or loss of Client Data controlled by Provider. If Provider suspects or knows of a Data Incident, and there are reasonable grounds to suspect that the incident constitutes an eligible data breach under applicable data protection law, Provider shall: (a) seek to contain and remedy the Data Incident; (b) conduct an assessment of the incident in accordance with applicable law; (c) contact Client to discuss the incident and agree on the notification approach for affected individuals and any applicable regulatory authority; and (d) provide all reasonable cooperation to Client and any applicable regulatory authority. If Provider issues a breach notification, Provider shall provide Client with a draft notification for Client's review, and Client may request reasonable changes within two (2) business days. If Client issues a breach notification, Client shall provide Provider with a draft for review, and Provider may request reasonable changes within two (2) business days.",
+      "description": "Data incident notification provisions define timeline, assessment, and communication obligations following a security event. Only the Interactive MSA provides a detailed procedure including notification timelines, assessment obligations, and coordinated disclosure.",
+      "guidance": "- Use this position to establish a structured, cooperative notification process that gives the provider control over its own assessment and remediation timeline while ensuring the client is informed promptly. - The 3-business-day notification window runs from confirmation (not suspicion), which is critical—shorter windows based on suspicion create false-alarm risk. - The mutual draft-review mechanism for breach notifications ensures both parties can protect their interests in the public communication. - Counterparties may push for shorter notification timelines (e.g., 24 or 48 hours); resist below 3 business days from confirmation as operationally impracticable. - Ensure this clause aligns with the DPA's incident-response provisions if a DPA is executed.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Provider shall notify Client as soon as reasonably possible after confirming that a Data Incident materially affecting Client has occurred. Provider shall seek to contain and remedy the incident and provide reasonable cooperation to Client. The Parties shall cooperate in good faith regarding any required notifications to regulatory authorities or affected individuals.",
+          "description": "- This removes the specific 3-business-day deadline and the draft-review mechanism, relying on \"as soon as reasonably possible.\" - Move here if the counterparty objects to the 3-day deadline as too long but you need to avoid committing to a shorter fixed deadline at the MSA level. - Retain the cooperation obligation and the mutual notification approach. - If counterparty demands fixed deadlines shorter than 3 business days, negotiate in the DPA rather than the MSA."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-SUB-01",
+      "title": "Subcontracting",
+      "priority": "Medium",
+      "instruction": "Provider may subcontract all or part of the Services set forth in a Statement of Work, provided that any subcontractor appointed by Provider is appropriately trained, experienced, and qualified to perform the Services. Despite the appointment of any subcontractor, Provider remains liable to perform its obligations under the Agreement and is responsible for the conduct of all subcontractors, whether or not such conduct is within the authority conferred on the particular subcontractor.",
+      "description": "Subcontracting provisions determine whether the provider needs client consent to engage subcontractors and the extent of continued provider liability. Both MSAs permit subcontracting without prior client consent while maintaining provider responsibility for subcontractor performance.",
+      "guidance": "- Use this position to preserve full provider flexibility in resourcing while demonstrating accountability through the continued-liability provision. - The qualification requirement (\"appropriately trained, experienced, and qualified\") is a reasonable concession that addresses client quality concerns without requiring prior consent. - No prior client consent is required; this is the strongest provider position and should be the starting point. - Counterparties commonly push for prior written consent or at least advance notice; move to fallbacks only if this becomes a deal-breaker. - The conduct-responsibility provision (including unauthorized acts) is unusually broad but demonstrates good faith; it may be a bargaining chip if the counterparty concedes on other points.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Provider may subcontract all or part of the Services, provided that Provider gives Client at least fifteen (15) days' prior written notice identifying the subcontractor and the scope of subcontracted Services. Provider remains responsible for the performance of all subcontracted Services.",
+          "description": "- This adds a 15-day advance notice requirement, giving the client visibility into subcontracting decisions without a consent right. - Move here if the counterparty insists on advance awareness but is willing to forgo a consent right. - Retain the no-consent standard; notice is not the same as approval. - Counterparty may push for a consent right—this is the next concession point in Fallback 2."
+        },
+        {
+          "order": 2,
+          "instruction": "Provider may subcontract the Services with Client's prior written consent, which shall not be unreasonably withheld or delayed. Provider remains responsible for the performance of all subcontracted Services.",
+          "description": "- This grants the client a consent right but qualifies it with \"not unreasonably withheld or delayed.\" - Use only when the counterparty firmly requires a consent right and you have secured the reasonableness qualifier. - If counterparty demands unqualified consent (i.e., sole discretion to withhold), escalate. - Ensure the reasonableness qualifier is explicit; without it, the client could block operationally critical subcontracting for pretextual reasons."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-WARR-01",
+      "title": "Warranties",
+      "priority": "Medium",
+      "instruction": "Each Party represents and warrants that it has and shall maintain all rights, licenses, permissions, and consents necessary to enter into and perform its obligations under this Agreement. Provider represents and warrants that the Services will be delivered in a professional and workmanlike manner and in accordance with the terms of the Agreement, utilizing all reasonable skill and care. Client represents and warrants that it shall comply with all laws applicable to its obligations under this Agreement, including its use of the Services, Deliverables, and any Third-Party Offerings, and its disclosure of Personal Data to Provider.",
+      "description": "Warranty provisions define the service-quality standard and mutual representations that underpin the agreement. Both MSAs include mutual authority warranties; the CDI MSA adds a professional-and-workmanlike standard for services, and the client compliance-with-laws warranty.",
+      "guidance": "- Use this position to set a defensible service-quality standard (\"professional and workmanlike\" combined with \"reasonable skill and care\") while securing valuable client representations. - The client compliance-with-laws warranty shifts liability for illegal use of the services to the client. - The mutual authority warranty is market-standard and rarely contested. - Counterparties may push for SLA-style performance guarantees or result-based warranties; resist at the MSA level and negotiate SLAs in the SOW. - If the counterparty demands a warranty of non-infringement, address it through the indemnification clause rather than expanding the warranty.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Each Party warrants that it has all necessary licenses and consents to enter into and perform this Agreement. Provider warrants that the Services will be delivered utilizing all reasonable skill and care. Client warrants that it shall comply with all applicable laws in connection with its obligations under this Agreement.",
+          "description": "- This removes the \"professional and workmanlike\" standard, relying solely on \"reasonable skill and care,\" which is a slightly lower standard. - Move here if the counterparty objects to \"professional and workmanlike\" as implying specific industry certifications. - Retain the client compliance-with-laws warranty as non-negotiable. - Counterparty may push for result-based warranties; redirect to SOW-level SLAs."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-WARR-02",
+      "title": "Warranty Disclaimers",
+      "priority": "High",
+      "instruction": "EXCEPT FOR THE EXPRESS WARRANTIES STATED IN THIS AGREEMENT, PROVIDER DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ALL WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR A PARTICULAR PURPOSE. PROVIDER DOES NOT WARRANT THAT THE SERVICES WILL BE UNINTERRUPTED OR ERROR-FREE. If a warranty, condition, or guarantee is implied by applicable consumer protection legislation that may not be excluded, restricted, or modified by agreement, Provider's liability for any breach of such implied warranty is limited solely to the re-supply of the relevant Service or the payment to Client of the cost of having the Service supplied again, at Provider's election.",
+      "description": "Warranty disclaimers limit provider exposure by excluding implied warranties beyond those expressly granted, including merchantability, fitness, and non-infringement. The CDI MSA provides a broad all-caps disclaimer; the Interactive MSA limits implied warranty remedies to re-supply or cost of re-supply.",
+      "guidance": "- Use this position to combine the broadest possible implied-warranty disclaimer with a statutory-minimum remedy limiter for jurisdictions where full exclusion is prohibited. - All-caps formatting for the disclaimer is legally required under UCC § 2-316 to disclaim the implied warranty of merchantability. - The statutory-minimum limiter ensures compliance with jurisdictions (including Australia and certain U.S. states) that prohibit full exclusion of consumer-protection implied warranties. - Counterparties may request the addition of specific warranties (e.g., title, non-infringement); evaluate whether those should be addressed through indemnification rather than warranty. - Ensure this clause is read together with the Warranties clause (Clause 21) so the express warranties are clear.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "EXCEPT FOR THE EXPRESS WARRANTIES STATED IN THIS AGREEMENT, PROVIDER DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ALL WARRANTIES OF NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR A PARTICULAR PURPOSE.",
+          "description": "- This removes the statutory-minimum remedy limiter, which may be appropriate in jurisdictions where consumer-protection implied warranties are fully excludable. - Move here if the counterparty objects to the re-supply remedy limiter as an additional limitation beyond the standard disclaimer. - The all-caps formatting must be retained for UCC compliance. - If counterparty demands removal of the disclaimer entirely, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-INDM-01",
+      "title": "Indemnification",
+      "priority": "High",
+      "instruction": "Provider shall indemnify, defend, and hold harmless Client, its officers, directors, employees, and authorized representatives from and against any third-party claims, actions, damages, losses, liabilities, judgments, settlements, costs, expenses, and fees (including reasonable attorneys' fees) arising out of or related to: (a) Provider's knowing infringement of a U.S. patent or registered copyright in the performance of the Services or creation of Deliverables; or (b) Provider's gross negligence or willful misconduct. Client shall indemnify, defend, and hold harmless Provider, its officers, directors, employees, and authorized representatives from and against any third-party claims, actions, damages, losses, liabilities, judgments, settlements, costs, expenses, and fees (including reasonable attorneys' fees) arising out of or related to: (a) a material breach of the Agreement by Client, including any representations or warranties herein; (b) Client's infringement of any third party's intellectual or proprietary rights resulting from information or materials provided by Client, Provider's compliance with Client's instructions or specifications, or Client's combination of Deliverables with materials not provided by Provider; (c) Client's gross negligence or willful misconduct; (d) unauthorized access to Client Data that results in the compromise of unencrypted Client Data, to the extent such access or compromise was caused by Client's failure to comply with its obligations under this Agreement; or (e) fraudulent acts or omissions of Client, its officers, employees, or agents. The Indemnifier's liability is reduced to the extent the Indemnified Party caused or contributed to the event giving rise to the indemnity.",
+      "description": "Indemnification provisions allocate loss for third-party claims and define the triggers that create an indemnity obligation. The Interactive MSA provides broad mutual indemnification (breach, IP infringement, fraud, data breach); the CDI MSA limits provider indemnification to knowing IP infringement and gross negligence/willful misconduct while broadening client indemnification.",
+      "guidance": "- Use this position to establish the most provider-protective indemnification framework: narrow provider triggers (knowing IP infringement and gross negligence/willful misconduct only) with broad client triggers (breach, IP infringement, gross negligence, data compromise, fraud). - The \"knowing\" qualifier on IP infringement limits provider exposure to deliberate infringement, not inadvertent use. - The contributory-fault reduction is a critical provider protection—it prevents the client from recovering full indemnity when its own conduct contributed to the loss. - Counterparties will strongly resist the asymmetry; be prepared to explain that the provider's exposure is already limited by the liability cap, while client-side triggers reflect risks within the client's control. - If counterparty demands mutual broad-form indemnification (including provider breach), move to Fallback 1.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Each Party (the \"Indemnifier\") shall indemnify, defend, and hold harmless the other Party (the \"Indemnified Party\") from and against any third-party claims, damages, losses, and reasonable attorneys' fees arising out of: (a) a material breach of the Agreement by the Indemnifier; (b) the Indemnifier's infringement of any third party's Intellectual Property; (c) fraudulent acts or omissions of the Indemnifier; or (d) where Provider is the Indemnifier, unauthorized access to Client Data resulting in the compromise of unencrypted Client Data to the extent caused by Provider's failure to comply with its security obligations. The Indemnifier's liability is reduced to the extent the Indemnified Party caused or contributed to the loss.",
+          "description": "- This broadens provider triggers to include material breach and removes the \"knowing\" qualifier on IP infringement, creating a substantially mutual indemnification framework. - Move here only if the counterparty firmly rejects the asymmetric preferred position as commercially unreasonable. - Retain the contributory-fault reduction and the data-breach trigger limitation (unencrypted data + provider fault) as non-negotiable. - Counterparty may push to remove the contributory-fault reduction; escalate before conceding."
+        },
+        {
+          "order": 2,
+          "instruction": "Each Party shall indemnify and hold harmless the other Party from and against any third-party claims, damages, losses, and reasonable attorneys' fees arising out of: (a) a material breach of the Agreement by the Indemnifier; or (b) the Indemnifier's infringement of any third party's Intellectual Property. The Indemnifier's liability is reduced to the extent the Indemnified Party caused or contributed to the loss.",
+          "description": "- This removes the fraud, data-breach, and gross negligence triggers, leaving only material breach and IP infringement as mutual indemnification events. - Use only when the counterparty rejects both the preferred and Fallback 1 structures as too complex. - Retain the contributory-fault reduction as the last provider protection. - If counterparty demands uncapped indemnification or removal of contributory fault, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-INDM-02",
+      "title": "Indemnification Procedures",
+      "priority": "Medium",
+      "instruction": "In the event that an Indemnified Party receives a claim or notice of suit likely to give rise to indemnification, the Indemnified Party shall promptly give the Indemnifier written notice thereof. Upon receiving such notice, the Indemnifier agrees to assume the defense of the Indemnified Party in connection with such claim. The Indemnified Party shall have the right to have counsel of its own choosing participate in the defense at the Indemnified Party's sole expense. The Indemnified Party shall provide the Indemnifier with such assistance as the Indemnifier may reasonably request, at the Indemnifier's expense. The Indemnified Party shall not settle or attempt to settle any claim for which the Indemnifier is providing indemnification without the Indemnifier's prior written consent. With respect to any claim alleging Provider's infringement of a U.S. patent or registered copyright (\"Indemnified IP Claim\"), if such claim has occurred or in Provider's reasonable determination is likely to occur, Provider may, at its option: (a) obtain for Client the right to continue using the affected Services or Deliverables; (b) replace or modify the affected Services or Deliverables to avoid the claim; or (c) if the foregoing remedies are not available on commercially reasonable terms, terminate the affected Statement of Work and refund a pro-rata portion of any prepaid fees for the infringing Services or Deliverables. Provider's obligation to indemnify Client with respect to Indemnified IP Claims shall not apply to the extent any alleged infringement results from: (i) information or materials provided by Client; (ii) Provider's compliance with Client's instructions or specifications; or (iii) Client's combination of Deliverables with materials not provided by Provider.",
+      "description": "Indemnification procedures govern notice, defense control, cooperation, and settlement authority, directly affecting the practical enforceability of the indemnity. The CDI MSA provides detailed procedural requirements; the Interactive MSA is silent on procedure.",
+      "guidance": "- Use this position to establish clear procedural requirements that protect the Indemnifier's ability to control the defense and settlement of claims. - The settlement-consent restriction prevents the Indemnified Party from entering into unfavorable settlements that bind the Indemnifier. - The IP-mitigation options (procure rights, modify, or terminate-and-refund) give the provider flexibility to resolve IP claims without unlimited liability. - The IP-claim carve-outs for client-caused infringement are essential—without them, the provider could be indemnifying the client for the client's own IP violations. - Counterparties may push for the Indemnified Party to have unilateral settlement authority; resist, as this eliminates the Indemnifier's ability to manage exposure.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "The Indemnified Party shall promptly notify the Indemnifier of any claim likely to give rise to indemnification. The Indemnifier shall assume the defense, and the Indemnified Party may participate at its own expense. The Indemnified Party shall not settle any claim without the Indemnifier's prior written consent. The Indemnified Party shall provide reasonable cooperation at the Indemnifier's expense.",
+          "description": "- This removes the IP-mitigation options and IP-claim carve-outs, simplifying the clause but reducing provider flexibility in resolving IP claims. - Move here if the counterparty objects to the IP-specific mitigation and carve-out provisions as overly favorable to the provider. - Retain the settlement-consent restriction and Indemnifier defense control as non-negotiable. - If counterparty demands Indemnified Party settlement authority, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-LIAB-01",
+      "title": "Limitation of Liability",
+      "priority": "High",
+      "instruction": "A Party's aggregate liability to the other Party for all proven loss and damage arising from any breach of the Agreement, or any claim under common law or tort (including negligence), shall not exceed the total amount paid by Client to Provider under the relevant Statement of Work during the six (6) months immediately preceding the date of the claiming Party's loss. This limitation applies regardless of the form of action, whether in contract, tort, strict liability, or otherwise. This limitation does not apply to: (a) obligations under the Indemnification clause; (b) liability for personal injury or death; (c) liability for willful misconduct or fraud; or (d) Client's payment obligations for Service Fees and other amounts due under the Agreement.",
+      "description": "The liability cap defines maximum aggregate exposure and is typically the most heavily negotiated provision in any MSA. The Interactive MSA caps liability at 12 months of fees under the breached SOW; the CDI MSA caps at 6 months of fees under the relevant SOW.",
+      "guidance": "- Use the 6-month lookback period as the preferred position because it represents the lowest provider exposure supported by the source agreements. - The express carve-outs for indemnification, personal injury/death, willful misconduct/fraud, and payment obligations are market-standard exceptions that counterparties expect. - Counterparties will push for a 12-month or annual-fee cap; Fallback 1 offers this concession. - The per-SOW cap (rather than per-Agreement) limits exposure to the specific engagement where the breach occurred, preventing a small-SOW breach from triggering an Agreement-wide cap. - If counterparty demands an uncapped liability provision, escalate immediately.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "A Party's aggregate liability to the other Party for all proven loss and damage arising from any breach of the Agreement or any claim in tort shall not exceed the total amount of Service Fees payable by Client under the relevant Statement of Work during the twelve (12) months immediately preceding the date of the claiming Party's loss. This limitation does not apply to obligations under the Indemnification clause, liability for personal injury or death, willful misconduct, fraud, or Client's payment obligations.",
+          "description": "- This doubles the lookback period from 6 to 12 months, aligning with the Interactive MSA standard and common market expectations. - Move here when the counterparty firmly rejects the 6-month cap as commercially unreasonable. - Retain the per-SOW cap and the listed carve-outs as non-negotiable. - Counterparty may push for an Agreement-wide (rather than per-SOW) cap or a multiple of annual fees; evaluate based on portfolio risk before conceding."
+        },
+        {
+          "order": 2,
+          "instruction": "A Party's aggregate liability to the other Party for all claims arising under the Agreement shall not exceed the total amount of Service Fees paid and payable by Client under the Agreement during the twelve (12) months immediately preceding the date of the claiming Party's loss. This limitation does not apply to indemnification obligations, personal injury or death, willful misconduct, fraud, or Client's payment obligations.",
+          "description": "- This shifts the cap from per-SOW to Agreement-wide, which increases provider exposure across the entire client relationship. - Use only when the counterparty refuses the per-SOW limitation and you have compensating protections (e.g., strong consequential-damages exclusion, narrow indemnity triggers). - The 12-month Agreement-wide cap is the floor; if counterparty demands a higher multiple or uncapped liability, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-LIAB-02",
+      "title": "Exclusion of Consequential Damages",
+      "priority": "High",
+      "instruction": "TO THE EXTENT PERMITTED BY LAW, NEITHER PARTY, NOR ANY OF ITS OFFICERS, EMPLOYEES, AGENTS, OR CONTRACTORS, SHALL BE LIABLE TO THE OTHER PARTY FOR ANY INCIDENTAL, SPECIAL, INDIRECT, PUNITIVE, OR CONSEQUENTIAL DAMAGES ARISING OUT OF OR IN CONNECTION WITH THE AGREEMENT, REGARDLESS OF THE FORM OF ACTION AND WHETHER OR NOT SUCH PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. FOR THE PURPOSES OF THIS CLAUSE, AND WITHOUT LIMITATION, THE FOLLOWING ARE DEEMED TO BE DAMAGES OF A CONSEQUENTIAL NATURE: DOWNTIME COSTS, LOST PROFITS, LOST REVENUE, LOST REPUTATION, LOSS OF USE, LOSS OF GOODWILL, LOSS OF DATA, AND FAILURE TO REALIZE ANTICIPATED SAVINGS.",
+      "description": "The consequential-damages exclusion is the companion protection to the liability cap and prevents open-ended exposure to indirect losses. Both MSAs exclude indirect, special, consequential, and punitive damages; the Interactive MSA adds an enumerated list of deemed-consequential damages.",
+      "guidance": "- Use this position in every initial draft to ensure the broadest possible consequential-damages exclusion with an enumerated deeming provision. - The deeming provision is critical: it preemptively classifies commonly claimed losses (lost profits, lost revenue, lost reputation) as consequential, reducing litigation risk over whether a particular loss type is \"direct\" or \"consequential.\" - All-caps formatting reinforces enforceability and conspicuousness. - Counterparties may seek carve-outs for specific damages types (e.g., lost profits from service outages); resist carve-outs that would swallow the exclusion. - If the counterparty demands a mutual carve-out for willful breach or gross negligence, evaluate as a potential concession in exchange for retaining the deeming provision.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "NEITHER PARTY SHALL BE LIABLE TO THE OTHER FOR ANY SPECIAL, INDIRECT, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR LOST PROFITS, EVEN IF SUCH PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.",
+          "description": "- This removes the detailed deeming provision and the enumerated list, relying on the standard category labels. - Move here if the counterparty objects to the enumerated list as overreaching. - Without the deeming provision, there is greater risk that a court could characterize certain losses (e.g., downtime costs) as direct rather than consequential; accept this trade-off only when the liability cap is sufficiently protective. - Retain \"lost profits\" as an explicitly excluded category."
+        },
+        {
+          "order": 2,
+          "instruction": "NEITHER PARTY SHALL BE LIABLE TO THE OTHER FOR ANY INDIRECT OR CONSEQUENTIAL DAMAGES ARISING UNDER THE AGREEMENT. THIS EXCLUSION SHALL NOT APPLY TO DAMAGES ARISING FROM A PARTY'S WILLFUL MISCONDUCT OR FRAUD.",
+          "description": "- This adds a carve-out for willful misconduct and fraud, which is a common counterparty request. - Use only when the counterparty firmly requires an exception for intentional conduct. - The carve-out is limited to willful misconduct and fraud—do not extend it to gross negligence or breach of confidentiality without escalation. - If counterparty demands broader carve-outs, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-FM-01",
+      "title": "Force Majeure",
+      "priority": "Medium",
+      "instruction": "Neither Party shall be responsible for any delays or errors in its performance, or non-performance of its obligations under the Agreement (except for payment obligations), due to a Force Majeure Event. \"Force Majeure Event\" means any circumstance beyond the reasonable control of a Party, including natural disaster, fire, flood, earthquake, storm, explosion, epidemic, pandemic, industrial dispute, labor strike, power failure, act of a public enemy, acts of terrorism, nation-state cyberattack, ransomware attack, riot, sabotage, acts of God, acts or omissions of any governmental authority, delays in transportation or deliveries of supplies or materials, or any other events beyond the reasonable control of the affected Party. If a Force Majeure Event continues for more than sixty (60) days, either Party may terminate the Agreement by written notice to the other Party, without affecting the accrued rights and obligations of the Parties as of the date of termination.",
+      "description": "Force majeure provisions excuse non-performance for events beyond reasonable control. Both MSAs exclude payment obligations from force majeure relief; the Interactive MSA provides a mutual termination right after 60 days; the CDI MSA applies force majeure only to the provider.",
+      "guidance": "- Use this position to ensure mutual force majeure relief with a comprehensive list of triggering events, including modern threats (cyberattack, ransomware, pandemic). - The payment-obligation exclusion is essential: force majeure should never excuse the client's obligation to pay for services already rendered. - The 60-day termination trigger provides a definitive exit mechanism, preventing indefinite contractual limbo. - Counterparties may push for a shorter termination trigger (e.g., 30 days); evaluate based on the nature of the services and the provider's recovery capabilities. - The enumerated list should be treated as illustrative, not exhaustive; the catch-all \"beyond reasonable control\" language provides necessary flexibility.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Neither Party shall be liable for delays or failures to perform its obligations (except payment obligations) due to circumstances beyond its reasonable control, including natural disaster, pandemic, act of terrorism, cyberattack, labor strike, power failure, or governmental action. If such circumstances continue for more than sixty (60) days, either Party may terminate the affected Statement of Work by written notice.",
+          "description": "- This limits termination to the affected SOW rather than the entire Agreement, preserving the broader relationship. - Move here if the counterparty objects to Agreement-level termination for force majeure events affecting only one engagement. - Retain the payment-obligation exclusion and 60-day trigger as non-negotiable. - If counterparty demands removal of the termination right entirely, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-DISP-01",
+      "title": "Dispute Resolution",
+      "priority": "Medium",
+      "instruction": "Neither Party shall commence court proceedings against the other Party under or in connection with the Agreement unless it has first attempted to resolve the dispute under this clause (subject to the exception below). A Party claiming that a dispute has arisen shall give the other Party written notice setting out details of the dispute (\"Dispute Notice\"). Within five (5) business days after the Dispute Notice (or such longer period as the Parties may agree in writing), designated representatives of the Parties shall meet and use reasonable endeavors to resolve the dispute. If the dispute is not resolved within that period, the Chief Financial Officers (or equivalent senior executives) of the Parties shall meet and use reasonable endeavors to resolve the dispute within ten (10) business days after the date of the Dispute Notice. If the dispute is not resolved within fifteen (15) business days after the date of the Dispute Notice, either Party may commence legal proceedings. This clause does not apply where urgent interlocutory or injunctive relief is required, or where the dispute relates to undisputed amounts not paid by Client.",
+      "description": "A tiered internal escalation procedure reduces litigation costs and promotes commercial resolution. Only the Interactive MSA provides a structured dispute-resolution process; the CDI MSA is silent.",
+      "guidance": "- Use this position to create a structured, time-limited escalation process that channels disputes to senior leadership before litigation. - The 15-business-day total timeline prevents indefinite negotiation while providing meaningful opportunity for resolution. - The urgent-relief carve-out is essential to preserve the provider's ability to seek injunctive relief for IP misuse, data breaches, or other time-sensitive matters. - The undisputed-payment carve-out ensures collection actions are not delayed by the escalation process. - Counterparties may push for mandatory mediation or arbitration; evaluate based on deal size and relationship dynamics before conceding.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Before commencing any legal proceedings arising under or in connection with the Agreement, the Parties shall first attempt in good faith to resolve the dispute through direct negotiation between senior executives of each Party for a period of not less than thirty (30) days following written notice of the dispute. This requirement does not apply where urgent injunctive or interlocutory relief is sought.",
+          "description": "- This extends the negotiation period to 30 days and removes the structured two-tier escalation, relying on a simpler good-faith negotiation obligation. - Move here if the counterparty objects to the formality of the two-tier process or the specific executive-level designation. - Retain the urgent-relief carve-out as non-negotiable. - Counterparty may push for mandatory mediation; negotiate mediation only in the SOW for high-value engagements, not at the MSA level."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-ASGN-01",
+      "title": "Assignment",
+      "priority": "High",
+      "instruction": "Neither Party may assign or novate the Agreement or any of its rights or obligations hereunder without the prior written consent of the other Party, such consent not to be unreasonably withheld. Notwithstanding the foregoing, Provider may assign or otherwise transfer its rights, interests, and obligations under the Agreement without the consent of Client in the event of: (a) a change in control of fifty percent (50%) or more of the equity of Provider; (b) the sale of substantially all the assets of Provider; or (c) the restructuring or reorganization of Provider or its affiliate entities. The Agreement shall be binding upon and inure to the benefit of the Parties, their successors, and permitted assigns.",
+      "description": "Assignment provisions control whether and how the agreement can be transferred, with change-of-control carve-outs directly affecting M&A flexibility. The CDI MSA permits provider assignment without client consent in a change of control, sale of assets, or restructuring; the Interactive MSA requires mutual consent for all assignments.",
+      "guidance": "- Use this position to preserve the provider's M&A flexibility while requiring client consent for client-side assignments. - The change-of-control, asset-sale, and restructuring carve-outs are critical for provider exit transactions and should be treated as non-negotiable. - The \"not unreasonably withheld\" qualifier on the general consent requirement prevents either party from using the assignment restriction as a hostage provision. - Counterparties will frequently demand the same carve-outs for their own M&A activity; evaluate whether granting mutual carve-outs is acceptable based on the client's industry and competitive landscape. - If the counterparty demands an anti-assignment provision without any carve-outs, escalate.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Neither Party may assign the Agreement without the prior written consent of the other Party, such consent not to be unreasonably withheld. Either Party may assign the Agreement without the other Party's consent in connection with a merger, acquisition, or sale of substantially all of its assets.",
+          "description": "- This grants mutual change-of-control carve-outs, which reduces the asymmetry of the preferred position. - Move here if the counterparty demands reciprocal M&A flexibility. - Retain the \"not unreasonably withheld\" qualifier on the general consent requirement. - Ensure the carve-out does not extend to partial asset sales or divisional spin-offs—limit to \"substantially all assets.\""
+        },
+        {
+          "order": 2,
+          "instruction": "Neither Party may assign the Agreement without the prior written consent of the other Party, such consent not to be unreasonably withheld or delayed.",
+          "description": "- This removes all change-of-control carve-outs, requiring consent for every assignment including M&A transactions. - Use only when the counterparty absolutely refuses any carve-out and you have confirmed that the provider's M&A risk is manageable. - Adding \"or delayed\" provides additional protection against passive blocking. - If the counterparty demands sole-discretion consent (removing \"not unreasonably withheld\"), escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-LAW-01",
+      "title": "Governing Law and Venue",
+      "priority": "High",
+      "instruction": "The Agreement, including its formation, performance, enforcement, and termination, and all aspects of the Parties' relationship hereunder, shall be governed by the laws of the State of California, without reference to principles of conflicts of law. The Parties irrevocably submit to the exclusive jurisdiction and venue of the state and federal courts located in the County of [Provider's County], State of California, and waive any objection based on forum non conveniens.",
+      "description": "Governing law and venue determine the substantive rules and courts that will apply to disputes, directly affecting enforceability of key provider protections. The Interactive MSA specifies Victoria, Australia; the CDI MSA specifies New York with federal and state venue selection and forum non conveniens waiver.",
+      "guidance": "- Use this position to establish California as the governing jurisdiction, aligning with the playbook's designated jurisdiction and the provider's operational preferences. - Exclusive (rather than non-exclusive) jurisdiction concentrates litigation in a forum familiar to the provider and prevents the counterparty from forum-shopping. - The forum non conveniens waiver is a powerful tool that prevents the counterparty from challenging venue; this comes directly from the CDI MSA pattern. - Counterparties may push for their home jurisdiction or a neutral forum; the first concession is moving from exclusive to non-exclusive jurisdiction. - Ensure the conflicts-of-law exclusion is retained to prevent renvoi that could undermine the chosen governing law.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "The Agreement shall be governed by the laws of the State of California, without reference to principles of conflicts of law. The Parties submit to the non-exclusive jurisdiction of the state and federal courts located in the State of California.",
+          "description": "- This moves from exclusive to non-exclusive jurisdiction, giving the counterparty the ability to file in its home courts. - Move here if the counterparty objects to exclusive California venue. - Retain California governing law as non-negotiable at this fallback level. - Counterparty may push for its own state's law; escalate before conceding governing law."
+        },
+        {
+          "order": 2,
+          "instruction": "The Agreement shall be governed by the laws of the State of [To be negotiated], without reference to principles of conflicts of law. The Parties submit to the non-exclusive jurisdiction of the state and federal courts located in the State of [To be negotiated].",
+          "description": "- This leaves governing law and venue open for negotiation, which should be used only when the counterparty has categorically refused California and you need flexibility to close the deal. - Use this as a framework for jurisdiction-specific negotiation; prefer a commercially reasonable state with well-developed contract law (e.g., New York, Delaware). - Do not agree to a jurisdiction unfamiliar to the provider's counsel without legal review. - If no agreement can be reached on governing law, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-NSOL-01",
+      "title": "Non-Solicitation",
+      "priority": "Medium",
+      "instruction": "During the Term and for a period of one (1) year after the termination or expiration of the Agreement, neither Party shall employ, solicit, or offer employment, either directly or indirectly (including without limitation through the use of any third party), to any employee of the other Party, without the prior written consent of the other Party; provided, however, that nothing herein shall prohibit either Party from hiring employees of the other Party if such employees initiate contact with the hiring Party or respond to a general employment advertisement or posting of the hiring Party.",
+      "description": "Non-solicitation covenants protect both parties' workforce investments during and after the engagement. Only the CDI MSA addresses this, with a mutual 1-year post-termination restriction and a general-advertisement exception.",
+      "guidance": "- Use this position to protect the provider's specialized workforce from targeted poaching by the client during and after the engagement. - The 1-year post-termination period is commercially reasonable and enforceable in most jurisdictions. - The general-advertisement and employee-initiated-contact exceptions are essential for enforceability—without them, courts may view the restriction as an unreasonable restraint on employee mobility. - Note that California Business & Professions Code § 16600 generally voids non-compete agreements; however, non-solicitation provisions restricting employer-to-employer solicitation (as opposed to employee mobility) are distinguishable, though enforceability should be monitored. - Counterparties rarely contest mutual non-solicitation with these exceptions; if they do, the exceptions are the concession point.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "During the Term and for a period of one (1) year after termination, neither Party shall directly solicit for employment any employee of the other Party who was materially involved in the performance of Services under this Agreement, without the other Party's prior written consent. General employment advertisements and employee-initiated contact are not considered solicitation.",
+          "description": "- This narrows the restriction to employees \"materially involved\" in the engagement, reducing the scope but maintaining the core protection. - Move here if the counterparty objects to the breadth of the preferred position as covering all employees. - Retain the 1-year post-termination period and the general-advertisement exception. - If counterparty seeks to eliminate the post-termination period entirely, escalate given the California-specific enforceability considerations."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-GEN-01",
+      "title": "Notices",
+      "priority": "Low",
+      "instruction": "Except as otherwise provided in the Agreement, all notices, demands, or requests required or permitted under the Agreement shall be in writing and in English and shall be deemed duly given: (a) on the date delivered if delivered in person; (b) on the date sent if sent via email to the email address specified below; (c) on the date delivered by a nationally recognized courier service; or (d) on the third (3rd) business day after deposit in the United States Mail, postage prepaid, via Certified Mail, return receipt requested. Each Party shall specify its notice address and email address in the applicable Statement of Work or as otherwise communicated in writing. Either Party may change its notice address by providing written notice to the other Party in accordance with this clause.",
+      "description": "Notice provisions define the mechanics for formal communications and are rarely a material negotiation point. Both MSAs require written notice and permit delivery by email and post.",
+      "guidance": "- Use this position to establish clear deemed-delivery rules that include modern delivery methods (email) alongside traditional methods. - Email notice is essential for operational efficiency; without it, time-sensitive notices (e.g., breach cure, termination) could be delayed. - The \"in English\" requirement prevents notice disputes in multi-jurisdictional engagements. - Counterparties rarely contest notice provisions; if they do, the deemed-delivery timing for email is the typical point of discussion. - Ensure each SOW specifies the notice addresses for both parties.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "All notices under the Agreement shall be in legible writing and in English and may be delivered by hand, post, electronic mail, or courier service to the address specified by the receiving Party.",
+          "description": "- This simplifies the clause by removing deemed-delivery timing rules, relying on general principles of receipt. - Move here if the counterparty objects to specific deemed-delivery dates, particularly for email. - Retain the written-and-English requirement."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-GEN-02",
+      "title": "Amendment and Variation",
+      "priority": "High",
+      "instruction": "Provider may vary this Agreement at any time, provided that Provider notifies Client of any proposed material variation in writing at least thirty (30) days in advance and posts an updated version at a URL designated by Provider. The variation shall apply from the version date stated on the varied Agreement, and by continuing to use the Services or signing a Statement of Work after that date, Client agrees to the varied Agreement. If the proposed variation materially and adversely impacts Client's rights or obligations (including through the imposition of or increase in any fee or charge beyond the annual adjustment provided in the Price Adjustment clause, or by amending the Fees and Invoicing clause, but excluding changes required by law or regulatory bodies), Client may elect to remain on the then-current version of this Agreement by giving fourteen (14) days' written notice to Provider within thirty (30) days of Provider's notification. Where this election is made, the Parties shall sign an executable copy of the last agreed Agreement.",
+      "description": "Amendment provisions control whether changes require mutual consent or can be made unilaterally. The Interactive MSA permits unilateral provider variation with 30-day notice and a client opt-out right; the CDI MSA requires mutual written consent.",
+      "guidance": "- Use this position to preserve maximum provider flexibility to update MSA terms as business requirements evolve, while providing the client with a meaningful opt-out right for materially adverse changes. - The 30-day advance notice and opt-out mechanism balances provider agility with client protection. - The opt-out right is the key counterparty safeguard—without it, the unilateral variation right would be commercially unacceptable to most clients. - Counterparties will strongly resist unilateral variation; be prepared to explain the opt-out mechanism in detail. - The carve-out for changes required by law ensures regulatory compliance updates are not blocked by client opt-outs.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "This Agreement may be amended or modified only by a writing that (a) specifically references this Agreement, (b) is signed by authorized representatives of both Parties, and (c) explicitly identifies the provisions being amended. No other conduct, including continued use of Services, shall constitute an amendment.",
+          "description": "- This moves to the mutual-written-consent standard, which is the CDI MSA approach and the market default. - Move here if the counterparty categorically rejects the unilateral-variation mechanism. - The requirement for specific reference and identification of amended provisions prevents arguments that informal communications constitute amendments. - This is generally the final acceptable position; further concessions (e.g., oral amendments) should be escalated."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-GEN-03",
+      "title": "Entire Agreement",
+      "priority": "Low",
+      "instruction": "This Agreement, together with all Statements of Work, the DPA (if applicable), and any schedules or supplemental terms incorporated by reference, constitutes the entire agreement between the Parties with respect to the subject matter hereof and supersedes all prior communications, agreements, proposals, work orders, or correspondence between the Parties. Each Party, along with its respective legal counsel, has had the opportunity to review and negotiate this Agreement. Accordingly, in the event of any ambiguity, such ambiguity shall not be construed in favor of or against either Party. The Agreement prevails over any terms and conditions contained in any Client documentation, including Client purchase orders or other trade documentation. There are no understandings, representations, or agreements other than those set forth herein and in the applicable Statements of Work.",
+      "description": "The entire-agreement clause prevents reliance on extrinsic representations and is a standard boilerplate provision. Both MSAs include comprehensive integration clauses that supersede prior communications.",
+      "guidance": "- Use this position to incorporate the mutual-drafting presumption (no contra proferentem) and the express override of client procurement documentation. - The mutual-drafting provision protects the provider against the argument that ambiguities should be construed against the drafter. - The client-documentation override reinforces the scope-of-services hierarchy established in Clause 1. - Counterparties rarely contest entire-agreement provisions substantively; if they do, the mutual-drafting presumption is the typical point of discussion. - Ensure all intended supplemental documents (DPA, schedules, SOWs) are explicitly referenced.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "This Agreement, together with all Statements of Work and any schedules incorporated by reference, constitutes the entire agreement between the Parties and supersedes all prior communications.",
+          "description": "- This removes the mutual-drafting presumption and the client-documentation override. - Move here only if the counterparty objects to the mutual-drafting provision. - Retain the supersession of prior communications as the core element."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-GEN-04",
+      "title": "Severability",
+      "priority": "Low",
+      "instruction": "If any term or provision of the Agreement is declared invalid or unenforceable by a court of competent jurisdiction, the remaining terms and provisions shall remain unimpaired and in full force and effect. The invalid or unenforceable term shall be replaced by a valid and enforceable provision that most nearly fulfills the Parties' intention underlying the invalid or unenforceable provision.",
+      "description": "Severability clauses preserve the remainder of the agreement if a provision is found unenforceable. Both MSAs include standard severability provisions.",
+      "guidance": "- Use this position to include the reformation element, which directs a court to replace an invalid term with the closest enforceable equivalent rather than simply striking it. - The reformation element provides additional protection for heavily negotiated provisions (e.g., non-solicitation, liability cap) that might be narrowed rather than voided. - This is standard boilerplate and rarely negotiated. - If the counterparty objects to the reformation element, move to Fallback 1.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "If anything in the Agreement is unenforceable or invalid, it is severed and the rest of the Agreement remains in force.",
+          "description": "- This removes the reformation element, relying on simple severance without replacement. - Move here if the counterparty objects to courts rewriting contract terms. - This is a minimal-risk concession."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-GEN-05",
+      "title": "Waiver",
+      "priority": "Low",
+      "instruction": "No provision of the Agreement may be waived except with the written consent of the waiving Party, which consent shall specifically refer to the provision being waived and explicitly state such waiver. No delay or failure in exercising any right hereunder, and no partial or single exercise thereof, shall be deemed to constitute a waiver of such right or any other rights hereunder. No consent to a breach of any express or implied term shall constitute a consent to any prior or subsequent breach. A waiver must be signed by the party giving the waiver.",
+      "description": "Waiver provisions ensure that a party's failure to enforce a right does not constitute abandonment of that right. Both MSAs require waivers to be in writing.",
+      "guidance": "- Use this position to establish the most protective waiver framework: written, signed, specific, and non-precedential. - The specificity requirement prevents arguments that a general tolerance of non-compliance constitutes a waiver of specific rights. - The no-prior-or-subsequent-breach provision prevents a single accommodation from being treated as a pattern of acquiescence. - This is standard boilerplate and rarely contested.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "No waiver of any provision of this Agreement shall be effective unless in writing and signed by the waiving Party. No failure to exercise, or delay in exercising, any right shall operate as a waiver.",
+          "description": "- This simplifies the clause by removing the specificity and no-prior-or-subsequent-breach provisions. - Move here if the counterparty finds the preferred position overly detailed for boilerplate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-FEES-05",
+      "title": "No Set-Off",
+      "priority": "High",
+      "instruction": "Client does not have any right to set off amounts it owes Provider against any amounts owed by Provider to Client, including the amount of any claim that Client has or may have against Provider.",
+      "description": "A no-set-off provision prevents the client from deducting alleged counterclaims from amounts owed to the provider, directly protecting provider cash flow. Only the Interactive MSA addresses this.",
+      "guidance": "- Use this position in every initial draft to ensure the provider receives full payment regardless of any counterclaims the client may assert. - Without a no-set-off clause, the client could unilaterally withhold payment based on disputed or unproven claims, disrupting provider cash flow. - This clause works in tandem with the Invoice Dispute Procedure (Clause 8) and Suspension of Services (Clause 6) to create a comprehensive payment-protection framework. - Counterparties may argue that set-off is a basic equitable right; respond that the invoice-dispute procedure provides an adequate mechanism for resolving billing issues without self-help deductions. - If the counterparty demands removal of the no-set-off provision, escalate.",
+      "fallbacks": []
+    },
+    {
+      "rule_id": "MSA-GEN-06",
+      "title": "Survival",
+      "priority": "Medium",
+      "instruction": "The following provisions of the Agreement shall survive termination or expiration for any reason: Definitions, Third-Party Software terms, Fees and Payment, Post-Termination Obligations, Intellectual Property, Confidentiality, Warranties and Disclaimers, Non-Solicitation, Indemnification, Limitation of Liability, and General Provisions (including Governing Law, Severability, and Assignment). In addition, any provision that is intended to have, or is capable of having, effect after expiration or termination of the Agreement shall remain in full force and effect.",
+      "description": "Survival provisions ensure key obligations continue after termination. The Interactive MSA uses a descriptive approach (provisions \"intended to have effect\" survive); the CDI MSA enumerates specific surviving sections.",
+      "guidance": "- Use the dual approach (enumerated sections plus catch-all) to provide maximum certainty while capturing unanticipated survival needs. - Enumeration provides clarity for key provisions; the catch-all prevents gaps. - Counterparties may object to the catch-all as vague; the enumerated list addresses that concern while the catch-all serves as a safety net. - Ensure the enumerated list is updated to reflect any clause additions or numbering changes during negotiation. - This clause should be one of the last negotiated, as it depends on the final clause structure.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "The provisions of the Agreement that are intended to have, or are capable of having, effect after the expiration or termination of the Agreement (including provisions relating to warranties, indemnities, liability, confidentiality, and Intellectual Property rights) remain in full force and effect following termination.",
+          "description": "- This uses the descriptive/catch-all approach only, removing the enumerated-section list. - Move here if the counterparty objects to enumerating specific sections as potentially over-inclusive. - The parenthetical list is illustrative, not exhaustive, and provides guidance on the parties' intent. - If counterparty demands a narrow enumeration-only approach that excludes key protections, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-GEN-07",
+      "title": "Independent Contractor",
+      "priority": "Low",
+      "instruction": "Provider shall perform its obligations under this Agreement solely in its capacity as an independent contractor and not as an employee, agent, or representative of Client. Nothing in the Agreement shall be construed to constitute either Party as a partner, joint venturer, agent, representative, or employee of the other Party. Neither Party has the authority to bind the other or incur any obligation on behalf of the other without the other's prior written consent.",
+      "description": "The independent-contractor provision disclaims any employment, agency, or partnership relationship. Only the CDI MSA expressly addresses this.",
+      "guidance": "- Use this position in every initial draft to establish the clearest possible independent-contractor characterization and prevent employment-related claims. - The no-authority-to-bind provision supplements the independent-contractor statement by addressing agency risk. - This clause is particularly important in California, where the ABC test under Cal. Lab. Code § 2775 imposes strict standards for independent-contractor classification. - Counterparties rarely contest this provision; if they do, clarify that it protects both parties from misclassification liability. - Ensure operational practices (e.g., provider controls its own methods, schedules, and tools) align with the contractual characterization.",
+      "fallbacks": []
+    },
+    {
+      "rule_id": "MSA-LIAB-03",
+      "title": "Limitation of Actions",
+      "priority": "High",
+      "instruction": "Any action arising under or in connection with the Agreement must be brought within one (1) year after the cause of action accrues.",
+      "description": "A contractual limitation-of-actions period shortens the window for bringing claims, significantly reducing the provider's long-tail exposure. Only the CDI MSA includes this provision, imposing a 1-year limitation period.",
+      "guidance": "- Use this position to shorten the claims window to 1 year, significantly reducing long-tail liability exposure. - Under California law, contractual shortening of the limitations period is generally enforceable for breach-of-contract claims (Cal. Code Civ. Proc. § 360.5 permits reduction to not less than one year for certain actions). - Counterparties may push for longer periods (e.g., 2 years or the statutory default); the 1-year period is the strongest defensible position. - If the counterparty raises enforceability concerns for tort claims or statutory claims with non-waivable limitations periods, clarify that the provision applies to contractual claims and does not override mandatory statutory periods. - This provision should be read in conjunction with the Survival clause (Clause 38) to ensure consistency.",
+      "fallbacks": []
+    },
+    {
+      "rule_id": "MSA-PUB-01",
+      "title": "Marketing and Publicity",
+      "priority": "Low",
+      "instruction": "Unless otherwise notified in writing by Client, Client permits Provider to refer to and use Client's name and logo in Provider's marketing materials and promotional activities, including case studies, website references, and proposals. Client may withdraw this permission at any time by providing written notice to Provider, and Provider shall cease such use within thirty (30) days of receiving the notice.",
+      "description": "Marketing-and-publicity provisions grant the provider the right to reference the client relationship in promotional materials. Only the Interactive MSA addresses this, with a default opt-in and a client opt-out right.",
+      "guidance": "- Use this position to establish a default opt-in for marketing references, which supports provider business development without requiring affirmative client consent for each use. - The written opt-out mechanism provides the client with clear control while minimizing administrative burden on both parties. - The 30-day wind-down period after opt-out gives the provider time to update materials already in circulation. - Counterparties may demand prior written consent for each use; move to Fallback 1 if necessary. - This clause is particularly valuable for new market entrants seeking to build credibility through client references.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Provider shall not use Client's name, logo, or trademarks in any marketing or promotional materials without Client's prior written consent.",
+          "description": "- This reverses the default to opt-out and requires affirmative consent for each use. - Move here if the counterparty objects to the default opt-in approach. - This is a low-risk concession that does not affect the commercial terms of the agreement. - If the counterparty demands a blanket prohibition (i.e., no marketing use even with consent), push back as unreasonable."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-COMP-01",
+      "title": "Compliance with Laws",
+      "priority": "Medium",
+      "instruction": "Each Party shall comply with all applicable laws, rules, and regulations in the performance of its obligations under this Agreement. The Parties acknowledge that the Services and any Third-Party Offerings may be subject to U.S. government export control and economic sanctions laws, including the Export Administration Regulations and the Foreign Assets Control Regulations. Client shall be solely responsible for compliance with applicable import/export laws of the destination country. Client represents and warrants that it, its subsidiaries, affiliates, and subcontractors will not directly or indirectly export, re-export, transfer, or release any products or services to any destination, person, entity, or end use prohibited or restricted under U.S. law without required government authorization. In no event shall Provider be obligated to take any action, or omit to take any action, that Provider believes in good faith would cause it to be in violation of any U.S. or foreign laws or regulations, including the U.S. Foreign Corrupt Practices Act. Client represents and warrants that neither it nor its principals are listed on any restricted or denied persons list maintained by the U.S. government.",
+      "description": "Compliance-with-laws provisions allocate regulatory obligations and specifically address export controls, sanctions, and anti-corruption requirements. Only the CDI MSA provides detailed compliance provisions.",
+      "guidance": "- Use this position to shift export-control, sanctions, and anti-corruption compliance responsibility to the client while preserving the provider's right to refuse actions that may violate law. - The provider's good-faith refusal right is a critical self-protection mechanism—without it, the provider could be forced to perform services that create legal exposure. - Client representations regarding sanctions-list status and export restrictions create a basis for termination and indemnification if the client is sanctioned or violates trade controls. - Counterparties may push for mutual representations; evaluate whether the provider's operations create meaningful export-control or sanctions exposure before conceding. - Ensure the provision is broad enough to cover evolving sanctions regimes without requiring amendment.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Each Party shall comply with all applicable laws in the performance of its obligations under this Agreement. Client is solely responsible for compliance with applicable import/export laws. Neither Party shall take any action that would cause the other to violate applicable anti-corruption laws.",
+          "description": "- This simplifies the clause by removing the detailed export-control representations and the good-faith refusal right. - Move here if the counterparty objects to the one-sided compliance allocation. - The mutual anti-corruption provision is a reasonable concession. - If counterparty demands that the provider bear import/export compliance responsibility, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-CLIENT-01",
+      "title": "Acceptable Use",
+      "priority": "Medium",
+      "instruction": "If Client accesses or utilizes a Provider system or network, Client shall comply with Provider's acceptable use policy (\"AUP\") as posted at a URL designated by Provider. Provider reserves the right at any time to modify its AUP by posting changes at such URL, at which time the modified AUP shall supersede and replace any prior AUP. Client shall abide by all modifications to the AUP when accessing or using Provider's systems or networks.",
+      "description": "Acceptable-use provisions require the client to comply with the provider's published use policy when accessing provider systems, protecting the provider's network and other clients. Only the CDI MSA addresses this.",
+      "guidance": "- Use this position to give the provider full control over its AUP, including the right to modify it unilaterally—this is essential for multi-tenant managed-services environments where one client's misuse can affect others. - The URL-posting mechanism avoids the need for individual notice and amendment for each AUP change. - Counterparties may object to unilateral AUP modification without notice; consider adding a notification mechanism as a concession. - If the client does not access provider systems or networks, this clause may not be necessary—include it as a precaution for engagements that may evolve to include system access. - Ensure the AUP URL is stable and the AUP is accessible to the client at all times.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "If Client accesses Provider's systems or networks, Client shall comply with Provider's AUP. Provider shall notify Client of material changes to the AUP at least fifteen (15) days before such changes take effect.",
+          "description": "- This adds a 15-day advance-notice requirement for material AUP changes, giving the client time to adjust. - Move here if the counterparty objects to unilateral modification without notice. - Retain the provider's right to modify the AUP; the notice requirement is the concession. - If counterparty demands consent rights over AUP changes, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-CLIENT-02",
+      "title": "Client Obligations",
+      "priority": "Medium",
+      "instruction": "To facilitate Provider's performance of the Services, Client shall: (a) provide access to supported network and telephone connections; (b) deliver or procure any IT-related services not included in the Agreement, along with any equipment, space, and utilities required by Provider to perform Services; (c) designate a primary Client contact in each Statement of Work responsible for communicating with Provider, providing on-site assistance (e.g., system reboots), and receiving notifications and alerts; (d) provide Provider with any background materials or information requested by Provider to perform the Services, prior to Provider's commencement of the Services; and (e) obtain permission for both Client and Provider to access and use Client's systems, data (including Personal Data), and software and hardware components for purposes of providing the Services. Provider shall not be liable for any default or delay in performance caused in whole or in part by Client's failure to fulfill its obligations under this clause, including failure to obtain any required permissions, which must be obtained at Client's sole cost and expense.",
+      "description": "Client-obligation provisions define the access, cooperation, and facilitation duties the client must perform to enable provider service delivery. Only the CDI MSA provides a detailed list of client obligations.",
+      "guidance": "- Use this position to clearly allocate cooperation duties to the client and establish a defense against claims arising from client non-cooperation. - The liability shield for provider delays caused by client failure to cooperate is critical—without it, the provider could be held responsible for delays outside its control. - The designated-contact requirement ensures efficient communication and prevents the provider from being caught between multiple client stakeholders. - Counterparties rarely contest client-obligation provisions substantively; resistance typically focuses on the scope of the liability shield. - Ensure the SOW specifies any engagement-specific client obligations beyond this general list.",
+      "fallbacks": [
+        {
+          "order": 1,
+          "instruction": "Client shall provide Provider with reasonable access, cooperation, and materials necessary for Provider to perform the Services. Client shall designate a primary contact for each Statement of Work. Provider shall not be liable for delays caused by Client's failure to provide required access or cooperation.",
+          "description": "- This simplifies the obligation list to a general cooperation standard while retaining the liability shield. - Move here if the counterparty objects to the specificity of the obligation list as overly prescriptive. - Retain the liability shield as non-negotiable. - If counterparty demands removal of the liability shield, escalate."
+        }
+      ]
+    },
+    {
+      "rule_id": "MSA-COMP-02",
+      "title": "Modern Slavery",
+      "priority": "Low",
+      "instruction": "For the purposes of this clause, \"Modern Slavery\" shall have the meaning given to it in applicable anti-slavery and human trafficking legislation. Provider shall: (a) take commercially reasonable steps to identify, assess, and address risks of Modern Slavery practices in its operations and supply chains; (b) notify Client of any actual instances of Modern Slavery practices within its operations and supply chains, but only where relevant or applicable to the Services, as soon as reasonably practicable upon becoming aware of such instances (together with any relevant action taken); and (c) comply with all applicable modern slavery reporting requirements.",
+      "description": "Modern-slavery provisions address supply-chain due diligence and reporting obligations. Only the Interactive MSA addresses this, with a commercially reasonable efforts standard limited to Services-relevant operations.",
+      "guidance": "- Use this position to demonstrate ESG compliance while limiting the obligation to \"commercially reasonable steps\" and \"Services-relevant\" instances, preventing open-ended supply-chain liability. - The notification obligation is limited to actual instances (not suspected instances) relevant to the Services, which is a measured commitment. - Counterparties may push for a warranty of no modern slavery in the supply chain—resist, as this is impracticable for global IT service providers. - The reporting obligation tracks statutory requirements without creating additional contractual exposure. - This provision is increasingly expected by enterprise clients and government agencies; including it proactively demonstrates good corporate citizenship.",
+      "fallbacks": []
+    }
+  ],
+  "textinformation": [
+    {
+      "text": "MASTER SERVICES AGREEMENT",
+      "paraindetifier": "para_1"
+    },
+    {
+      "text": "This Master Services Agreement (“Agreement”) is dated as of April 9, 2026 (the “Effective Date”), by and between Accordor Inc., (hereinafter “Accordor”) having a mailing address of 2603 Camino Ramon, Suite 200, San Ramon, CA 94583, and Amtrino Technologies (hereinafter “Service Provider”), having an address, at 6088 Dublin Meadows St, Dublin, CA.",
+      "paraindetifier": "para_2"
+    },
+    {
+      "text": "RECITALS",
+      "paraindetifier": "para_3"
+    },
+    {
+      "text": "WHEREAS, Accordor desires to retain Service Provider to perform consulting services and deliver certain deliverables as defined in one or more Statements of Work as provided herein (the “Consulting Services”); and",
+      "paraindetifier": "para_4"
+    },
+    {
+      "text": "WHEREAS, in consideration of consulting fees to be paid to Service Provider by Accordor, Service Provider will provide the specified consulting services to Accordor.",
+      "paraindetifier": "para_5"
+    },
+    {
+      "text": "NOW, THEREFORE, in consideration of the mutual covenants contained herein, Accordor and Service Provider (each a “Party” and together, the “Parties”) agree as follows:",
+      "paraindetifier": "para_6"
+    },
+    {
+      "text": "Relationship with Accordor. Service Provider’s work hereunder is being carried out as an independent contractor and not as an employee or agent of Accordor. Notwithstanding the foregoing, Service Provider agrees to comply with all applicable laws, ordinances, codes and regulations of federal, state, and local governments, and all rules, policies and regulations established by Accordor, including Accordor’s Code of Conduct. Service Provider will not participate in employee benefit plans or receive any other payments beyond those listed in each Statement of Work provided in Exhibit A “Statements of Work and Fees” or any other written agreement with Accordor. Payments hereunder shall be without deduction for taxes of any kind. Any taxes payable as a result of Service Provider’s compensation hereunder shall be entirely Service Provider’s responsibility.",
+      "paraindetifier": "para_7"
+    },
+    {
+      "text": "Non-Compete.",
+      "paraindetifier": "para_8"
+    },
+    {
+      "text": "During the term of Service Provider’s consultancy and for one (1) year thereafter, Service Provider will not, without Accordor’s prior written consent, directly or indirectly work on any high frequency spinal cord stimulation (SCS) (in the frequency range of 1,500-100,000 hertz) products, services, preclinical studies or clinical studies.",
+      "paraindetifier": "para_9"
+    },
+    {
+      "text": "When the non-compete provision of Section 2.1 expires or is otherwise unenforceable, Service Provider acknowledges the continued duty to maintain in confidence any and all Accordor Proprietary Information.",
+      "paraindetifier": "para_10"
+    },
+    {
+      "text": "Consulting Services.",
+      "paraindetifier": "para_11"
+    },
+    {
+      "text": "Each project for which Accordor desires to engage Service Provider shall be set forth in detail in a separate writing (each a “Statement of Work”) to be duly signed by authorized representatives of the Parties. Each Statement of Work will address the following, as applicable: scope of the Consulting Services, proposed approach, deliverables, pricing, key assumptions, staffing, responsibilities of both parties, estimated project schedule, professional arrangements, and such other matters as to which the parties may agree (collectively, the “Deliverables”). Each Statement of Work must be accompanied by a Purchase Order sent by Accordor to Service Provider and incorporated herein by reference as a sequentially numbered Exhibit (i.e., Exhibit A-1, A-2, etc.).",
+      "paraindetifier": "para_12"
+    },
+    {
+      "text": "In the event that Accordor requests a change in the scope of the Consulting Services to be provided by Service Provider, Service Provider shall provide Accordor with a new Statement of Work reflecting such changes and any costs associated with such changes within thirty (30) days from the request. Such Statement of Work shall be duly signed by authorized representatives of both Parties and shall be attached as a new Exhibit in accordance with Section 3.1.",
+      "paraindetifier": "para_13"
+    },
+    {
+      "text": "In the event of a conflict between the terms of this Agreement and those of a Statement of Work, the terms of this Agreement shall prevail.",
+      "paraindetifier": "para_14"
+    },
+    {
+      "text": "Term/Termination.",
+      "paraindetifier": "para_15"
+    },
+    {
+      "text": "This Agreement commences as of the Effective Date. Unless earlier terminated as provided in this Agreement, this Agreement continues until the later of (a) April 14, 2027 or (b) the expiration of all Statements of Work to this Agreement. However, if either Party is in material breach in the performance of this Agreement, and such breach is not cured within thirty (30) days after the giving of written notice by the other Party specifying the material breach, such other Party shall have the right to terminate this Agreement at any time following such thirty (30) day period. Any termination of this Agreement shall be in addition to and shall not be exclusive of or prejudicial to any other rights or remedies, at law or in equity, which the terminating Party may have on account of the breach of the breaching Party. Sections 2, 4, 6, 7, 8, 9, 10, 11, 12, 14, 16, and 19 will survive the expiration or other termination of this Agreement.",
+      "paraindetifier": "para_16"
+    },
+    {
+      "text": "Return of Advances. In the event of termination or expiration of the Agreement, Service Provider shall promptly return the remaining balance of any unused payments or other monies advanced to Service Provider by Accordor, if any.",
+      "paraindetifier": "para_17"
+    },
+    {
+      "text": "Return of Materials. In the event of termination or expiration of the Agreement, Service Provider shall promptly return all materials, documents and Confidential Information to Accordor and hand over all work in progress to Accordor.",
+      "paraindetifier": "para_18"
+    },
+    {
+      "text": "Fees and Expenses.",
+      "paraindetifier": "para_19"
+    },
+    {
+      "text": "The fee and payment schedule (the \"Budget\") for performance of the Services shall be set forth in detail in each Statement of Work. Accordor shall pay invoices within forty-five (45) days of receipt of a Service Provider invoice.",
+      "paraindetifier": "para_20"
+    },
+    {
+      "text": "In addition to the Budget, Accordor shall reimburse Service Provider for all reasonable documented out of pocket expenses incurred by Service Provider on behalf of Accordor provided that Service Provider has obtained prior written approval from Accordor to incur such expenses.",
+      "paraindetifier": "para_21"
+    },
+    {
+      "text": "All invoices should be mailed to:",
+      "paraindetifier": "para_22"
+    },
+    {
+      "text": "Accordor Inc.",
+      "paraindetifier": "para_23"
+    },
+    {
+      "text": "Attn.: Accounts Payable",
+      "paraindetifier": "para_24"
+    },
+    {
+      "text": "2603 Camino Ramon suit 200",
+      "paraindetifier": "para_25"
+    },
+    {
+      "text": "San Ramon, CA 94583",
+      "paraindetifier": "para_26"
+    },
+    {
+      "text": "or through email at pay@accordor.com.",
+      "paraindetifier": "para_27"
+    },
+    {
+      "text": "Confidentiality.",
+      "paraindetifier": "para_28"
+    },
+    {
+      "text": "At all times during the term of Service Provider’s association with Accordor and thereafter, Service Provider will hold in strictest confidence and will not disclose, use, lecture upon or publish any of the Accordor’s Confidential Information, except to the extent such use may be required in direct connection with Service Provider’s performing requested Consulting Services for Accordor or is expressly authorized in writing by an officer of Accordor. Service Provider agrees not to disclose Accordor’s Confidential Information to third parties or to Service Provider’s employees, except to those consultants, service providers, personnel, affiliates or related entities, or other authorized representatives of the receiving party, who are required to have the information in order to evaluate or engage in discussions concerning the Agreement, and who have signed confidentiality agreements containing, or are otherwise bound by, confidentiality obligations and restrictions on use at least as restrictive as those contained herein. In case of a mandatory disclosure required by law or by order of any court or governmental authority, Service Provider shall first give Accordor advance written notice so that Accordor can attempt to obtain a protective order requiring that the Confidential Information be disclosed or used only for the purposes for which the legal requirement or order was issued. Service Provider will cooperate with Accordor’s efforts to protect its Confidential Information.",
+      "paraindetifier": "para_29"
+    },
+    {
+      "text": "“Confidential Information” means any and all trade secrets, confidential knowledge, personal data, know-how, data or other proprietary information or materials of Accordor including, without limitation, the terms of this Agreement. By way of illustration but not limitation, Confidential Information includes: (a) inventions, ideas, samples, prototypes, devices, hardware, software, electronic components and materials, and procedures for producing any such items, as well as data, know-how, improvements, inventions, discoveries, developments, designs and techniques; (b) information regarding plans for research, development, new products, marketing and selling activities, business models, budgets and unpublished financial statements, licenses, prices and costs, suppliers and customers and (c) any other information which is designated as “Confidential,” “Proprietary,” or some similar designation (“Confidential Designations”). However, Accordor’s information in tangible form that does not contain a Confidential Designation, and discussions relating to Confidential Information, shall nevertheless be protected hereunder as Confidential Information, if the receiving party knew, or should have reasonably known under the circumstances, that the information was confidential and had been communicated in confidence. Confidential Information may also include information disclosed to a disclosing party by third parties.",
+      "paraindetifier": "para_30"
+    },
+    {
+      "text": "Confidential Information shall not, however, include any information which (i) was publicly known and made generally available in the public domain prior to the time of disclosure by the disclosing party; (ii) becomes publicly known and made generally available after disclosure by the disclosing party to the receiving party through no breach of this Agreement by the receiving party; (iii) is already in the possession of the receiving party at the time of disclosure by the disclosing party as reasonably shown by the receiving party’s files and records or other competent evidence immediately prior to the time of disclosure; or (iv) is independently developed by the receiving party without use of or reference to the disclosing party’s Confidential Information, as can be reasonably shown by documents and other competent evidence in the receiving party’s possession.",
+      "paraindetifier": "para_31"
+    },
+    {
+      "text": "In addition, Service Provider understands that Accordor has received and in the future will receive from third parties confidential or proprietary information (“Third Party Information”) subject to a duty on Accordor’s part to maintain the confidentiality of such information and to use it only for certain limited purposes. During the term of Service Provider’s association and thereafter, Service Provider will hold Third Party Information in the strictest confidence and will not disclose or use Third Party Information, except in connection with Service Provider’s performing requested Consulting Services for Accordor, or as expressly authorized in writing by an officer of Accordor.",
+      "paraindetifier": "para_32"
+    },
+    {
+      "text": "Immediately following the termination or expiration of the Agreement, or upon any other request thereto by Accordor, the Service Provider shall destroy all Confidential Information or return all Confidential Information to Accordor, in accordance with Accordor’s request, and shall certify that it no longer possesses or that it has destroyed the Confidential Information (as applicable).",
+      "paraindetifier": "para_33"
+    },
+    {
+      "text": "Intellectual Property Rights.",
+      "paraindetifier": "para_34"
+    },
+    {
+      "text": "“Intellectual Property” includes, but is not limited to, any patents, rights to inventions, technologies, discoveries, improvements, know-how, technique, copyright and related rights, trademarks, trade names, domain names, designs, databases, trade secrets and other Confidential Information, drawings, reports, specifications, business methods, data, prototypes, protocols, testing methods, market information, business analysis, methods of manufacture or use, software codes or other works, technology, and any other information or materials, whether registered or unregistered and including all applications (or rights to apply) for, and renewals or extensions of, such rights and all similar rights which subsist or will subsist now or in the future in the United States and in foreign jurisdictions.",
+      "paraindetifier": "para_35"
+    },
+    {
+      "text": "Service Provider agrees that any and all Intellectual Property that Service Provider invents, suggests, creates, conceives, reduces to practice, or develops, alone or in conjunction with others, during or as a result of performing the Consulting Services for this Agreement, or as a result of receiving Confidential Information under this Agreement, shall be the sole and exclusive property of Accordor, and shall be promptly disclosed in writing to Accordor. Nothing in this Agreement shall be construed as an assignment or license of Accordor’s Intellectual Property rights to Service Provider.",
+      "paraindetifier": "para_36"
+    },
+    {
+      "text": "In exchange for valuable consideration, the receipt and sufficiency of which Service Provider acknowledges, Service Provider hereby assigns to Accordor, Service Provider’s entire worldwide right, title, and interest in and to all Intellectual Property invented, suggested, created, conceived, reduced to practice, or otherwise developed by Service Provider as a result of performing the Services of this Agreement, or as a result of receiving Confidential Information under this Agreement.",
+      "paraindetifier": "para_37"
+    },
+    {
+      "text": "Service Provider will execute, without further consideration, all documents as requested by Accordor that may be necessary or desirable to effectuate or document any assignments of rights outlined above. Service Provider hereby irrevocably designates and appoints Accordor and its duly authorized officers and agents a power of attorney to act for and on Service Provider’s behalf to execute and file any documents, applications, or related filings and to do all other lawfully permitted acts to further the perfection of assignment of rights and the prosecution and issuance of patents, patent applications, copyright applications and registrations, trademark applications and registrations, or other rights in connection with such Intellectual Property outlined above, with the same legal force and effect as if executed by Service Provider. Service Provider further agrees to cooperate and provide reasonable assistance to Accordor (including but not limited to the signing of documents, declarations, assignments, and the providing of testimony) to obtain and from time to time enforce United States and foreign patents, copyrights, and other rights and protections claiming, covering, or relating to the Intellectual Property outlined above, in any and all countries. Service Provider agrees to ensure compliance of its employees, agents, and representatives with this paragraph.",
+      "paraindetifier": "para_38"
+    },
+    {
+      "text": "Service Provider agrees to submit to Accordor any proposed publication that contains any discussion relating to Accordor’s Confidential Information, Intellectual Property, or any work performed by Service Provider for Accordor. Service Provider further agrees that no such publication shall be made without the prior written consent from Accordor, which consent shall not be unreasonably withheld.",
+      "paraindetifier": "para_39"
+    },
+    {
+      "text": "Representations and Warranties.",
+      "paraindetifier": "para_40"
+    },
+    {
+      "text": "Service Provider represents that, with respect to any information, knowledge or data disclosed to Accordor under this Agreement, Service Provider has the full and unrestricted right to disclose the same without incurring legal liability to others, and that Accordor will have the full and unrestricted right to use and publish the same as Accordor may see fit.",
+      "paraindetifier": "para_41"
+    },
+    {
+      "text": "Service Provider represents that Service Provider has the right and freedom to provide the Consulting Services hereunder and to assign all rights, title and interest in and to the products of such Services to Accordor. Service Provider will execute, without further consideration, all documents necessary to effect or document the intent of this section.",
+      "paraindetifier": "para_42"
+    },
+    {
+      "text": "Service Provider represents and warrants that Service Provider does not have any prior or existing obligations to assign Inventions and/or Proprietary Information to a third-party, including, but not limited to, Service Provider’s employer, for any ideas, inventions, technologies, discoveries, improvements, know-how, techniques, and data related to high frequency SCS (in the frequency range of 1,500 to 100,000 hertz) or any technology reasonably related to the Services intended under this Agreement.",
+      "paraindetifier": "para_43"
+    },
+    {
+      "text": "Indemnity. Service Provider agrees to indemnify and hold harmless Accordor of and from any and all claims, demands, losses, causes of action, damage, lawsuits, judgments, including attorneys' fees and costs, arising out of or relating to Service Provider’s work. The extent of indemnity provided by the Service Provider will be reduced proportionately by the extent that any such losses are due to any unlawful, wrongful or negligent act or omission of Accordor or any officer or employee of Accordor.",
+      "paraindetifier": "para_44"
+    },
+    {
+      "text": "Compliance with Laws and Regulations.",
+      "paraindetifier": "para_45"
+    },
+    {
+      "text": "Service Provider agrees to comply with the terms of any orders, judgments and agreements between Accordor and any governmental authority or its authorized designee, which relate to the activity under this Agreement, and Accordor agrees to provide Service Provider with notice of any such order, judgment or agreement.",
+      "paraindetifier": "para_46"
+    },
+    {
+      "text": "Anti-Corruption Compliance. Neither party shall perform any actions that are prohibited by local and other anti-corruption laws (collectively “Anti-Corruption Laws”) that may be applicable to one or both parties to the Agreement. Without limiting the foregoing, neither party shall make any payments, or offer or transfer anything of value, to any government official or government employee, to any political party official or candidate for political office or to any other third party related to the transaction in a manner that would violate Anti-Corruption Laws.",
+      "paraindetifier": "para_47"
+    },
+    {
+      "text": "Governing Law and Choice of Venue. This Agreement shall be governed by and interpreted in accordance with the laws of the State of , without regard to conflicts of laws principles provided, however, that in the event applicable non-U.S. law, rule or regulation mandates the application of the laws and principles of non-U.S. jurisdiction to address the rights and obligations of the parties hereto, the applicable laws, rules and regulations of such non-U.S. jurisdiction shall be applied, which shall supplement and, where necessary, super cede California law, only insofar as is mandated by such non-U.S. law. The Parties agree that any and all litigation arising from this Agreement, and the business relationship created by this Agreement, shall take place exclusively in the state and federal courts of .",
+      "paraindetifier": "para_48"
+    },
+    {
+      "text": "Mediation and Arbitration. Any dispute arising under this agreement shall be resolved through a mediation-arbitration approach. The Parties agree to select a mutually agreeable, neutral third party to help mediate any dispute that arises under the terms of this agreement. Costs and fees associated, with the mediation shall be shared equally by both Parties. If the mediation is unsuccessful, the Parties agree that the dispute shall be decided by single arbitrator, by binding arbitration under the rules of the American Arbitration Association. The decisions of the arbitrator shall be final and binding on the Parties and may be entered and enforced in any court of competent jurisdiction by either Party. The prevailing Party in the arbitration shall be awarded reasonable attorney fees, expert witness costs and expenses, and all other costs and expenses incurred directly, or indirectly in connection with the proceedings, unless the arbitrator shall for good cause determine otherwise.",
+      "paraindetifier": "para_49"
+    },
+    {
+      "text": "Damages. In no event will either Party be liable, whether arising in contract, tort, warranty or otherwise, for any special, indirect, incidental, exemplary, punitive or consequential damages, including, but not limited to loss of anticipated profits.",
+      "paraindetifier": "para_50"
+    },
+    {
+      "text": "Force Majeure. Neither Party to this Agreement will be liable for any delay or failure of performance that is the result of any happening or event that could not reasonably have been avoided or that is otherwise beyond its control, provided that the Party hindered or delayed immediately notifies the other Party describing the circumstances causing delay. Such happenings or events will include, but not be limited to, terrorism, acts of war, riots, civil disorder, rebellions, fire, flood, earthquake, explosion, action of the elements, acts of God, inability to obtain or shortage of material, equipment or transportation, governmental orders, restrictions, priorities or rationing, unavoidable accidents, strikes, lockouts or other labor trouble or shortage.",
+      "paraindetifier": "para_51"
+    },
+    {
+      "text": "Assignment. Service Provider may not assign this Agreement without the prior written consent of an authorized representative of Accordor. Accordor reserves the right to assign this Agreement, or any rights and interests thereunder, to any parent, subsidiary or affiliate of Accordor. All of the terms and provisions of this Agreement will be binding upon, will inure to the benefit of, and be enforceable by successors and assigns of the Parties. This Agreement does not confer any right or remedy upon any person other than the Parties hereto and their respective successors and permitted assigns. Accordor reserves the right to have any affiliated organization of Accordor issue checks to Service Provider in connection with any payments due to Service Provider under this Agreement.",
+      "paraindetifier": "para_52"
+    },
+    {
+      "text": "Third Party Beneficiaries. The Parties agree that no person or entity other than the Parties hereto is or shall be entitled to bring any action to enforce any provision of this Agreement against any of the Parties hereto.",
+      "paraindetifier": "para_53"
+    },
+    {
+      "text": "Notices. All notices, reports, requests, demands and other communications given under this Agreement shall be in writing and will be deemed to have been duly given if delivered by hand, sent by facsimile or other means of electronic communication with confirmation, sent by a nationally recognized overnight delivery service, or certified mail return receipt requested to:",
+      "paraindetifier": "para_54"
+    },
+    {
+      "text": "To Accordor:",
+      "paraindetifier": "para_55"
+    },
+    {
+      "text": "Accordor Inc.",
+      "paraindetifier": "para_56"
+    },
+    {
+      "text": "2603 Camino Ramon suit 200",
+      "paraindetifier": "para_57"
+    },
+    {
+      "text": "San Ramon, CA 94583",
+      "paraindetifier": "para_58"
+    },
+    {
+      "text": "To Amtrino:",
+      "paraindetifier": "para_59"
+    },
+    {
+      "text": "Amtrino Technologies LLC.",
+      "paraindetifier": "para_60"
+    },
+    {
+      "text": "6088 Dublin Meadows St",
+      "paraindetifier": "para_61"
+    },
+    {
+      "text": "Dublin, CA.",
+      "paraindetifier": "para_62"
+    },
+    {
+      "text": "Notices shall be deemed to have been made as of the date of receipt thereof by the person to whom sent, unless otherwise provided in this Agreement. A Party may change its address listed above by notice to the other Party.",
+      "paraindetifier": "para_63"
+    },
+    {
+      "text": "Headings. The section headings contained in this Agreement are inserted for convenience of reference only and shall not otherwise affect the meaning or interpretation or be deemed to be a substantive part of this Agreement.",
+      "paraindetifier": "para_64"
+    },
+    {
+      "text": "Execution of Counterparts. This Agreement may be executed in two or more duplicate counterparts, each of which will be considered an original, but all of which together will constitute one and the same instrument.",
+      "paraindetifier": "para_65"
+    },
+    {
+      "text": "Severability. If any provision of this Agreement is deemed illegal, invalid or unenforceable, the Parties will endeavor to replace it by another provision that will as closely as possible reflect their original intention. The validity, legality, and enforceability of the remaining provisions will not in any way be affected or impaired.",
+      "paraindetifier": "para_66"
+    },
+    {
+      "text": "Modification, Waiver and Authorized Representative. This Agreement may not be modified except by a written instrument signed by both Parties. In the case of a waiver, the written instrument need only be signed by the Party waiving compliance. For purposes of this Agreement, the authorized representative of Accordor is the CEO or CFO of Accordor. Assuming these conditions are met, this Agreement may be amended, modified, superseded or canceled, and any of the terms, covenants, representations, warranties or conditions of this Agreement may be waived.",
+      "paraindetifier": "para_67"
+    },
+    {
+      "text": "Entire Agreement. This Agreement, including its Schedules, Addendums, Exhibits and Attachments, if any, constitutes the entire agreement between the Parties and supersedes any prior expression of intent or agreement of the Parties with respect to the subject matter hereof. No representation, promise, inducement or statement of intention has been made by either Party that is not embodied in this Agreement or in the documents referred to in this Agreement, and neither Party will be bound by or liable for any alleged representation, promise, inducement or statement of intention not set forth in this Agreement.",
+      "paraindetifier": "para_68"
+    },
+    {
+      "text": "IN WITNESS WHEREOF, the Parties, intending to be legally bound, have executed this Agreement as of the day and year written below.",
+      "paraindetifier": "para_69"
+    },
+    {
+      "text": "Accordor Amtrino",
+      "paraindetifier": "para_70"
+    },
+    {
+      "text": "By: ____________________ By: \\ __________________",
+      "paraindetifier": "para_71"
+    },
+    {
+      "text": "Name: ____________________ Name: \\ __________________",
+      "paraindetifier": "para_72"
+    },
+    {
+      "text": "Title: ____________________ Title: \\ __________________",
+      "paraindetifier": "para_73"
+    },
+    {
+      "text": "Date: ____________________ Date: \\ __________________",
+      "paraindetifier": "para_74"
+    }
+  ]
+}
