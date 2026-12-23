@@ -1,49 +1,29 @@
 import io
-from typing import Any
+import json
+from typing import Any, Optional
 
 from docx import Document
-from fastapi import APIRouter, Depends, HTTPException, UploadFile, status
+from fastapi import APIRouter, Depends, File, Form, HTTPException, UploadFile, status
 from fastapi.responses import StreamingResponse
 from pydantic import ValidationError
 
 # from src.api.session_utils import get_session_id
 from src.core.auth import get_session_id
-from src.schemas.contract_analyzer import (
-    ContractAnalyzerRequest,
-    ContractAnalyzerResponse,
-)
+from src.core.container import get_bedrock_model
+from src.schemas.contract_analyzer import ContractAnalyzerRequest, ContractAnalyzerResponse
 from src.schemas.describe_draft import DescribeDraftRequest, DescribeDraftResponse
 from src.schemas.doc_chat import DocChatResponse, DocuChatRequest
 from src.schemas.general_review import GeneralReviewRequest, GeneralReviewResponse
-from src.schemas.playbook_review import (
-    PlayBookReviewFinalResponse,
-    RuleCheckRequest,
-)
-from src.tools.comparision import compare_documents_stream_service
-from src.tools.comparision import run as compare_documents_service
-from src.tools.describe_draft import (
-    describe_draft_service,
-    describe_draft_stream_service,
-)
-from src.tools.doc_chat import (
-    document_chat_service,
-    document_chat_stream_service,
-)
-from src.tools.general_review import (
-    general_review_service,
-    general_review_streaming_service,
-)
-from src.core.container import get_bedrock_model
-from src.tools.contract_analyzer_2call import analyze_contract_2call, build_para_map
-from src.tools.contract_analyzer_2call import get_key_information_stream as get_2call_stream
-from src.tools.key_information import (
-    get_key_information_generate,
-    get_key_information_stream,
-)
-from src.tools.playbook_review import (
-    playbook_review_service,
-    playbook_review_stream_service,
-)
+from src.schemas.playbook_review import PlayBookReviewFinalResponse, RuleCheckRequest
+from src.services.playbook_review.merge_input import build_merged_request
+from src.services.playbook_review.review_logic import PlaybookReviewError
+from src.tools.comparision import compare_documents_stream_service, run as compare_documents_service
+from src.tools.contract_analyzer_2call import analyze_contract_2call, build_para_map, get_key_information_stream as get_2call_stream
+from src.tools.describe_draft import describe_draft_service, describe_draft_stream_service
+from src.tools.doc_chat import document_chat_service, document_chat_stream_service
+from src.tools.general_review import general_review_service, general_review_streaming_service
+from src.tools.key_information import get_key_information_generate, get_key_information_stream
+from src.tools.playbook_review import playbook_review_service, playbook_review_stream_service
 
 router = APIRouter(tags=["agents"])
 
@@ -211,18 +191,89 @@ async def contract_analyzer_2call_stream_endpoint(request: ContractAnalyzerReque
 
 @router.post("/playbook-review", response_model=PlayBookReviewFinalResponse)
 async def playbook_review_endpoint(request: RuleCheckRequest, session_id: str = Depends(get_session_id)) -> PlayBookReviewFinalResponse:
-    """Run playbook validation checks."""
+    """Review the document against the playbook rules sent with it."""
 
-    review_result = await playbook_review_service(session_id=session_id, request=request)
-    return review_result
+    try:
+        return await playbook_review_service(session_id=session_id, request=request)
+    except PlaybookReviewError as err:
+        # No rule could be assessed. Say so, rather than return an empty review that reads as a clean contract.
+        raise HTTPException(status_code=502, detail=str(err))
+    except ValueError as err:
+        raise HTTPException(status_code=400, detail=str(err))
+    except Exception as err:
+        raise HTTPException(status_code=500, detail=f"Playbook review error: {str(err)}")
+
+
+async def _json_upload(upload: UploadFile, field: str) -> Any:
+    """The parsed content of an uploaded JSON file; 400 when it is not JSON."""
+
+    try:
+        return json.loads((await upload.read()).decode("utf-8-sig"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as err:
+        raise HTTPException(status_code=400, detail=f"{field} is not a valid JSON file: {err}")
+
+
+async def _request_from_files(
+    rules_file: UploadFile = File(..., description='The playbook as JSON: the legal team\'s format ({"Playbook": [...]}), a list of rules, or an object with a "rulesinformation" list'),
+    extraction_file: UploadFile = File(..., description="The Clause Extraction API's JSON output for the same document, best called with ?include_steps=true so the front matter is read in full"),
+    party_represented: Optional[str] = Form(default=None, description="Which party to the contract the reviewer represents"),
+    agreement_type: Optional[str] = Form(default=None, description="Kind of agreement under review, for example MSA"),
+    playbook_id: Optional[str] = Form(default=None),
+    playbook_version: Optional[str] = Form(default=None),
+    playbook_type: Optional[str] = Form(default=None),
+    include_details: Optional[bool] = Form(default=None, description="Add to every result how it was reached: priority, finding type, linked paragraphs, the rule's fields and the clause mapping"),
+) -> RuleCheckRequest:
+    """The review request built from the rules file and the clause extraction file as they are.
+
+    The document is read from the extraction, so no merging is needed. Values sent here override the same fields in the rules file.
+    """
+
+    rules_payload = await _json_upload(rules_file, "rules_file")
+    extraction_payload = await _json_upload(extraction_file, "extraction_file")
+    overrides = {
+        "party_represented": party_represented,
+        "agreement_type": agreement_type,
+        "playbook_id": playbook_id,
+        "playbook_version": playbook_version,
+        "playbook_type": playbook_type,
+        "include_details": include_details,
+    }
+    try:
+        merged, _ = build_merged_request(rules_payload, extraction_payload, overrides, include_text=False)
+        return RuleCheckRequest.model_validate(merged)
+    except ValidationError as err:
+        raise HTTPException(status_code=422, detail=err.errors(include_url=False, include_context=False))
+    except ValueError as err:
+        raise HTTPException(status_code=400, detail=str(err))
+
+
+@router.post("/playbook-review/files", response_model=PlayBookReviewFinalResponse)
+async def playbook_review_files_endpoint(request: RuleCheckRequest = Depends(_request_from_files), session_id: str = Depends(get_session_id)) -> PlayBookReviewFinalResponse:
+    """Review a document against a playbook, from the rules file and the clause extraction file as they are."""
+
+    return await playbook_review_endpoint(request=request, session_id=session_id)
+
+
+def _stream_review(request: RuleCheckRequest, session_id: str) -> StreamingResponse:
+    # Refuse a request with no document before the stream starts, while a status code can still say so.
+    if not request.textinformation and request.clause_extraction is None and request.rulesinformation:
+        raise HTTPException(status_code=400, detail="No document text was provided to review: send textinformation, clause_extraction, or both.")
+    headers = {"Access-Control-Allow-Origin": "*", "Cache-Control": "no-cache", "Connection": "keep-alive"}
+    return StreamingResponse(playbook_review_stream_service(session_id=session_id, request=request), media_type="text/event-stream", headers=headers)
 
 
 @router.post("/playbook-review/stream", response_class=StreamingResponse, status_code=status.HTTP_200_OK)
 async def playbook_review_stream_endpoint(request: RuleCheckRequest, session_id: str = Depends(get_session_id)) -> StreamingResponse:
-    """Run playbook validation checks."""
+    """The same review as POST /playbook-review, streamed: a "started" event with the mapping, a "rule_result" event per rule, then "complete" with the whole response."""
 
-    headers = {"Access-Control-Allow-Origin": "*", "Cache-Control": "no-cache", "Connection": "keep-alive"}
-    return StreamingResponse(playbook_review_stream_service(session_id=session_id, request=request), media_type="text/event-stream", headers=headers)
+    return _stream_review(request, session_id)
+
+
+@router.post("/playbook-review/files/stream", response_class=StreamingResponse, status_code=status.HTTP_200_OK)
+async def playbook_review_files_stream_endpoint(request: RuleCheckRequest = Depends(_request_from_files), session_id: str = Depends(get_session_id)) -> StreamingResponse:
+    """The streamed review, from the rules file and the clause extraction file as they are."""
+
+    return _stream_review(request, session_id)
 
 
 @router.post("/query-document", response_model=DocChatResponse)

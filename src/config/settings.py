@@ -62,6 +62,10 @@ class Settings(BaseSettings):
     session_ttl_minutes: int = Field(default=120, description="Session TTL in minutes (default: 2 hours).")
     session_cleanup_interval_minutes: float = Field(default=10.0, description="How often to check for expired sessions, in minutes.")
 
+    # Playbook review settings
+    playbook_review_max_concurrent_calls: int = Field(default=16, ge=1, le=64, description="Playbook review model calls in flight at once. Keep within the Bedrock quota for the model.")
+    playbook_review_samples: int = Field(default=3, ge=1, le=7, description="Independent assessments taken of each playbook rule; the majority decides and the share that agree is the confidence.")
+
     class Config:
         env_file = ".env"
         env_file_encoding = "utf-8"
