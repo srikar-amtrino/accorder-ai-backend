@@ -4,32 +4,39 @@ from pydantic import BaseModel, Field
 
 ChangeType = Literal["added", "removed", "modified", "reordered"]
 RiskLevel = Literal["high", "medium", "low"]
+DiffOp = Literal["equal", "delete", "insert"]
+
+
+class InlineDiffToken(BaseModel):
+    """Word-level redline token between Doc A and Doc B."""
+
+    op: DiffOp = Field(description="Operation: equal | delete | insert")
+    text: str = Field(description="Word or phrase span for this operation")
 
 
 class HolisticChange(BaseModel):
-    """One change emitted by the single document-comparison LLM call.
+    """One change emitted by the clause-comparison LLM call.
 
-    Internal plumbing — mapped onto the public ChangeEntry before it reaches the API response.
-    The model copies the full clause text on each side into text_from_doc_a/b so it can be
-    streamed to the client verbatim.
+    Internal plumbing — references `region_id` so Python attaches the exact verbatim
+    clause texts, paragraph IDs, heading paths, and inline word diffs locally without
+    burning LLM output tokens.
     """
 
-    clause_name: str = Field(description="Short title of the clause/section where the change occurs (e.g. 'Integration Testing', 'Term').")
-    section: Optional[str] = Field(None, description="Parent section grouping if clear, else null.")
+    region_id: int = Field(description="1-based integer ID from '=== Change region N ==='.")
+    clause_name: str = Field(description="Short title of the clause/section where the change occurs (e.g. 'Limitation of Liability', 'Term').")
+    section: Optional[str] = Field(None, description="Parent article/section heading if clear, else null.")
     change_type: ChangeType = Field(description="added | removed | modified | reordered")
     modification_type: Optional[str] = Field(None, description="For 'modified' only: value, language, scope, structural, rewritten. Null otherwise.")
     risk_level: RiskLevel = Field(description="high | medium | low")
     affected_party: Optional[str] = Field(None, description="Party whose position materially changes, 'Both', or null.")
-    text_from_doc_a: Optional[str] = Field(None, description="The FULL original clause/paragraph (verbatim) containing the change, or the full removed clause. Null for additions.")
-    text_from_doc_b: Optional[str] = Field(None, description="The FULL revised clause/paragraph (verbatim) containing the change, or the full added clause. Null for removals.")
     summary: str = Field(description="One concrete sentence: what changed, stated as before -> after.")
     is_substantive: bool = Field(description="True for meaningful changes; false for purely cosmetic ones.")
 
 
 class HolisticCompareResponse(BaseModel):
-    """Structured output schema for the single holistic comparison call."""
+    """Structured output schema for a batch of classified comparison regions."""
 
-    changes: List[HolisticChange] = Field(description="Every change between the original and revised documents.")
+    changes: List[HolisticChange] = Field(description="Every classified change region in this batch.")
 
 
 class ChangeEntry(BaseModel):
@@ -46,6 +53,16 @@ class ChangeEntry(BaseModel):
     text_from_doc_b: Optional[str] = None
     summary: Optional[str] = None
     is_substantive: bool = True
+
+    # Clause-extractor structural & legal-graph enrichments
+    unit_id_a: Optional[str] = None
+    unit_id_b: Optional[str] = None
+    heading_path: List[str] = Field(default_factory=list)
+    paragraph_ids_a: List[str] = Field(default_factory=list)
+    paragraph_ids_b: List[str] = Field(default_factory=list)
+    inline_diff: List[InlineDiffToken] = Field(default_factory=list)
+    indirect_definition_impacts: List[str] = Field(default_factory=list)
+    reference_warnings: List[str] = Field(default_factory=list)
 
 
 class SectionGroup(BaseModel):
@@ -67,6 +84,10 @@ class CompareSummary(BaseModel):
     high_risk_count: int = Field(description="Number of changes classified as high risk")
     llm_calls_made: int = Field(description="Number of LLM calls made for the comparison")
     llm_calls_skipped: int = Field(default=0, description="Number of changes for which LLM analysis was skipped")
+    renumbered_count: int = Field(default=0, description="Number of unchanged clauses whose section number shifted due to insertions/removals")
+    indirect_impacts_count: int = Field(default=0, description="Number of unchanged clauses indirectly impacted by modified definitions")
+    broken_references_added: List[str] = Field(default_factory=list, description="Broken cross-references newly introduced in Document B")
+    extraction_source: str = Field(default="clause_extractor_api", description="Extraction source used for this comparison")
 
 
 class CompareResponse(BaseModel):
