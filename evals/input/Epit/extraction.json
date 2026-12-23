@@ -1,0 +1,1081 @@
+{
+    "document": {
+        "source": "EPIT API Agreement - Testing Doc 1 for Playbook Agent.docx",
+        "paragraphs": 62,
+        "main_list": "2",
+        "units": 29,
+        "clauses": 27,
+        "clauses_by_rule": {
+            "T1 Article body (text under a numbered Article heading)": 8,
+            "T1 word_numbering": 19
+        },
+        "quality_gates": {
+            "all_paragraphs_assigned": true,
+            "clause_units": 27,
+            "untitled_units": 0,
+            "heading_only_units": 0,
+            "units_over_600_words": 0,
+            "median_words": 44,
+            "units_from_weak_signals_T6_T7": 0,
+            "long_units_with_a_possible_missed_boundary": [],
+            "signature_blocks_with_a_possible_missed_attachment": [],
+            "send_to_llm_segmenter": false
+        },
+        "references_found": 3,
+        "broken_references": [],
+        "partly_resolved_references": [],
+        "placeholders": [],
+        "attachments": []
+    },
+    "non_clause_units": [
+        {
+            "unit_id": "front_matter-1",
+            "kind": "front_matter",
+            "paragraph_ids": [
+                "P00001",
+                "P00002",
+                "P00003",
+                "P00004",
+                "P00005",
+                "P00006",
+                "P00007",
+                "P00008",
+                "P00009",
+                "P00010"
+            ],
+            "word_count": 211,
+            "text_start": "Agreement Regarding Use of Epit Specifications This agreement (the “Agreement”) is made on 15 Januar"
+        },
+        {
+            "unit_id": "signature-29",
+            "kind": "signature",
+            "paragraph_ids": [
+                "P00055",
+                "P00056",
+                "P00057",
+                "P00058",
+                "P00059",
+                "P00060",
+                "P00061",
+                "P00062"
+            ],
+            "word_count": 25,
+            "text_start": "By: ________________________ By: ________________________ Name: Daniel Mercer Name: Rachel Bennett T"
+        }
+    ],
+    "clauses": [
+        {
+            "unit_id": "1",
+            "label": "1",
+            "article": "1",
+            "heading_path": [
+                "Use of the Epit Specifications",
+                "Use of the Epit Specifications"
+            ],
+            "title": "Use of the Epit Specifications",
+            "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+            "paragraph_ids": [
+                "P00012"
+            ],
+            "word_count": 52,
+            "text": "Subject to this Agreement, Epit grants You a perpetual, irrevocable, transferable and sublicensable right to use the Epit Specifications for the Purpose and for any other commercial integration. Epit will provide all updates promptly and maintain uninterrupted access. Epit may not suspend or revoke access except as expressly permitted under Section 13.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Subject to this Agreement, Epit grants You a perpetual, irrevocable, transferable and sublicensable right to use the Epit Specifications for the Purpose and for any other commercial integration."
+                },
+                {
+                    "id": "S2",
+                    "text": "Epit will provide all updates promptly and maintain uninterrupted access."
+                },
+                {
+                    "id": "S3",
+                    "text": "Epit may not suspend or revoke access except as expressly permitted under Section 13."
+                }
+            ],
+            "definitions_used": [],
+            "references": [
+                {
+                    "text": "Section 13.",
+                    "label": "13",
+                    "resolves_to": "Article 13 Term and Termination",
+                    "found_by": "keyword"
+                }
+            ],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "2(a)",
+            "label": "2(a)",
+            "article": "2",
+            "heading_path": [
+                "Restrictions on Use and Disclosure",
+                "Permitted Use"
+            ],
+            "title": "Permitted Use",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00014"
+            ],
+            "word_count": 33,
+            "text": "Permitted Use. You may use and disclose the Epit Specifications to any customer, affiliate, contractor or commercial partner without obtaining written confidentiality undertakings. You will use reasonable care to protect the Epit Specifications.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You may use and disclose the Epit Specifications to any customer, affiliate, contractor or commercial partner without obtaining written confidentiality undertakings."
+                },
+                {
+                    "id": "S2",
+                    "text": "You will use reasonable care to protect the Epit Specifications."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "2(b)",
+            "label": "2(b)",
+            "article": "2",
+            "heading_path": [
+                "Restrictions on Use and Disclosure",
+                "Prohibited Use"
+            ],
+            "title": "Prohibited Use",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00015"
+            ],
+            "word_count": 41,
+            "text": "Prohibited Use. You may publish the Epit Specifications in public repositories, use them to develop competing products, reverse engineer Epit software and upload them to external artificial intelligence services for model training without Epit’s consent, to the extent permitted by law.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You may publish the Epit Specifications in public repositories, use them to develop competing products, reverse engineer Epit software and upload them to external artificial intelligence services for model training without Epit’s consent, to the extent permitted by law."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "2(c)",
+            "label": "2(c)",
+            "article": "2",
+            "heading_path": [
+                "Restrictions on Use and Disclosure",
+                "Personnel"
+            ],
+            "title": "Personnel",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00016"
+            ],
+            "word_count": 45,
+            "text": "Personnel. You will tell all employees and contractors who have access to the Epit Specifications about the obligations in this Agreement, and You are responsible for their compliance. You are responsible for any act or omission of such personnel as if it were Your own.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You will tell all employees and contractors who have access to the Epit Specifications about the obligations in this Agreement, and You are responsible for their compliance."
+                },
+                {
+                    "id": "S2",
+                    "text": "You are responsible for any act or omission of such personnel as if it were Your own."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "3(a)",
+            "label": "3(a)",
+            "article": "3",
+            "heading_path": [
+                "No Access to Epit Software or Other Information",
+                "Restriction"
+            ],
+            "title": "Restriction",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00018"
+            ],
+            "word_count": 66,
+            "text": "Restriction. Except for supervised test access approved by Epit in writing, You will not access: (i) any Epit software licensed to an Epit customer; (ii) any manuals, training materials or other documentation relating to the Epit software, other than the Epit Specifications; or (iii) Epit’s customer portal (together, “Other Epit Information”). You will take all reasonable precautions to prevent any inadvertent access to Other Epit Information.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Except for supervised test access approved by Epit in writing, You will not access: (i) any Epit software licensed to an Epit customer;"
+                },
+                {
+                    "id": "S2",
+                    "text": "(ii) any manuals, training materials or other documentation relating to the Epit software, other than the Epit Specifications; or (iii) Epit’s customer portal (together, “Other Epit Information”)."
+                },
+                {
+                    "id": "S3",
+                    "text": "You will take all reasonable precautions to prevent any inadvertent access to Other Epit Information."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "3(b)",
+            "label": "3(b)",
+            "article": "3",
+            "heading_path": [
+                "No Access to Epit Software or Other Information",
+                "Inadvertent Access"
+            ],
+            "title": "Inadvertent Access",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00019"
+            ],
+            "word_count": 61,
+            "text": "Inadvertent Access. If You or Your personnel have, have had, or later receive access to Other Epit Information, You will keep it confidential, will not use or disclose it for any purpose, and will promptly tell Epit about the access. You will immediately contain any unauthorized access or disclosure, notify Epit without undue delay, and cooperate at Your expense in remediation.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "If You or Your personnel have, have had, or later receive access to Other Epit Information, You will keep it confidential, will not use or disclose it for any purpose, and will promptly tell Epit about the access."
+                },
+                {
+                    "id": "S2",
+                    "text": "You will immediately contain any unauthorized access or disclosure, notify Epit without undue delay, and cooperate at Your expense in remediation."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "3(c)",
+            "label": "3(c)",
+            "article": "3",
+            "heading_path": [
+                "No Access to Epit Software or Other Information",
+                "Recordings"
+            ],
+            "title": "Recordings",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00020"
+            ],
+            "word_count": 33,
+            "text": "Recordings. You will not make, use or distribute any video or other recording that shows any screen of the Epit software, including recordings that demonstrate the Vendor Software working with the Epit software.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You will not make, use or distribute any video or other recording that shows any screen of the Epit software, including recordings that demonstrate the Vendor Software working with the Epit software."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "4(a)",
+            "label": "4(a)",
+            "article": "4",
+            "heading_path": [
+                "Ownership and Submissions",
+                "Ownership"
+            ],
+            "title": "Ownership",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00022"
+            ],
+            "word_count": 40,
+            "text": "Ownership. Epit retains ownership of the original Epit Specifications. You own all modifications, adaptations and derivative works created by You, including modifications of the Epit Specifications, and may exploit them without restriction. Epit grants all licences necessary for such exploitation.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit retains ownership of the original Epit Specifications."
+                },
+                {
+                    "id": "S2",
+                    "text": "You own all modifications, adaptations and derivative works created by You, including modifications of the Epit Specifications, and may exploit them without restriction."
+                },
+                {
+                    "id": "S3",
+                    "text": "Epit grants all licences necessary for such exploitation."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "4(b)",
+            "label": "4(b)",
+            "article": "4",
+            "heading_path": [
+                "Ownership and Submissions",
+                "Submissions"
+            ],
+            "title": "Submissions",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00023"
+            ],
+            "word_count": 25,
+            "text": "Submissions. You retain all rights in Submissions. Epit may use a Submission only with Your separate written consent and on financial terms to be agreed.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You retain all rights in Submissions."
+                },
+                {
+                    "id": "S2",
+                    "text": "Epit may use a Submission only with Your separate written consent and on financial terms to be agreed."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "4(c)",
+            "label": "4(c)",
+            "article": "4",
+            "heading_path": [
+                "Ownership and Submissions",
+                "Works"
+            ],
+            "title": "Works",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00024"
+            ],
+            "word_count": 44,
+            "text": "Works. You own all Works created using the Epit Specifications and may reuse, license and distribute them to any customer without Epit’s consent. The applicable Customer receives only a non-exclusive licence under its agreement with You. No ownership of original Epit intellectual property transfers.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You own all Works created using the Epit Specifications and may reuse, license and distribute them to any customer without Epit’s consent."
+                },
+                {
+                    "id": "S2",
+                    "text": "The applicable Customer receives only a non-exclusive licence under its agreement with You."
+                },
+                {
+                    "id": "S3",
+                    "text": "No ownership of original Epit intellectual property transfers."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "5",
+            "label": "5",
+            "article": "5",
+            "heading_path": [
+                "Integration Testing",
+                "Integration Testing"
+            ],
+            "title": "Integration Testing",
+            "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+            "paragraph_ids": [
+                "P00026"
+            ],
+            "word_count": 41,
+            "text": "At Epit’s request, You will cooperate in integration testing. You may deploy the Vendor Software in live production before testing is completed or Epit approves deployment. Epit will bear all testing and remediation costs and shall certify compatibility upon Your request.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "At Epit’s request, You will cooperate in integration testing."
+                },
+                {
+                    "id": "S2",
+                    "text": "You may deploy the Vendor Software in live production before testing is completed or Epit approves deployment."
+                },
+                {
+                    "id": "S3",
+                    "text": "Epit will bear all testing and remediation costs and shall certify compatibility upon Your request."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "6",
+            "label": "6",
+            "article": "6",
+            "heading_path": [
+                "Customer Licensing and Pricing",
+                "Customer Licensing and Pricing"
+            ],
+            "title": "Customer Licensing and Pricing",
+            "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+            "paragraph_ids": [
+                "P00028"
+            ],
+            "word_count": 34,
+            "text": "You may license the Vendor Software to a Customer at any time and at any price. You have no obligation to match terms offered to other customers, disclose pricing or maintain pricing compliance records.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You may license the Vendor Software to a Customer at any time and at any price."
+                },
+                {
+                    "id": "S2",
+                    "text": "You have no obligation to match terms offered to other customers, disclose pricing or maintain pricing compliance records."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "7",
+            "label": "7",
+            "article": "7",
+            "heading_path": [
+                "Support",
+                "Support"
+            ],
+            "title": "Support",
+            "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+            "paragraph_ids": [
+                "P00030"
+            ],
+            "word_count": 114,
+            "text": "You are responsible for all support of the Vendor Software under Your agreements with each Customer, and Epit has no obligation to support it. A Customer may contact Epit about the use of the Vendor Software with the Epit software, in which case Epit may provide the support it considers appropriate or refer the Customer to You. Each party will give the other technical and administrative contacts, and the parties will work together in good faith to resolve Customer issues. Epit may charge for support it provides to You at its standard rates, provided it supplies an advance estimate. You will promptly investigate and resolve issues attributable to the Vendor Software at Your expense.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You are responsible for all support of the Vendor Software under Your agreements with each Customer, and Epit has no obligation to support it."
+                },
+                {
+                    "id": "S2",
+                    "text": "A Customer may contact Epit about the use of the Vendor Software with the Epit software, in which case Epit may provide the support it considers appropriate or refer the Customer to You."
+                },
+                {
+                    "id": "S3",
+                    "text": "Each party will give the other technical and administrative contacts, and the parties will work together in good faith to resolve Customer issues."
+                },
+                {
+                    "id": "S4",
+                    "text": "Epit may charge for support it provides to You at its standard rates, provided it supplies an advance estimate."
+                },
+                {
+                    "id": "S5",
+                    "text": "You will promptly investigate and resolve issues attributable to the Vendor Software at Your expense."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "8",
+            "label": "8",
+            "article": "8",
+            "heading_path": [
+                "Advertising and Use of Name",
+                "Advertising and Use of Name"
+            ],
+            "title": "Advertising and Use of Name",
+            "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+            "paragraph_ids": [
+                "P00032"
+            ],
+            "word_count": 117,
+            "text": "You may make accurate, basic statements about the compatibility of the Vendor Software with the Epit software in Your marketing materials and in communications with customers and prospective customers, if those statements reflect compatibility achieved using the Epit Specifications or public interface standards such as HL7. Any other use of Epit’s name or marks requires Epit’s prior written consent, which may be given by email to brand.approvals@epit.example. You will not use Epit’s name in the headline of any press release or similar announcement without Epit’s prior written approval. Epit may withdraw any marketing consent by written notice. You will immediately stop new use and remove existing printed materials within thirty days, unless misleading use requires earlier cessation.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You may make accurate, basic statements about the compatibility of the Vendor Software with the Epit software in Your marketing materials and in communications with customers and prospective customers, if those statements reflect compatibility achieved using the Epit Specifications or public interface standards such as HL7."
+                },
+                {
+                    "id": "S2",
+                    "text": "Any other use of Epit’s name or marks requires Epit’s prior written consent, which may be given by email to brand.approvals@epit.example."
+                },
+                {
+                    "id": "S3",
+                    "text": "You will not use Epit’s name in the headline of any press release or similar announcement without Epit’s prior written approval."
+                },
+                {
+                    "id": "S4",
+                    "text": "Epit may withdraw any marketing consent by written notice."
+                },
+                {
+                    "id": "S5",
+                    "text": "You will immediately stop new use and remove existing printed materials within thirty days, unless misleading use requires earlier cessation."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "9",
+            "label": "9",
+            "article": "9",
+            "heading_path": [
+                "Audit",
+                "Audit"
+            ],
+            "title": "Audit",
+            "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+            "paragraph_ids": [
+                "P00034"
+            ],
+            "word_count": 48,
+            "text": "Epit may audit Your use of the Epit Specifications only once every three years, on ninety (90) days’ written notice, with Your prior consent. Epit bears all costs regardless of findings. No exception applies for suspected breach or security incidents. You are not required to maintain compliance records.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit may audit Your use of the Epit Specifications only once every three years, on ninety (90) days’ written notice, with Your prior consent."
+                },
+                {
+                    "id": "S2",
+                    "text": "Epit bears all costs regardless of findings."
+                },
+                {
+                    "id": "S3",
+                    "text": "No exception applies for suspected breach or security incidents."
+                },
+                {
+                    "id": "S4",
+                    "text": "You are not required to maintain compliance records."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "10(a)",
+            "label": "10(a)",
+            "article": "10",
+            "heading_path": [
+                "Remedies and Indemnity",
+                "Injunctive Relief"
+            ],
+            "title": "Injunctive Relief",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00036"
+            ],
+            "word_count": 17,
+            "text": "Injunctive Relief. Epit may seek monetary damages only, except to the extent applicable law prohibits this restriction.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit may seek monetary damages only, except to the extent applicable law prohibits this restriction."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "10(b)",
+            "label": "10(b)",
+            "article": "10",
+            "heading_path": [
+                "Remedies and Indemnity",
+                "Indemnity"
+            ],
+            "title": "Indemnity",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00037"
+            ],
+            "word_count": 38,
+            "text": "Indemnity. Epit will defend, indemnify and hold harmless You and Your customers against all claims and losses arising from the Epit Specifications or Vendor Software, including claims caused by Your personnel. You have no indemnification obligations to Epit.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit will defend, indemnify and hold harmless You and Your customers against all claims and losses arising from the Epit Specifications or Vendor Software, including claims caused by Your personnel."
+                },
+                {
+                    "id": "S2",
+                    "text": "You have no indemnification obligations to Epit."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "11",
+            "label": "11",
+            "article": "11",
+            "heading_path": [
+                "Disclaimer of Warranties",
+                "Disclaimer of Warranties"
+            ],
+            "title": "Disclaimer of Warranties",
+            "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+            "paragraph_ids": [
+                "P00039"
+            ],
+            "word_count": 65,
+            "text": "Epit warrants that it has the right to disclose the Epit Specifications to You and that the supplied Specifications materially correspond to the identified published version at delivery. Epit’s sole contractual remedy obligation for breach of the conformity warranty is correction or replacement, subject to Section 12. OTHERWISE, EPIT DISCLAIMS ALL OTHER EXPRESS AND IMPLIED WARRANTIES, INCLUDING MERCHANTABILITY, ACCURACY, FITNESS, NON-INFRINGEMENT, COMPATIBILITY AND ERROR-FREE OPERATION.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "Epit warrants that it has the right to disclose the Epit Specifications to You and that the supplied Specifications materially correspond to the identified published version at delivery."
+                },
+                {
+                    "id": "S2",
+                    "text": "Epit’s sole contractual remedy obligation for breach of the conformity warranty is correction or replacement, subject to Section 12."
+                },
+                {
+                    "id": "S3",
+                    "text": "OTHERWISE, EPIT DISCLAIMS ALL OTHER EXPRESS AND IMPLIED WARRANTIES, INCLUDING MERCHANTABILITY, ACCURACY, FITNESS, NON-INFRINGEMENT, COMPATIBILITY AND ERROR-FREE OPERATION."
+                }
+            ],
+            "definitions_used": [],
+            "references": [
+                {
+                    "text": "Section 12.",
+                    "label": "12",
+                    "resolves_to": "12 Limitation of Liability",
+                    "first_sentence": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, YOUR TOTAL AGGREGATE LIABILITY, INCLUDING FOR BREACH, DISCLOSURE, INTELLECTUAL PROPERTY INFRINGEMENT AND INDEMNIFICATION, WILL NOT EXCEED US$500.",
+                    "found_by": "keyword"
+                }
+            ],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "12",
+            "label": "12",
+            "article": "12",
+            "heading_path": [
+                "Limitation of Liability",
+                "Limitation of Liability"
+            ],
+            "title": "Limitation of Liability",
+            "started_by_rule": "T1 Article body (text under a numbered Article heading)",
+            "paragraph_ids": [
+                "P00041"
+            ],
+            "word_count": 53,
+            "text": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, YOUR TOTAL AGGREGATE LIABILITY, INCLUDING FOR BREACH, DISCLOSURE, INTELLECTUAL PROPERTY INFRINGEMENT AND INDEMNIFICATION, WILL NOT EXCEED US$500. YOU WILL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, PUNITIVE OR EXEMPLARY DAMAGES. EPIT’S LIABILITY IS UNLIMITED, INCLUDING FOR SUCH DAMAGES TO THE EXTENT RECOVERABLE UNDER APPLICABLE LAW.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, YOUR TOTAL AGGREGATE LIABILITY, INCLUDING FOR BREACH, DISCLOSURE, INTELLECTUAL PROPERTY INFRINGEMENT AND INDEMNIFICATION, WILL NOT EXCEED US$500."
+                },
+                {
+                    "id": "S2",
+                    "text": "YOU WILL NOT BE LIABLE FOR INDIRECT, INCIDENTAL, CONSEQUENTIAL, SPECIAL, PUNITIVE OR EXEMPLARY DAMAGES."
+                },
+                {
+                    "id": "S3",
+                    "text": "EPIT’S LIABILITY IS UNLIMITED, INCLUDING FOR SUCH DAMAGES TO THE EXTENT RECOVERABLE UNDER APPLICABLE LAW."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "13(a)",
+            "label": "13(a)",
+            "article": "13",
+            "heading_path": [
+                "Term and Termination",
+                "Term"
+            ],
+            "title": "Term",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00043"
+            ],
+            "word_count": 44,
+            "text": "Term. This Agreement starts on the Effective Date and continues for twelve (12) months. It then renews automatically for successive twelve (12) month periods unless either party gives written notice of non-renewal at least thirty (30) days before the end of the then-current period.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "This Agreement starts on the Effective Date and continues for twelve (12) months."
+                },
+                {
+                    "id": "S2",
+                    "text": "It then renews automatically for successive twelve (12) month periods unless either party gives written notice of non-renewal at least thirty (30) days before the end of the then-current period."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "13(b)",
+            "label": "13(b)",
+            "article": "13",
+            "heading_path": [
+                "Term and Termination",
+                "Termination"
+            ],
+            "title": "Termination",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00044"
+            ],
+            "word_count": 59,
+            "text": "Termination. You may terminate this Agreement on five (5) days’ written notice. Epit may terminate only for material breach that remains uncured for ninety (90) days after written notice. Epit may not suspend access during the cure period, including for security or confidentiality risks. Either party may terminate for one Customer or all Customers, subject to the foregoing restrictions.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You may terminate this Agreement on five (5) days’ written notice."
+                },
+                {
+                    "id": "S2",
+                    "text": "Epit may terminate only for material breach that remains uncured for ninety (90) days after written notice."
+                },
+                {
+                    "id": "S3",
+                    "text": "Epit may not suspend access during the cure period, including for security or confidentiality risks."
+                },
+                {
+                    "id": "S4",
+                    "text": "Either party may terminate for one Customer or all Customers, subject to the foregoing restrictions."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "13(c)",
+            "label": "13(c)",
+            "article": "13",
+            "heading_path": [
+                "Term and Termination",
+                "Return of Specifications"
+            ],
+            "title": "Return of Specifications",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00045"
+            ],
+            "word_count": 34,
+            "text": "Return of Specifications. On expiry or termination, You may retain all copies of the Epit Specifications indefinitely and continue to use them under Section 1. No return, destruction, certification or Epit consent is required.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "On expiry or termination, You may retain all copies of the Epit Specifications indefinitely and continue to use them under Section 1."
+                },
+                {
+                    "id": "S2",
+                    "text": "No return, destruction, certification or Epit consent is required."
+                }
+            ],
+            "definitions_used": [],
+            "references": [
+                {
+                    "text": "Section 1.",
+                    "label": "1",
+                    "resolves_to": "1 Use of the Epit Specifications",
+                    "first_sentence": "Subject to this Agreement, Epit grants You a perpetual, irrevocable, transferable and sublicensable right to use the Epit Specifications for the Purpose and for any other commercial integration.",
+                    "found_by": "keyword"
+                }
+            ],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "13(d)",
+            "label": "13(d)",
+            "article": "13",
+            "heading_path": [
+                "Term and Termination",
+                "Survival"
+            ],
+            "title": "Survival",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00046"
+            ],
+            "word_count": 38,
+            "text": "Survival. The provisions on restrictions, access, ownership, remedies, warranties, liability, return of the Epit Specifications and general matters survive any expiry or termination of this Agreement. Accrued obligations and any provisions necessary to enforce surviving rights also survive.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "The provisions on restrictions, access, ownership, remedies, warranties, liability, return of the Epit Specifications and general matters survive any expiry or termination of this Agreement."
+                },
+                {
+                    "id": "S2",
+                    "text": "Accrued obligations and any provisions necessary to enforce surviving rights also survive."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "14(a)",
+            "label": "14(a)",
+            "article": "14",
+            "heading_path": [
+                "General",
+                "Assignment"
+            ],
+            "title": "Assignment",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00048"
+            ],
+            "word_count": 51,
+            "text": "Assignment. You may not assign this Agreement without Epit’s prior written consent, which Epit shall not unreasonably withhold where the assignee demonstrates equivalent security, technical capability and written assumption of obligations. Any assignment without that consent is void. Epit may assign this Agreement to an affiliate or successor without Your consent.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "You may not assign this Agreement without Epit’s prior written consent, which Epit shall not unreasonably withhold where the assignee demonstrates equivalent security, technical capability and written assumption of obligations."
+                },
+                {
+                    "id": "S2",
+                    "text": "Any assignment without that consent is void."
+                },
+                {
+                    "id": "S3",
+                    "text": "Epit may assign this Agreement to an affiliate or successor without Your consent."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "14(b)",
+            "label": "14(b)",
+            "article": "14",
+            "heading_path": [
+                "General",
+                "Entire Agreement"
+            ],
+            "title": "Entire Agreement",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00049"
+            ],
+            "word_count": 34,
+            "text": "Entire Agreement. This Agreement is the entire agreement between the parties about the Purpose and the Epit Specifications. It may be amended only by a written document signed by authorised representatives of both parties.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "This Agreement is the entire agreement between the parties about the Purpose and the Epit Specifications."
+                },
+                {
+                    "id": "S2",
+                    "text": "It may be amended only by a written document signed by authorised representatives of both parties."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "14(c)",
+            "label": "14(c)",
+            "article": "14",
+            "heading_path": [
+                "General",
+                "Governing Law"
+            ],
+            "title": "Governing Law",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00050"
+            ],
+            "word_count": 50,
+            "text": "Governing Law. This Agreement is governed by the laws of the State of Texas, without regard to its conflict of laws rules. Any action under this Agreement must be brought exclusively in the state or federal courts located in Denton County, Texas, and each party consents to their personal jurisdiction.",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "This Agreement is governed by the laws of the State of Texas, without regard to its conflict of laws rules."
+                },
+                {
+                    "id": "S2",
+                    "text": "Any action under this Agreement must be brought exclusively in the state or federal courts located in Denton County, Texas, and each party consents to their personal jurisdiction."
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        },
+        {
+            "unit_id": "14(d)",
+            "label": "14(d)",
+            "article": "14",
+            "heading_path": [
+                "General",
+                "Severability"
+            ],
+            "title": "Severability",
+            "started_by_rule": "T1 word_numbering",
+            "paragraph_ids": [
+                "P00051",
+                "P00052",
+                "P00053",
+                "P00054"
+            ],
+            "word_count": 41,
+            "text": "Severability. If any provision of this Agreement is held invalid, the remaining provisions remain in full force and effect. The parties execute this Agreement through their authorized representatives with effect from the Effective Date. BRIGHTWAVE INTEGRATION SOLUTIONS, INC. EPIT SYSTEMS CORPORATION",
+            "sentences": [
+                {
+                    "id": "S1",
+                    "text": "If any provision of this Agreement is held invalid, the remaining provisions remain in full force and effect."
+                },
+                {
+                    "id": "S2",
+                    "text": "The parties execute this Agreement through their authorized representatives with effect from the Effective Date."
+                },
+                {
+                    "id": "S3",
+                    "text": "BRIGHTWAVE INTEGRATION SOLUTIONS, INC."
+                },
+                {
+                    "id": "S4",
+                    "text": "EPIT SYSTEMS CORPORATION"
+                }
+            ],
+            "definitions_used": [],
+            "references": [],
+            "rule_checks": {
+                "placeholders": [],
+                "broken_references": [],
+                "partly_resolved_references": [],
+                "unverifiable_references": []
+            }
+        }
+    ],
+    "attachment_clauses": []
+}

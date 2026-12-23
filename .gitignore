@@ -219,3 +219,5 @@ __marimo__/
 # extra files
 *.drawio.bkp 
 *.drawio
+# Agent responses saved by the development review portal
+review_outputs/

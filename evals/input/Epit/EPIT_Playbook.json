@@ -1,0 +1,230 @@
+{
+  "Playbook": [
+    {
+      "Source Clause Heading": "Use of the Epit Specifications",
+      "Rule Title": "Use of the Epit Specifications",
+      "Instructions": "Verify limited revocable, nontransferable, nonsublicensable customer-specific licence, discretionary updates and immediate risk suspension, subject to approved retention.",
+      "Preferred Position": "Vendor receives nonexclusive, nontransferable, nonsublicensable, revocable term licence solely for approved Customer Purpose. Updates and availability are discretionary; Epit may immediately suspend or revoke for reasonable security, confidentiality or IP risk; post-term retention requires consent.",
+      "Source Clause": "Background; 1; 13(3)",
+      "Risk Level": "High",
+      "Fallback 1 – Guidance": "Offer notice of material updates when practicable.",
+      "Fallback 1 – Language": "Epit shall use reasonable efforts to notify Vendor of material specification updates made generally available; Epit is not required to provide updates or continued access.",
+      "Fallback 2 – Guidance": "Offer limited notice before nonurgent suspension.",
+      "Fallback 2 – Language": "Except where immediate action is reasonably necessary to address security, confidentiality or IP risk, Epit shall give Vendor reasonable notice before revoking access; no continued availability is guaranteed."
+    },
+    {
+      "Source Clause Heading": "Restrictions on Use and Disclosure",
+      "Rule Title": "Restrictions on Use and Disclosure",
+      "Instructions": "Assess purpose-only use, bound need-to-know recipients, safeguards, publication and reverse-engineering bans, AI restrictions and Vendor responsibility for personnel.",
+      "Preferred Position": "Use is limited to approved Customer Purpose; necessary Customer and personnel disclosures require protective written terms and reasonable safeguards. Public posting, third-party marketing disclosure, non-Customer development and reverse engineering prohibited; AI training/external upload requires prior Epit consent. Vendor responsible for personnel.",
+      "Source Clause": "2(1)–(3); Background",
+      "Risk Level": "High",
+      "Fallback 1 – Guidance": "Allow bound specialist advisers for Purpose.",
+      "Fallback 1 – Language": "Vendor may disclose necessary Specifications to professional advisers solely for the Purpose under written obligations at least as protective as this Agreement; Vendor remains responsible for compliance.",
+      "Fallback 2 – Guidance": "Permit controlled internal AI processing only by specific consent.",
+      "Fallback 2 – Language": "With Epit’s prior written approval, Vendor may use a designated isolated internal AI tool solely for the Purpose, without model training, external disclosure or retention beyond approved limits; Vendor remains responsible for compliance."
+    },
+    {
+      "Source Clause Heading": "No Access to Epit Software or Other Information",
+      "Rule Title": "No Access to Epit Software or Other Information",
+      "Instructions": "Verify no unauthorised access or recordings, reasonable prevention, confidentiality, prompt reporting, containment and Vendor-funded remediation.",
+      "Preferred Position": "Vendor may not access Other Epit Information absent written consent; reasonable prevention required. Inadvertent access is confidential, unused and promptly reported; unauthorised access/disclosure immediately contained and reported without undue delay, with Vendor-funded cooperation. Epit software screen recordings prohibited.",
+      "Source Clause": "3(1)–(3)",
+      "Risk Level": "High",
+      "Fallback 1 – Guidance": "Allow supervised test access by written approval.",
+      "Fallback 1 – Language": "Epit may authorise supervised access to a designated nonproduction environment solely for approved testing; no copying or further disclosure is permitted.",
+      "Fallback 2 – Guidance": "Allow restricted internal recordings by approval.",
+      "Fallback 2 – Language": "With Epit’s prior written approval, Vendor may create specified nonproduction screen recordings solely for internal troubleshooting, excluding patient data, with restricted access and deletion on Epit’s request."
+    },
+    {
+      "Source Clause Heading": "Ownership and Submissions",
+      "Rule Title": "Ownership and Submissions",
+      "Instructions": "Verify Epit retains all specification/software IP, no implied rights, voluntary feedback licence and prohibition on encumbered submissions.",
+      "Preferred Position": "Epit retains Specifications, software and modifications; no implied rights. Voluntary Submissions grant Epit and Affiliates perpetual worldwide royalty-free exploitation rights for any purpose; no submissions requiring reciprocal licensing or third-party rights.",
+      "Source Clause": "4(1)–(2)",
+      "Risk Level": "High",
+      "Fallback 1 – Guidance": "Exclude expressly identified Vendor confidential information from feedback licence.",
+      "Fallback 1 – Language": "The Submission licence excludes Vendor confidential information expressly identified and accepted by Epit in writing before submission; other feedback remains licensed under Section 4(2).",
+      "Fallback 2 – Guidance": "Limit feedback use to Epit products and services.",
+      "Fallback 2 – Language": "Epit and its Affiliates may perpetually use, copy, modify and distribute Submissions royalty-free worldwide for developing, operating and supporting their products and services; no encumbered submissions are permitted."
+    },
+    {
+      "Source Clause Heading": "Ownership and Submissions",
+      "Rule Title": "Ownership and Submissions",
+      "Instructions": "Verify Customer ownership of Works, Vendor support-only licence, retained Epit IP and prior consent for cross-customer reuse.",
+      "Preferred Position": "Customer owns Works under its written Vendor agreement; Vendor retains limited nonexclusive support/maintenance licence for that Customer Purpose. No Epit IP transfers; Customer-specific Works cannot be reused for another customer without Epit consent.",
+      "Source Clause": "4(3)",
+      "Risk Level": "High",
+      "Fallback 1 – Guidance": "Allow Vendor retention of independently developed generic tools.",
+      "Fallback 1 – Language": "Vendor retains ownership of independently developed generic tools that contain no Epit IP or Customer-specific Works; Customer ownership and support rights otherwise remain unchanged.",
+      "Fallback 2 – Guidance": "Allow approved reuse of separable generic components.",
+      "Fallback 2 – Language": "Vendor may reuse separable generic components with prior written Epit consent and necessary Customer permissions, provided no Epit IP or Customer confidential information is transferred or disclosed."
+    },
+    {
+      "Source Clause Heading": "Integration Testing",
+      "Rule Title": "Integration Testing",
+      "Instructions": "Verify Epit-controlled testing, reasonable satisfaction and written approval before production, Vendor costs and no certification or warranty.",
+      "Preferred Position": "Vendor cooperates in requested testing with Epit/Customer; Epit explains deficiencies and may permit correction. Production requires Epit’s reasonable satisfaction and written approval; Vendor bears testing/remediation costs. Approval is not certification, endorsement or warranty.",
+      "Source Clause": "5",
+      "Risk Level": "High",
+      "Fallback 1 – Guidance": "Agree testing criteria in advance.",
+      "Fallback 1 – Language": "Parties shall agree reasonable testing criteria before testing; Epit’s written approval remains required before production and is not a warranty or certification.",
+      "Fallback 2 – Guidance": "Provide a correction opportunity for remediable deficiencies.",
+      "Fallback 2 – Language": "Epit shall provide a reasonable opportunity to correct remediable testing deficiencies, unless immediate security or safety concerns require suspension; production remains subject to written approval."
+    },
+    {
+      "Source Clause Heading": "Customer Licensing and Pricing",
+      "Rule Title": "Customer Licensing and Pricing",
+      "Instructions": "Verify successful testing prerequisite, comparable-use pricing parity, notice and extension of better terms to Customers, and compliance records.",
+      "Preferred Position": "After successful requested testing, Vendor may license to Customers; fees cannot exceed comparable-use customer fees. Vendor notifies Epit and offers Customers more favourable comparable terms, maintaining compliance records subject to law.",
+      "Source Clause": "6",
+      "Risk Level": "High",
+      "Fallback 1 – Guidance": "Exclude objectively different commercial packages.",
+      "Fallback 1 – Language": "Pricing comparisons shall account for documented differences in volume, scope, duration and service levels; comparable Customers shall receive no less favourable terms.",
+      "Fallback 2 – Guidance": "Permit time-limited promotional exclusions.",
+      "Fallback 2 – Language": "Bona fide temporary promotions offered on objectively defined eligibility terms may be excluded from parity if documented and disclosed to Epit; comparable ongoing commercial terms remain subject to Section 6."
+    },
+    {
+      "Source Clause Heading": "Support",
+      "Rule Title": "Support",
+      "Instructions": "Verify Vendor support responsibility, Epit discretion, contacts, cooperation, standard-rate charges and Vendor-funded resolution.",
+      "Preferred Position": "Vendor supports Vendor Software and promptly resolves attributable issues at its expense. Epit has no support obligation, may assist or refer Customers, and may charge Vendor standard rates; parties exchange contacts and cooperate.",
+      "Source Clause": "7",
+      "Risk Level": "Medium",
+      "Fallback 1 – Guidance": "Provide advance estimate for chargeable support.",
+      "Fallback 1 – Language": "Epit shall provide a reasonable estimate before undertaking chargeable nonurgent support for Vendor; urgent support may be charged at standard rates.",
+      "Fallback 2 – Guidance": "Offer limited agreed included support.",
+      "Fallback 2 – Language": "Epit shall provide the limited support hours expressly agreed in writing without charge; additional support is discretionary and chargeable at standard rates. Vendor remains responsible for Vendor Software."
+    },
+    {
+      "Source Clause Heading": "Advertising and Use of Name",
+      "Rule Title": "Advertising and Use of Name",
+      "Instructions": "Verify accurate basic compatibility statements only, prior approval for other marks and headlines, and withdrawal rights.",
+      "Preferred Position": "Vendor may make accurate basic compatibility statements reflecting achieved integration or public standards; other Epit name/mark use and press-release headlines require prior written consent. Epit may withdraw consent and Vendor promptly ceases use.",
+      "Source Clause": "8",
+      "Risk Level": "Medium",
+      "Fallback 1 – Guidance": "Allow reasonable removal period for printed materials.",
+      "Fallback 1 – Language": "Upon withdrawal of consent, Vendor shall immediately stop new use and remove existing printed materials within thirty days, unless misleading use requires earlier cessation.",
+      "Fallback 2 – Guidance": "Allow preapproved standard compatibility wording.",
+      "Fallback 2 – Language": "Vendor may use Epit-approved standard compatibility wording in agreed channels without repeated approval, subject to accuracy and Epit’s withdrawal rights; no endorsement is implied."
+    },
+    {
+      "Source Clause Heading": "Audit",
+      "Rule Title": "Audit",
+      "Instructions": "Check 30-day notice, annual routine audit, reasonable operations protection, material breach cost recovery, urgent exceptions, records and cooperation.",
+      "Preferred Position": "Epit may audit annually on 30 days’ notice during business hours without unreasonable interference; Epit pays unless material breach found, then Vendor reimburses reasonable costs. Notice/frequency limits waived for reasonable suspected material breach/security incident; Vendor maintains records and cooperates.",
+      "Source Clause": "9",
+      "Risk Level": "High",
+      "Fallback 1 – Guidance": "Use remote document review first for routine audits.",
+      "Fallback 1 – Language": "Routine audits shall begin with remote document review where reasonably sufficient; Epit retains onsite audit rights and urgent exceptions under Section 9.",
+      "Fallback 2 – Guidance": "Accept independent auditor for routine audits.",
+      "Fallback 2 – Language": "Routine audits may be conducted by an independent auditor bound to confidentiality, with findings supplied to Epit; urgent breach/security audits and material breach cost recovery remain available."
+    },
+    {
+      "Source Clause Heading": "Remedies and Indemnity",
+      "Rule Title": "Remedies and Indemnity",
+      "Instructions": "Verify Epit equitable relief, broad Vendor third-party defence/indemnity, protected persons, settlement consent and uncapped Vendor exposure.",
+      "Preferred Position": "Epit may seek injunctive relief without bond where permitted and other remedies. Vendor defends/indemnifies Epit, Affiliates, officers, employees and customers for third-party Vendor Software activities, breach, infringement and personnel acts; settlements imposing obligations or fault require consent. Vendor liability remains unlimited by Section 12.",
+      "Source Clause": "10(1)–(2); 12",
+      "Risk Level": "High",
+      "Fallback 1 – Guidance": "Limit indemnity to claims attributable to Vendor.",
+      "Fallback 1 – Language": "Vendor shall defend and indemnify the protected persons under Section 10(2) to the extent claims arise from Vendor’s specified activities, breach, infringement or personnel acts.",
+      "Fallback 2 – Guidance": "Exclude Epit-caused misconduct from indemnity.",
+      "Fallback 2 – Language": "Vendor’s indemnity shall not apply to the extent a claim is caused by Epit’s gross negligence or wilful misconduct; all remaining Section 10 and Section 12 protections apply."
+    },
+    {
+      "Source Clause Heading": "Disclaimer of Warranties",
+      "Rule Title": "Disclaimer of Warranties",
+      "Instructions": "Verify sole right-to-disclose warranty and as-is disclaimer including accuracy, compatibility, noninfringement and fitness.",
+      "Preferred Position": "Epit warrants only its right to disclose Specifications; otherwise as-is, with all other express/implied warranties disclaimed, including accuracy, merchantability, fitness, noninfringement, compatibility and error-free operation.",
+      "Source Clause": "11",
+      "Risk Level": "High",
+      "Fallback 1 – Guidance": "Offer reasonable correction efforts without warranty.",
+      "Fallback 1 – Language": "Epit may use commercially reasonable efforts to address reported material specification errors; this does not create any warranty or obligation to provide updates.",
+      "Fallback 2 – Guidance": "Offer limited published-version conformity warranty.",
+      "Fallback 2 – Language": "Epit warrants that the supplied Specifications materially correspond to the identified published version at delivery; Epit’s sole contractual remedy obligation is correction or replacement, subject to Section 12. Other warranties remain disclaimed."
+    },
+    {
+      "Source Clause Heading": "Limitation of Liability",
+      "Rule Title": "Limitation of Liability",
+      "Instructions": "Verify Epit-only $1,000 aggregate cap and indirect damages exclusion, all theories, lawful exceptions and preservation of Vendor breach/indemnity exposure.",
+      "Preferred Position": "Epit excludes indirect, incidental, consequential, special, punitive and exemplary damages and caps total liability at $1,000 across theories to maximum lawful extent. Vendor breach and indemnification liabilities are not limited by Section 12.",
+      "Source Clause": "12; 10(2)",
+      "Risk Level": "High",
+      "Fallback 1 – Guidance": "Increase Epit cap to $2,500.",
+      "Fallback 1 – Language": "Epit’s total aggregate liability under this Agreement shall not exceed US$2,500; all other Section 12 limitations and Vendor liability treatment remain unchanged.",
+      "Fallback 2 – Guidance": "Increase Epit cap to $5,000 without mutualising.",
+      "Fallback 2 – Language": "Epit’s total aggregate liability shall not exceed US$5,000 to the maximum extent permitted by law; excluded damages and unlimited Vendor breach and indemnity exposure remain unchanged."
+    },
+    {
+      "Source Clause Heading": "Term and Termination",
+      "Rule Title": "Term and Termination",
+      "Instructions": "Assess annual renewal, 30-day nonrenewal, asymmetric convenience notice, immediate risk/restriction suspension or termination, 15-day other breach cure and Customer-specific exit.",
+      "Preferred Position": "Twelve-month term renews annually absent 30-day notice. Epit convenience exit on 30 days, Vendor on 90 days; Epit immediate suspension/termination for restriction breaches or attributable material security risk, other material breach after 15-day cure. Either may terminate for one or all Customers.",
+      "Source Clause": "13(1)–(2); 1",
+      "Risk Level": "High",
+      "Fallback 1 – Guidance": "Extend Epit convenience notice to 45 days.",
+      "Fallback 1 – Language": "Epit may terminate for convenience on forty-five days’ written notice; immediate risk and breach rights remain unchanged.",
+      "Fallback 2 – Guidance": "Allow mutual 60-day convenience notice.",
+      "Fallback 2 – Language": "Either party may terminate for convenience on sixty days’ written notice; Epit retains immediate suspension and termination rights and other material breach remedies under Section 13(2)."
+    },
+    {
+      "Source Clause Heading": "Term and Termination",
+      "Rule Title": "Term and Termination",
+      "Instructions": "Verify cessation, return/destruction and certification on exit or request, consent-only limited retention up to one year, revocation, Customer scope and survival.",
+      "Preferred Position": "Vendor ceases use, promptly returns/destroys and certifies on expiry, termination or request. Prior Epit consent permits revocable retention solely for existing interface support up to one year; Customer-specific exit limited accordingly. Restrictions, access, ownership, remedies, warranties, liability, return, general matters and accrued/enforcement rights survive.",
+      "Source Clause": "13(3)–(4); 2; 4",
+      "Risk Level": "High",
+      "Fallback 1 – Guidance": "Allow 30 days for certified deletion with no use.",
+      "Fallback 1 – Language": "Vendor shall cease use immediately and complete return or destruction and written certification within thirty days; retained copies remain protected and inaccessible except as expressly approved.",
+      "Fallback 2 – Guidance": "Allow approved support retention up to 18 months.",
+      "Fallback 2 – Language": "Epit may consent in writing to retention of minimum necessary copies for existing interface support for up to eighteen months, subject to continuing restrictions and Epit’s right to revoke consent."
+    },
+    {
+      "Source Clause Heading": "General",
+      "Rule Title": "General",
+      "Instructions": "Verify Vendor assignment consent and invalidity of unauthorised transfer, preserving Epit affiliate/successor assignment freedom.",
+      "Preferred Position": "Vendor assignment requires prior written Epit consent; unauthorised assignment void. Epit may assign to Affiliate or successor without Vendor consent.",
+      "Source Clause": "14(1)",
+      "Risk Level": "Medium",
+      "Fallback 1 – Guidance": "Accept reasonable consent standard.",
+      "Fallback 1 – Language": "Epit shall not unreasonably withhold consent to Vendor assignment where the assignee demonstrates equivalent security, technical capability and written assumption of obligations.",
+      "Fallback 2 – Guidance": "Allow qualified successor assignment subject to objection.",
+      "Fallback 2 – Language": "Vendor may assign to a successor acquiring substantially all relevant assets on prior written notice, subject to Epit’s reasonable objection on security, competitive or performance grounds and written assumption."
+    },
+    {
+      "Source Clause Heading": "General",
+      "Rule Title": "General",
+      "Instructions": "Verify Texas law without conflicts rules and exclusive Denton County state or federal courts with personal jurisdiction consent.",
+      "Preferred Position": "Texas law governs without conflicts rules; actions exclusively in state or federal courts located in Denton County, Texas, with personal jurisdiction consent.",
+      "Source Clause": "14(3)",
+      "Risk Level": "Medium",
+      "Fallback 1 – Guidance": "Allow remote procedural appearances.",
+      "Fallback 1 – Language": "Parties consent to remote appearances where permitted by the Denton County court; Texas law and exclusive venue remain unchanged.",
+      "Fallback 2 – Guidance": "Allow another Texas venue by written agreement.",
+      "Fallback 2 – Language": "Any action shall be brought exclusively in the state or federal courts in Denton County or another Texas venue expressly agreed in writing; Texas law governs."
+    }
+  ],
+  "Use and review": [
+    {
+      "Item": "Source",
+      "Notes": "Epit Specification Agreement - Epit Friendly Template (1).docx"
+    },
+    {
+      "Item": "Method",
+      "Notes": "Uploaded Pasted text(2).txt strict materiality filter; source-based preferred positions; titles repeat clause headings by design."
+    },
+    {
+      "Item": "Fallbacks",
+      "Notes": "Proposed targeted amendments; unchanged provisions remain in force. Numerical concessions are illustrative and require Legal validation."
+    },
+    {
+      "Item": "Scope",
+      "Notes": "Selective material topics, not exhaustive clause checklist. No corporate approval policy assumed."
+    },
+    {
+      "Item": "Risk",
+      "Notes": "Indicative risk of adverse deviation; not a finding of noncompliance."
+    }
+  ]
+}
